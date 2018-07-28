@@ -8,6 +8,7 @@ After a harrowing 2 days of moving out/in, visiting the doctor's and the bank, a
 Coding session 3.30PM - __.__XM: I am still working on the Java basics, and did so today for a few hours. Coding exercises may be seen below : 
 1. https://codeshare.io/an3X1n
 2. https://codeshare.io/2BD6Nx
+3. https://codeshare.io/5e4JDJ
 ### *29th July, 2018*
 ### *30th July, 2018*
 ### *31st July, 2018*
