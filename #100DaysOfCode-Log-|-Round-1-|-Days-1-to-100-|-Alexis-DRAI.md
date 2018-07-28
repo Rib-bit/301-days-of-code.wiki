@@ -5,7 +5,7 @@ I'll keep the following entries shorter, but I believe this log could bear a bit
 
 After a harrowing 2 days of moving out/in, visiting the doctor's and the bank, and sitting on a dirty plastic chair in a police station for hours before filing a formal complaint against a neighbour of mine, and trying to figure out in my off time why in the world my Notepad++ console positively refused to display the correct Unicode characters ; I've finally dealt with most of all that. I think I need... A vacation? blech. I'll take a Hundred Days of Code, thank you very much. And that's just to start with. So, here I am today, finally able to get moving with my coding. Java is the current priority, then some Angular, and then back to the FCC Curriculum. 
 ***
-Coding session 3.30PM - __.__XM: I am still working on the Java basics, and did so today for a few hours. Coding exercises may be seen below : 
+Coding session 3.30PM - 7PM: I am still working on the Java basics, and did so today for a few hours. Coding exercises may be seen below : 
 1. https://codeshare.io/an3X1n
 2. https://codeshare.io/2BD6Nx
 3. https://codeshare.io/5e4JDJ
