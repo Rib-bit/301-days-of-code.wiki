@@ -17,6 +17,7 @@ cons : I may unlearn some JS basics in the process, and have to clean up and par
 Coding session 3PM - __.__XM: Today, some more coding exercises : 
 1. Keywords and expressions https://codeshare.io/aY6nlM
 2. Statements, white space and indenting https://codeshare.io/5PgPgw
+3. If keyword and codeblocks https://codeshare.io/5e4mjK
 ### *30th July, 2018*
 ### *31st July, 2018*
 ### *1st August, 2018*
