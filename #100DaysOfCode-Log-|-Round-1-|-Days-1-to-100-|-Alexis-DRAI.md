@@ -6,14 +6,14 @@ I'll keep the following entries shorter, but I believe this log could bear a bit
 After a harrowing 2 days of moving out/in, visiting the doctor's and the bank, and sitting on a dirty plastic chair in a police station for hours before filing a formal complaint against a neighbour of mine, and trying to figure out in my off time why in the world my Notepad++ console positively refused to display the correct Unicode characters ; I've finally dealt with most of all that. I think I need... A vacation? blech. I'll take a Hundred Days of Code, thank you very much. And that's just to start with. So, here I am today, finally able to get moving with my coding. Java is the current priority, then some Angular, and then back to the FCC Curriculum. 
 ***
 Coding session 3.30PM - 7PM: I am still working on the Java basics, and did so today for a few hours. Coding exercises may be seen below : 
-1. https://codeshare.io/an3X1n
-2. https://codeshare.io/2BD6Nx
-3. https://codeshare.io/5e4JDJ
+1. Char and boolean https://codeshare.io/an3X1n
+2. Strings https://codeshare.io/2BD6Nx
+3. Operators https://codeshare.io/5e4JDJ
 ### *29th July, 2018*
 Slow and steady, steady now! Still working on Java basics, a lot of it reminds me of the JavaScript I've learnt. A few thoughts on that : pros : it's jogging my memory and walking me through those basics again. And I feel like I'm learning a new language without skipping the less exciting parts, which may be a temptation, but also probably a bad idea. cons : I may unlearn some JS basics in the process, and have to clean up and partition my cranial hardrive before I get back to web dev. Fine.
 ***
-Today, some more coding exercises : 
-1. https://codeshare.io/aY6nlM
+Coding session 3PM - __.__XM: Today, some more coding exercises : 
+1. Keywords and expressions https://codeshare.io/aY6nlM
 ### *30th July, 2018*
 ### *31st July, 2018*
 ### *1st August, 2018*
