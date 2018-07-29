@@ -14,10 +14,12 @@ Slow and steady, steady now! Still working on Java basics, a lot of it reminds m
 pros : it's jogging my memory and walking me through those basics again. And I feel like I'm learning a new language without skipping the less exciting parts, which may be a temptation, but also probably a bad idea ;  
 cons : I may unlearn some JS basics in the process, and have to clean up and partition my cranial hardrive before I get back to web dev. Fine.
 ***
-Coding session 3PM - __.__XM: Today, some more coding exercises : 
+Coding session 3PM - 5.30PM: Today, some more coding exercises : 
 1. Keywords and expressions https://codeshare.io/aY6nlM
 2. Statements, white space and indenting https://codeshare.io/5PgPgw
-3. If keyword and codeblocks https://codeshare.io/5e4mjK
+3. If keyword and codeblocks https://codeshare.io/5e4mjK  
+Pizza break. I'll try and not talk about food here, as a general rule, but no promises. Anyway, methods will be handled 
+this evening or tomorrow.
 ### *30th July, 2018*
 ### *31st July, 2018*
 ### *1st August, 2018*
