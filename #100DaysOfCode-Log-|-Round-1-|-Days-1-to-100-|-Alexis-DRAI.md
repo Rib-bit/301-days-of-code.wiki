@@ -10,6 +10,10 @@ Coding session 3.30PM - 7PM: I am still working on the Java basics, and did so t
 2. https://codeshare.io/2BD6Nx
 3. https://codeshare.io/5e4JDJ
 ### *29th July, 2018*
+Slow and steady, steady now! Still working on Java basics, a lot of it reminds me of the JavaScript I've learnt. A few thoughts on that : pros : it's jogging my memory and walking me through those basics again. And I feel like I'm learning a new language without skipping the less exciting parts, which may be a temptation, but also probably a bad idea. cons : I may unlearn some JS basics in the process, and have to clean up and partition my cranial hardrive before I get back to web dev. Fine.
+***
+Today, some more coding exercises : 
+1. https://codeshare.io/aY6nlM
 ### *30th July, 2018*
 ### *31st July, 2018*
 ### *1st August, 2018*
