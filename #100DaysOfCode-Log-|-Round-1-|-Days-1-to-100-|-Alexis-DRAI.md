@@ -26,7 +26,7 @@ Also, I'm now coding with a hornet in the room. Putting my Tom Cruise face on.
 ***
 Coding session 6.30PM-8PM. On today's menu - methods :) some exercises :  
 1. Methods https://codeshare.io/Gbo7j7
-2. Methods again (link incoming)
+2. Methods again https://codeshare.io/5PgAmd
 ### *31st July, 2018*
 ### *1st August, 2018*
 ### *2nd August, 2018*
