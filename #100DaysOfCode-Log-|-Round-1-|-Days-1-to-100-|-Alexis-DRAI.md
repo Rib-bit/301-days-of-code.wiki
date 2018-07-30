@@ -21,6 +21,12 @@ Coding session 3PM - 5.30PM: Today, some more coding exercises :
 Pizza break. I'll try and not talk about food here, as a general rule, but no promises. Anyway, methods will be handled 
 this evening or tomorrow.
 ### *30th July, 2018*
+Day 3! Bring. It. Coding in the train this time, no IDE but I'll compile and execute all that when I get home. I hope I'l AaaAaArrrRrgh... [boolean battery = false;]
+Also, I'm now coding with a hornet in the room. Putting my Tom Cruise face on.
+***
+Coding session 6.30PM-8PM. On today's menu - methods :) some exercises :  
+1. Methods https://codeshare.io/Gbo7j7
+2. Methods again (link incoming)
 ### *31st July, 2018*
 ### *1st August, 2018*
 ### *2nd August, 2018*
