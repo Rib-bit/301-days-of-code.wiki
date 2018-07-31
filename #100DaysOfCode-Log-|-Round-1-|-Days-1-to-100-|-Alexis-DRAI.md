@@ -28,6 +28,10 @@ Coding session 6.30PM-8PM | 10.30PM-00.00AM. On today's menu - methods :) some e
 1. Methods https://codeshare.io/Gbo7j7
 2. Methods again https://codeshare.io/5PgAmd
 ### *31st July, 2018*
+Day 4. No silly comments. I like methods.
+***
+1. More methods https://codeshare.io/G6lD4p
+2. Methods challenge https://codeshare.io/5e43zK
 ### *1st August, 2018*
 ### *2nd August, 2018*
 ### *3rd August, 2018*
