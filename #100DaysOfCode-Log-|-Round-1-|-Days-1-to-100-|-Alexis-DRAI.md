@@ -3,7 +3,7 @@
 ### *28th July, 2018*
 I'll keep the following entries shorter, but I believe this log could bear a bit of an introduction. You never know, it could be the start of a success story ;) I've been playing around on and off with programming in the past ten years, all the while studying human languages, working in bars and restaurants, teaching English, hiking, cooking, and playing a bunch of low-res high-content games to satisfy my snobbish gamer itch. Weary of picking up crockery and cash, and being one of the many faces of a get-big-fast corporation all day, I took much needed, belated measures. In December 2017, I got off that particular boat and made it my goal to learn how to code. I soon got started on FreeCodeCamp's full-stack dev program, made a great deal of progress, stopped, took care of a few personnal things, and got back to it all in July 2018, with a slight twist.  
 
-After a harrowing 2 days of moving out/in, visiting the doctor's and the bank, and sitting on a dirty plastic chair in a police station for hours before filing a formal complaint against a neighbour of mine, and trying to figure out in my off time why in the world my Notepad++ console positively refused to display the correct Unicode characters ; I've finally dealt with most of all that. I think I need... A vacation? blech. I'll take a Hundred Days of Code, thank you very much. And that's just to start with. So, here I am today, finally able to get moving with my coding. Java is the current priority, then some Angular, and then back to the FCC Curriculum. 
+After a a few days of moving out/in, visiting the doctor's and the bank, and sitting on a dirty plastic chair in a police station for hours before filing a formal complaint against a neighbour of mine, and trying to figure out in my off time why in the world my Notepad++ console positively refused to display the correct Unicode characters ; I've finally dealt with most of all that. I think I need... A vacation? blech. I'll take a Hundred Days of Code, thank you very much. And that's just to start with. So, here I am today, finally able to get moving with my coding. Java is the current priority, then some Angular, and then back to the FCC Curriculum. 
 ***
 Coding session 3.30PM - 7PM: I am still working on the Java basics, and did so today for a few hours. Coding exercises may be seen below : 
 1. Char and boolean https://codeshare.io/an3X1n
@@ -30,6 +30,7 @@ Coding session 6.30PM-8PM | 10.30PM-00.00AM. On today's menu - methods :) some e
 ### *31st July, 2018*
 Day 4. No silly comments. I like methods.
 ***
+Coding session 11.30PM-02.30AM
 1. More methods https://codeshare.io/G6lD4p
 2. Methods challenge https://codeshare.io/5e43zK
 ### *1st August, 2018*
