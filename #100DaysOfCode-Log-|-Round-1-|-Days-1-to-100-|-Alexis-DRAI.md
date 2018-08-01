@@ -3,14 +3,14 @@
 ### *28th July, 2018*
 I'll keep the following entries shorter, but I believe this log could bear a bit of an introduction. You never know, it could be the start of a success story ;) I've been playing around on and off with programming in the past ten years, all the while studying human languages, working in bars and restaurants, teaching English, hiking, cooking, and playing a bunch of low-res high-content games to satisfy my snobbish gamer itch. Weary of picking up crockery and cash, and being one of the many faces of a get-big-fast corporation all day, I took much needed, belated measures. In December 2017, I got off that particular boat and made it my goal to learn how to code. I soon got started on FreeCodeCamp's full-stack dev program, made a great deal of progress, stopped, took care of a few personnal things, and got back to it all in July 2018, with a slight twist.  
 
-After a a few days of moving out/in, visiting the doctor's and the bank, and sitting on a dirty plastic chair in a police station for hours before filing a formal complaint against a neighbour of mine, and trying to figure out in my off time why in the world my Notepad++ console positively refused to display the correct Unicode characters ; I've finally dealt with most of all that. I think I need... A vacation? blech. I'll take a Hundred Days of Code, thank you very much. And that's just to start with. So, here I am today, finally able to get moving with my coding. Java is the current priority, then some Angular, and then back to the FCC Curriculum. 
+Day 1! After a a few days of moving out/in, visiting the doctor's and the bank, and sitting on a dirty plastic chair in a police station for hours before filing a formal complaint against a neighbour of mine, and trying to figure out in my off time why in the world my Notepad++ console positively refused to display the correct Unicode characters ; I've finally dealt with most of all that. I think I need... A vacation? blech. I'll take a Hundred Days of Code, thank you very much. And that's just to start with. So, here I am today, finally able to get moving with my coding. Java is the current priority, then some Angular, and then back to the FCC Curriculum. 
 ***
 Coding session 3.30PM - 7PM: I am still working on the Java basics, and did so today for a few hours. Coding exercises may be seen below : 
 1. Char and boolean https://codeshare.io/an3X1n
 2. Strings https://codeshare.io/2BD6Nx
 3. Operators https://codeshare.io/5e4JDJ
 ### *29th July, 2018*
-Slow and steady, steady now! Still working on Java basics, a lot of it reminds me of the JavaScript I've learnt. A few thoughts on that :  
+Day 2! Slow and steady, steady now! Still working on Java basics, a lot of it reminds me of the JavaScript I've learnt. A few thoughts on that :  
 pros : it's jogging my memory and walking me through those basics again. And I feel like I'm learning a new language without skipping the less exciting parts, which may be a temptation, but also probably a bad idea ;  
 cons : I may unlearn some JS basics in the process, and have to clean up and partition my cranial hardrive before I get back to web dev. Fine.
 ***
@@ -28,7 +28,7 @@ Coding session 6.30PM-8PM | 10.30PM-00.00AM. On today's menu - methods :) some e
 1. Methods https://codeshare.io/Gbo7j7
 2. Methods again https://codeshare.io/5PgAmd
 ### *31st July, 2018*
-Day 4. Toeing the deadline there. I'll endeavour to make it a morning thing when possible.
+Day 4! Toeing the deadline there. I'll endeavour to make it a morning thing when possible.
 ***
 Coding session 11.30PM-02.30AM. I like methods
 1. More methods https://codeshare.io/G6lD4p
@@ -36,6 +36,11 @@ Coding session 11.30PM-02.30AM. I like methods
 3. Barking dog https://codeshare.io/ayZrJe
 4. Leap year https://codeshare.io/2pYe7x
 ### *1st August, 2018*
+Day 5! I tried explaining to my grandfather how some of my web apps work. I've been told it's a good exercise, putting it all in layman's terms. Nevermind the fact that my grandfather did assembly programming back in the day (he also used to insert punch cards in big ol' compiling machines, which stirs my imagination for some reason). 
+***
+Anyhoo, I took that opportunity to do some bugsquishing. My auto-quote web app works as intended now.
+1. Quote-o-matic 1.1 https://codepen.io/Rib-bit/pen/KZXeXR
+2. Decimal comparator https://codeshare.io/an3wbE
 ### *2nd August, 2018*
 ### *3rd August, 2018*
 ### *4th August, 2018*
