@@ -39,7 +39,7 @@ Coding session 11.30PM-02.30AM. I like methods
 Day 5! I tried explaining to my grandfather how some of my web apps work. I've been told it's a good exercise, putting it all in layman's terms. Nevermind the fact that my grandfather did assembly programming back in the day (he also used to insert punch cards in big ol' compiling machines, which stirs my imagination for some reason). 
 ***
 Anyhoo, I took that opportunity to do some bugsquishing. My auto-quote web app works as intended now -- I mostly added some padding to the "whole" div so that there wouldn't be a white band at the bottom on larger viewports. And I finished the evening with some of Tim Buchalka's Java exercises.  
-Coding session 3PM-4PM & 9.30PM-00AM.
+Coding session 3PM-4PM & 9.30PM-11.30PM.
 1. Quote-o-matic 1.1 https://codepen.io/Rib-bit/pen/KZXeXR
 2. Decimal comparator https://codeshare.io/an3wbE
 3. Equal sum checker https://codeshare.io/GbopXV
