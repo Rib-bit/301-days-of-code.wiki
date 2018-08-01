@@ -43,6 +43,7 @@ Coding session 3PM-4PM & 9.30PM-00AM.
 1. Quote-o-matic 1.1 https://codepen.io/Rib-bit/pen/KZXeXR
 2. Decimal comparator https://codeshare.io/an3wbE
 3. Equal sum checker https://codeshare.io/GbopXV
+4. Teen number checker https://codeshare.io/Gq3Koz
 ### *2nd August, 2018*
 ### *3rd August, 2018*
 ### *4th August, 2018*
