@@ -24,7 +24,7 @@ this evening or tomorrow.
 Day 3! Bring. It. Coding in the train this time, no IDE but I'll compile and execute all that when I get home. I hope I'l AaaAaArrrRrgh... [boolean battery = false;]
 Also, I'm now coding with a hornet in the room. Putting my Tom Cruise face on.
 ***
-Coding session 6.30PM-8PM | 10.30PM-00.00AM. On today's menu - methods :) some exercises :  
+Coding session 6.30PM-8PM & 10.30PM-00.00AM. On today's menu - methods :) some exercises :  
 1. Methods https://codeshare.io/Gbo7j7
 2. Methods again https://codeshare.io/5PgAmd
 ### *31st July, 2018*
@@ -38,9 +38,11 @@ Coding session 11.30PM-02.30AM. I like methods
 ### *1st August, 2018*
 Day 5! I tried explaining to my grandfather how some of my web apps work. I've been told it's a good exercise, putting it all in layman's terms. Nevermind the fact that my grandfather did assembly programming back in the day (he also used to insert punch cards in big ol' compiling machines, which stirs my imagination for some reason). 
 ***
-Anyhoo, I took that opportunity to do some bugsquishing. My auto-quote web app works as intended now.
+Anyhoo, I took that opportunity to do some bugsquishing. My auto-quote web app works as intended now -- I mostly added some padding to the "whole" div so that there wouldn't be a white band at the bottom on larger viewports. And I finished the evening with some of Tim Buchalka's Java exercises.  
+Coding session 3PM-4PM & 9.30PM-00AM.
 1. Quote-o-matic 1.1 https://codepen.io/Rib-bit/pen/KZXeXR
 2. Decimal comparator https://codeshare.io/an3wbE
+3. Equal sum checker https://codeshare.io/GbopXV
 ### *2nd August, 2018*
 ### *3rd August, 2018*
 ### *4th August, 2018*
