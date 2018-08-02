@@ -45,6 +45,10 @@ Coding session 3PM-4PM & 9.30PM-11.30PM.
 3. Equal sum checker https://codeshare.io/GbopXV
 4. Teen number checker https://codeshare.io/Gq3Koz
 ### *2nd August, 2018*
+Day 6! Playing around a little more with methods. This room is so hot, I hope I'll never work in an office with AC ; otherwise all this torture resistance training will be for naught. Dunno why I feel the need to exaggerate, it's not that bad, really.
+***
+Coding session 10.30PM-XX.XXXM.
+1. Method overloading https://codeshare.io/aY6lDY
 ### *3rd August, 2018*
 ### *4th August, 2018*
 ### *5th August, 2018*
