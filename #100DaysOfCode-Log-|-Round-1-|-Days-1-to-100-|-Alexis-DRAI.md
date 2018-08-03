@@ -45,15 +45,20 @@ Coding session 3PM-4PM & 9.30PM-11.30PM.
 3. Equal sum checker https://codeshare.io/GbopXV
 4. Teen number checker https://codeshare.io/Gq3Koz
 ### *2nd August, 2018*
-Day 6! Playing around a little more with methods. This room is so hot, I hope I'll never work in an office with AC ; otherwise all this torture resilience training will be for naught. Dunno why I feel the need to exaggerate, it's not that bad, really.
+Day 6! Playing around a little more with methods. This room is so hot, I hope I'll never work in an office with AC ; otherwise all this torture resilience training will be for naught. Dunno why I feel the need to exaggerate, it's not that bad, really. It'll be sure to keep me up at least ^^
 ***
-Coding session 10.30PM-XX.XXXM.
+Coding session 10.30PM-5.30AM.
 1. Method overloading https://codeshare.io/aY6lDY
 2. Seconds and minutes challenge https://codeshare.io/5e44Eb
 3. Area calculator https://codeshare.io/5RyyNV
 4. Minutes to years and days calculator https://codeshare.io/am33AX
 5. Int equality printer https://codeshare.io/5NNNE4
+6. Playing cat https://codeshare.io/aY66vm
 ### *3rd August, 2018*
+Day 7! Still working on the different ways to manipulate data through Java methods. [Insert seamless transition] if you don't sleep when it's hot and you have a homemade-cookie craving, do you not sleep in real life? All right I may get a touch loopy here if I don't get an early night "today", but never fear. As long as my *code* doesn't inherit that very same loopy quality. 
+***
+Coding session 7AM-XX.XXXM. 
+1.
 ### *4th August, 2018*
 ### *5th August, 2018*
 ### *6th August, 2018*
