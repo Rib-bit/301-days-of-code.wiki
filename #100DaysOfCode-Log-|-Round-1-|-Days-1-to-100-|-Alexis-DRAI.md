@@ -59,7 +59,8 @@ Coding session 10.30PM-5.30AM. I hope that counts as "making it a morning thing"
 Day 7! I could use a Java method to demonstrate that, at the end of this day, I will be one whole week into my 100 Days Of Code challenge! Except I might need a better understanding of the language, aaaand to brush up on methods of rigorous mathematical demonstration. Anyway, still working on the different ways to manipulate data through Java methods. [Insert seamless transition] if you don't sleep when it's hot and you have a homemade-cookie craving, do you not sleep in real life either? All right, I may get a touch loopy here if I don't get an early night "today", but never fear. As long as my *code* doesn't inherit that very same loopy quality. 
 ***
 Coding session 6.30AM-7.30AM. On to new kinds of statements, and learning more about the adaptability of Java.
-1. Switch https://codeshare.io/2433yL
+1. Switch https://codeshare.io/2433yL  
+Coming back to this before the day is over. Good night, World!
 ### *4th August, 2018*
 ### *5th August, 2018*
 ### *6th August, 2018*
