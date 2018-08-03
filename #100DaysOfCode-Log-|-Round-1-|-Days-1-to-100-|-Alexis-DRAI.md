@@ -22,7 +22,7 @@ Pizza break. I'll try and not talk about food here, as a general rule, but no pr
 this evening or tomorrow.
 ### *30th July, 2018*
 Day 3! Bring. It. Coding in the train this time, no IDE but I'll compile and execute all that when I get home. I hope I'l AaaAaArrrRrgh...  
-`boolean battery = false;`
+`boolean battery = false;`  
 Also, I'm now coding with a hornet in the room. Putting my Tom Cruise face on.
 ***
 Coding session 6.30PM-8PM & 10.30PM-00.00AM. On today's menu - methods :) some exercises :  
