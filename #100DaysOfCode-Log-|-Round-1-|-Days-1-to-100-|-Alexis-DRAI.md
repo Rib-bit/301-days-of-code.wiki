@@ -60,7 +60,13 @@ Day 7! I could use a Java method to demonstrate that, at the end of this day, I 
 ***
 Coding session 6.30AM-7.30AM. On to new kinds of statements, and learning more about the adaptability of Java.
 1. Switch https://codeshare.io/2433yL  
-Coming back to this before the day is over. Good night, World!
+Coming back to this before the day is over. Good night, World!  
+Coding session 2PM-8PM. For loop and switch statement. 
+2. Day of the week challenge https://codeshare.io/adojdR
+3. Number in word https://codeshare.io/aJygWR
+4. Number of days in month https://codeshare.io/5Q76le
+5. For loop https://codeshare.io/5e4jmA
+
 ### *4th August, 2018*
 ### *5th August, 2018*
 ### *6th August, 2018*
