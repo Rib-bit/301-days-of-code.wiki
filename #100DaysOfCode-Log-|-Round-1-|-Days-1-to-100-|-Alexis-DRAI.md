@@ -48,7 +48,7 @@ Coding session 3PM-4PM & 9.30PM-11.30PM.
 ### *2nd August, 2018*
 Day 6! Playing around a little more with methods. This room is so hot, I hope I'll never work in an office with AC ; otherwise all this torture resilience training will be for naught. Dunno why I feel the need to exaggerate, it's not that bad, really. It'll be sure to keep me up at least ^^
 ***
-Coding session 10.30PM-5.30AM.
+Coding session 10.30PM-5.30AM. I hope that counts as "making it a morning thing"...
 1. Method overloading https://codeshare.io/aY6lDY
 2. Seconds and minutes challenge https://codeshare.io/5e44Eb
 3. Area calculator https://codeshare.io/5RyyNV
@@ -56,9 +56,9 @@ Coding session 10.30PM-5.30AM.
 5. Int equality printer https://codeshare.io/5NNNE4
 6. Playing cat https://codeshare.io/aY66vm
 ### *3rd August, 2018*
-Day 7! I could use a Java method to demonstrate that, at the end of this day, I will be one whole week into my 100 Days Of Code challenge! Except I might need a better understanding of the language, aaaand to brush up on methods of rigorous mathematical demonstration. Anyway, still working on the different ways to manipulate data through Java methods. [Insert seamless transition] if you don't sleep when it's hot and you have a homemade-cookie craving, do you not sleep in real life? All right I may get a touch loopy here if I don't get an early night "today", but never fear. As long as my *code* doesn't inherit that very same loopy quality. 
+Day 7! I could use a Java method to demonstrate that, at the end of this day, I will be one whole week into my 100 Days Of Code challenge! Except I might need a better understanding of the language, aaaand to brush up on methods of rigorous mathematical demonstration. Anyway, still working on the different ways to manipulate data through Java methods. [Insert seamless transition] if you don't sleep when it's hot and you have a homemade-cookie craving, do you not sleep in real life either? All right, I may get a touch loopy here if I don't get an early night "today", but never fear. As long as my *code* doesn't inherit that very same loopy quality. 
 ***
-Coding session XX.XXXM-XX.XXXM. 
+Coding session 6.30AM-7.30AM. On to new kinds of statements, and learning more about the adaptability of Java.
 1. Switch https://codeshare.io/2433yL
 ### *4th August, 2018*
 ### *5th August, 2018*
