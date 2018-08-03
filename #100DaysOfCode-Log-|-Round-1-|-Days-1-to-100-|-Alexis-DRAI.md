@@ -49,6 +49,7 @@ Day 6! Playing around a little more with methods. This room is so hot, I hope I'
 ***
 Coding session 10.30PM-XX.XXXM.
 1. Method overloading https://codeshare.io/aY6lDY
+2. Seconds and minutes challenge https://codeshare.io/5e44Eb
 ### *3rd August, 2018*
 ### *4th August, 2018*
 ### *5th August, 2018*
