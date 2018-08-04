@@ -71,7 +71,8 @@ Day 8! Rounding up the control flow statements; brushing up on for loops and int
 ***
 Coding session 10PM-XX-XXXM.
 1. Sum 3 and 5 challenge https://codeshare.io/aY6RVR
-2. Sum odd 
+2. Sum odd range https://codeshare.io/2BDjKn
+3. While and do while
 ### *5th August, 2018*
 ### *6th August, 2018*
 ### *7th August, 2018*
