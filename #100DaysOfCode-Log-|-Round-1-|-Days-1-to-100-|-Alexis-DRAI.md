@@ -66,8 +66,12 @@ Coding session 2PM-8PM. For loop and switch statement.
 3. Number in word https://codeshare.io/aJygWR
 4. Number of days in month https://codeshare.io/5Q76le
 5. For loop https://codeshare.io/5e4jmA
-
 ### *4th August, 2018*
+Day 8! Rounding up the control flow statements; brushing up on for loops and introducing while and do while. I killed three mosquitoes today. Their blood shall flow freely upon the walls of my domus! If only I could have mosquito slaves to clean it up. Maybe I'll make it a mini ASCII project for day 100, we'll see if I still hate mosquitoes as much by then... Oh, who am I kidding?
+***
+Coding session 10PM-XX-XXXM.
+1. Sum 3 and 5 challenge https://codeshare.io/aY6RVR
+2. Sum odd 
 ### *5th August, 2018*
 ### *6th August, 2018*
 ### *7th August, 2018*
