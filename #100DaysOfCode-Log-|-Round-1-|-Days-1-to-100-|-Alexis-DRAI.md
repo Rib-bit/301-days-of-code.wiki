@@ -74,13 +74,15 @@ Coding session 10PM-00AM.
 2. Sum odd range https://codeshare.io/2BDjKn
 3. While and do while https://codeshare.io/an3rB1
 ### *5th August, 2018*
-Day 9! I dreamed that I had to put away my clean laundry in order to have my spacecraft's launch sequence execute. I know, right? There was an instructor, and he got my last name completely wrong. When I pointed it out, he changed my first name instead, and got that wrong too. I uhh... Whosoever can come up with a satisfying explanation is welcome to come to my house and eat my delicious oatmeal white chocolate chip cookies.  
+Day 9! I dreamed that I had to put away my clean laundry in order to have my spacecraft's launch sequence execute. I know, right? There was an instructor, and he got my last name completely wrong. When I pointed it out, he changed my first name instead, and got that wrong too. I uhh... Whosoever can come up with a satisfying explanation is welcome to come to my house and eat my delicious oatmeal white chocolate chip cookies. No, please, take the last one as well. They say it's the best one.  
 Anyway, coding. Still studying Java, had another look at while statements. After that, 9 exercises to complete. I'll probably be working on those tomorrow. 
 ***
-Coding session 3PM-6PM.
+Coding session 3PM-6PM. !!FUN!! with numbers. 
 1. Digit Sum Challenge https://codeshare.io/aJygLn
 2. Number Palindrome https://codeshare.io/5D7Bgp
 3. First and last digit sum https://codeshare.io/GA78d8
+4. Even digit sum https://codeshare.io/5e4YVl  
+And I'm off to scavenge from "bulky waste", a Sunday tradition ^^ free electronics, come on!
 ### *6th August, 2018*
 ### *7th August, 2018*
 ### *8th August, 2018*
