@@ -80,6 +80,7 @@ Anyway, coding. Still studying Java, had another look at while statements. After
 Coding session 3PM-6PM.
 1. Digit Sum Challenge https://codeshare.io/aJygLn
 2. Number Palindrome https://codeshare.io/5D7Bgp
+3. First and last digit sum https://codeshare.io/GA78d8
 ### *6th August, 2018*
 ### *7th August, 2018*
 ### *8th August, 2018*
