@@ -87,7 +87,7 @@ And I'm off to scavenge from "bulky waste", a Sunday tradition ^^ free electroni
 Day 10! For those wondering, last night's fishing trip didn't yield much. A couple of LEDs to fiddle with, some old software, a boombox and a DivX player. Vintage.  
 As for today : Java, Tim Buchalka's exercises. Fun with numbers, methods, and control flow statements; still. Still enjoying it too.
 ***
-Coding session 9.30PM-XX.XXXM.
+Coding session 9.30PM-1AM. Not my best coding session, I keep being bullheaded and trying to come up with the solution to the maths problems, while some may say I could be content with looking up the maths and then coming up with the programming to implement the solution. It would save me time right now - hours - but I would hate to not develop that familiarity with mathematical logic, and then need them some day when I'm coding 'for real', and be slowed down. Plus, I like those 'Aha!' moments that punctuate my studying sessions.
 1. Shared digit https://codeshare.io/allDMd
 2. Last digit checker https://codeshare.io/ayZ8eq
 3. Greatest common divisor https://codeshare.io/5ZwrYn
