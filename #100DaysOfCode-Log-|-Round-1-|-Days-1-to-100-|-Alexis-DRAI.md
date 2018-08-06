@@ -89,6 +89,8 @@ As for today : Java, Tim Buchalka's exercises. Fun with numbers, methods, and co
 ***
 Coding session 9.30PM-XX.XXXM.
 1. Shared digit https://codeshare.io/allDMd
+2. Last digit checker https://codeshare.io/ayZ8eq
+3. Greatest common divisor https://codeshare.io/5ZwrYn
 ### *7th August, 2018*
 ### *8th August, 2018*
 ### *9th August, 2018*
