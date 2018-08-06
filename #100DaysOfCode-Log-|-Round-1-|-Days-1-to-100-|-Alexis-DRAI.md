@@ -88,6 +88,7 @@ Day 10! For those wondering, last night's fishing trip didn't yield much. A coup
 As for today : Java, Tim Buchalka's exercises. Fun with numbers, methods, and control flow statements; still. Still enjoying it too.
 ***
 Coding session 9.30PM-XX.XXXM.
+1. Shared digit https://codeshare.io/allDMd
 ### *7th August, 2018*
 ### *8th August, 2018*
 ### *9th August, 2018*
