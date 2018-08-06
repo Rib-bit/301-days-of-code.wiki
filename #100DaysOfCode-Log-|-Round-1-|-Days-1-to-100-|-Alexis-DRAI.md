@@ -84,6 +84,10 @@ Coding session 3PM-6.30PM. !!FUN!! with numbers.
 4. Even digit sum https://codeshare.io/5e4YVl  
 And I'm off to scavenge from "bulky waste", a Sunday tradition ^^ free electronics, come on!
 ### *6th August, 2018*
+Day 10! For those wondering, last night's fishing trip didn't yield much. A couple of LEDs to fiddle with, some old software, a boombox and a DivX player. Vintage.  
+As for today : Java, Tim Buchalka's exercises. Fun with numbers, methods, and control flow statements; still. Still enjoying it too.
+***
+Coding session 9.30PM-XX.XXXM.
 ### *7th August, 2018*
 ### *8th August, 2018*
 ### *9th August, 2018*
