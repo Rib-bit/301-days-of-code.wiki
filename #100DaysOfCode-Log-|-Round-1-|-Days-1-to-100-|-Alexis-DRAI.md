@@ -15,9 +15,9 @@ pros : it's jogging my memory and walking me through those basics again. And I f
 cons : I may unlearn some JS basics in the process, and have to clean up and partition my cranial hard drive before I get back to my first programming language. Fine.
 ***
 Coding session 3PM - 5.30PM: Today, some more coding exercises : 
-1. Keywords and expressions https://codeshare.io/aY6nlM
-2. Statements, white space and indenting https://codeshare.io/5PgPgw
-3. If keyword and codeblocks https://codeshare.io/5e4mjK  
+1. [Keywords and expressions](https://codeshare.io/aY6nlM)
+2. [Statements, white space and indenting](https://codeshare.io/5PgPgw)
+3. [If keyword and codeblocks](https://codeshare.io/5e4mjK)
 Pizza break. I'll try and not talk about food here, as a general rule, but no promises. Anyway, methods will be handled 
 this evening or tomorrow.
 ### *30th July, 2018*
@@ -26,71 +26,71 @@ Day 3! Bring. It. Coding in the train this time, no IDE but I'll compile and exe
 Also, I'm now coding with a hornet in the room. Putting my Tom Cruise face on.
 ***
 Coding session 6.30PM-8PM & 10.30PM-00.00AM. On today's menu - methods :) some exercises :  
-1. Methods https://codeshare.io/Gbo7j7
-2. Methods again https://codeshare.io/5PgAmd
+1. [Methods](https://codeshare.io/Gbo7j7)
+2. [Methods again](https://codeshare.io/5PgAmd)
 ### *31st July, 2018*
 Day 4! Toeing the deadline there. I'll endeavour to make it a morning thing when possible.
 ***
 Coding session 11.30PM-02.30AM. I like methods
-1. More methods https://codeshare.io/G6lD4p
-2. MegaBytes converter https://codeshare.io/GLy6Wk
-3. Barking dog https://codeshare.io/ayZrJe
-4. Leap year https://codeshare.io/2pYe7x
+1. [More methods](https://codeshare.io/G6lD4p)
+2. [MegaBytes converter](https://codeshare.io/GLy6Wk)
+3. [Barking dog](https://codeshare.io/ayZrJe)
+4. [Leap year](https://codeshare.io/2pYe7x)
 ### *1st August, 2018*
 Day 5! I tried explaining to my grandfather how some of my web apps work. I've been told it's a good exercise, putting it all in layman's terms. Never mind the fact that my grandfather did assembly programming back in the day (he also used to insert punch cards in big ol' compiling machines, which really stirs my imagination for some reason). 
 ***
 Anyhoo, I took that opportunity to do some bug-squishing. My auto-quote web app works as intended now - I mostly added some padding to the "whole" div so that there wouldn't be a white band at the bottom, on larger viewports. And I finished the evening with some of Tim Buchalka's Java exercises.  
 Coding session 3PM-4PM & 9.30PM-11.30PM.
-1. Quote-o-matic 1.1 https://codepen.io/Rib-bit/pen/KZXeXR
-2. Decimal comparator https://codeshare.io/an3wbE
-3. Equal sum checker https://codeshare.io/GbopXV
-4. Teen number checker https://codeshare.io/Gq3Koz
+1. [Quote-o-matic 1.1](https://codepen.io/Rib-bit/pen/KZXeXR)
+2. [Decimal comparator](https://codeshare.io/an3wbE)
+3. [Equal sum checker](https://codeshare.io/GbopXV)
+4. [Teen number checker](https://codeshare.io/Gq3Koz)
 ### *2nd August, 2018*
 Day 6! Playing around a little more with methods. This room is so hot, I hope I'll never work in an office with AC ; otherwise all this torture resilience training will be for naught. Dunno why I feel the need to exaggerate, it's not that bad, really. It'll be sure to keep me up at least ^^
 ***
 Coding session 10.30PM-5.30AM. I hope that counts as "making it a morning thing"...
-1. Method overloading https://codeshare.io/aY6lDY
-2. Seconds and minutes challenge https://codeshare.io/5e44Eb
-3. Area calculator https://codeshare.io/5RyyNV
-4. Minutes to years and days calculator https://codeshare.io/am33AX
-5. Int equality printer https://codeshare.io/5NNNE4
-6. Playing cat https://codeshare.io/aY66vm
+1. [Method overloading](https://codeshare.io/aY6lDY)
+2. [Seconds and minutes challenge](https://codeshare.io/5e44Eb)
+3. [Area calculator](https://codeshare.io/5RyyNV)
+4. [Minutes to years and days calculator](https://codeshare.io/am33AX)
+5. [Int equality printer](https://codeshare.io/5NNNE4)
+6. [Playing cat](https://codeshare.io/aY66vm)
 ### *3rd August, 2018*
 Day 7! I could use a Java method to demonstrate that, at the end of this day, I will be one whole week into my 100 Days Of Code challenge! Except I might need a better understanding of the language, aaaand to brush up on methods of rigorous mathematical demonstration. Anyway, still working on the different ways to manipulate data through Java methods. While I'm off topic though : if you don't sleep when it's hot and you have a homemade-cookie craving, do you not sleep in real life either? All right, I may get a touch loopy here if I don't get an early night "today", but never fear. As long as my *code* doesn't inherit that very same loopy quality. 
 ***
 Coding session 6.30AM-7.30AM. On to new kinds of statements, and learning more about the adaptability of Java.
-1. Switch https://codeshare.io/2433yL  
+1. [Switch](https://codeshare.io/2433yL)  
 Coming back to this before the day is over. Good night, World!  
 Coding session 2PM-8PM. For loop and switch statement. 
-2. Day of the week challenge https://codeshare.io/adojdR
-3. Number in word https://codeshare.io/aJygWR
-4. Number of days in month https://codeshare.io/5Q76le
-5. For loop https://codeshare.io/5e4jmA
+2. [Day of the week challenge](https://codeshare.io/adojdR)
+3. [Number in word](https://codeshare.io/aJygWR)
+4. [Number of days in month](https://codeshare.io/5Q76le)
+5. [For loop](https://codeshare.io/5e4jmA)
 ### *4th August, 2018*
 Day 8! Rounding up the control flow statements; brushing up on for loops and introducing while and do while. I killed three mosquitoes today. Their blood shall flow freely upon the walls of my domus! If only I could have mosquito slaves to clean it up. Maybe I'll make it a mini ASCII project for day 100, we'll see if I still hate mosquitoes as much by then... Oh, who am I kidding?
 ***
 Coding session 10PM-00AM.
-1. Sum 3 and 5 challenge https://codeshare.io/aY6RVR
-2. Sum odd range https://codeshare.io/2BDjKn
-3. While and do while https://codeshare.io/an3rB1
+1. [Sum 3 and 5 challenge](https://codeshare.io/aY6RVR)
+2. [Sum odd range](https://codeshare.io/2BDjKn)
+3. [While and do while](https://codeshare.io/an3rB1)
 ### *5th August, 2018*
 Day 9! I dreamed that I had to put away my clean laundry in order to have my spacecraft's launch sequence execute. I know, right? There was an instructor, and he got my last name completely wrong. When I pointed it out, he changed my first name instead, and got that wrong too. I uhh... Whosoever can come up with a satisfying explanation is welcome to come to my house and eat my delicious oatmeal white chocolate chip cookies. No, please, take the last one as well. They say it's the best one.  
 Anyway, coding. Still studying Java, had another look at while statements. After that, 9 exercises to complete. I'll probably be working on those tomorrow. 
 ***
 Coding session 3PM-6.30PM. !!FUN!! with numbers. 
-1. Digit Sum Challenge https://codeshare.io/aJygLn
-2. Number Palindrome https://codeshare.io/5D7Bgp
-3. First and last digit sum https://codeshare.io/GA78d8
-4. Even digit sum https://codeshare.io/5e4YVl  
+1. [Digit Sum Challenge](https://codeshare.io/aJygLn)
+2. [Number Palindrome](https://codeshare.io/5D7Bgp)
+3. [First and last digit sum](https://codeshare.io/GA78d8)
+4. [Even digit sum](https://codeshare.io/5e4YVl)  
 And I'm off to scavenge from "bulky waste", a Sunday tradition ^^ free electronics, come on!
 ### *6th August, 2018*
 Day 10! For those wondering, last night's fishing trip didn't yield much. A couple of LEDs to fiddle with, some old software, a boombox and a DivX player. Vintage.  
 As for today : Java, Tim Buchalka's exercises. Fun with numbers, methods, and control flow statements; still. Still enjoying it too.
 ***
 Coding session 9.30PM-1AM. Not my best coding session, I keep being bullheaded and trying to come up with the solution to the maths problems, while some may say I could be content with looking up the maths and then coming up with the programming to implement the solution. It would save me time right now - hours - but I would hate to not develop that familiarity with mathematical logic, and then need them some day when I'm coding 'for real', and be slowed down. Plus, I like those 'Aha!' moments that punctuate my studying sessions.
-1. Shared digit https://codeshare.io/allDMd
-2. Last digit checker https://codeshare.io/ayZ8eq
-3. Greatest common divisor https://codeshare.io/5ZwrYn
+1. [Shared digit](https://codeshare.io/allDMd)
+2. [Last digit checker](https://codeshare.io/ayZ8eq)
+3. [Greatest common divisor](https://codeshare.io/5ZwrYn)
 ### *7th August, 2018*
 ### *8th August, 2018*
 ### *9th August, 2018*
