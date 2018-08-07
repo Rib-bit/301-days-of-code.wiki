@@ -95,7 +95,8 @@ Coding session 9.30PM-1AM. Not my best coding session, I keep being bullheaded a
 Day 11! I kinda really wanna get rid of these exercises and move on, but I must be patient. Bring it!
 ***
 Coding session 10PM-XX.XXXM.
-1. https://codeshare.io/5Xvdkj
+1. [Print factors](https://codeshare.io/5Xvdkj)
+2. [Perfect numbers](https://codeshare.io/2pYx00)
 ### *8th August, 2018*
 ### *9th August, 2018*
 ### *10th August, 2018*
