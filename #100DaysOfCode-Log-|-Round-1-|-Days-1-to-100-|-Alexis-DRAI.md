@@ -92,6 +92,10 @@ Coding session 9.30PM-1AM. Not my best coding session, I keep being bullheaded a
 2. [Last digit checker](https://codeshare.io/ayZ8eq)
 3. [Greatest common divisor](https://codeshare.io/5ZwrYn)
 ### *7th August, 2018*
+Day 11! I kinda really wanna get rid of these exercises and move on, but I must be patient. Bring it!
+***
+Coding session 10PM-XX.XXXM.
+1. https://codeshare.io/5Xvdkj
 ### *8th August, 2018*
 ### *9th August, 2018*
 ### *10th August, 2018*
