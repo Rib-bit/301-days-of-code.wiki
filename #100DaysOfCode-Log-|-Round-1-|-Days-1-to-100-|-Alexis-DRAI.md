@@ -102,10 +102,11 @@ That last one felt rough. Back to coding in the morning for me, I need all of my
 ### *8th August, 2018*
 Day 12! How  I missed Tim's voice after three days! Today, more data handling, specifically parsing values from strings.
 ***
-Coding session 4.30PM-XX.XXXM.
+Coding session 4.30PM-8PM & 10PM-XX.XXXM.
 1. [Parsing values from string](https://codeshare.io/5D7zR3)
 2. [Barely overcoming coder's block with this Flour packer](https://codeshare.io/5e4x6A)
 3. [Largest prime factor. Not gluten-free (spaghetti code...)](https://codeshare.io/a33qRD)
+4. [Diagonal star. Not too bad this time](https://codeshare.io/aJyJ7E)
 ### *9th August, 2018*
 ### *10th August, 2018*
 ### *11th August, 2018*
