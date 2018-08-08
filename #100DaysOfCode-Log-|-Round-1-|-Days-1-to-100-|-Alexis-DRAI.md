@@ -100,6 +100,10 @@ Coding session 10PM-1.30AM.
 3. [Number to words](https://codeshare.io/5e4xVr)  
 That last one felt rough. Back to coding in the morning for me, I need all of my brain for this if I want to move along at a resonable pace. Almost reached 1/5th of my Java course ^^ I grossly underestimated how much time this would take, but this is good. I'm getting bang for my buck, and learning a *lot.*
 ### *8th August, 2018*
+Day 12! How  I missed Tim's voice after three days! Today, more data handling, specifically parsing values from strings.
+***
+Coding session 4.30PM-XX.XXXM.
+1. [Parsing values from string](https://codeshare.io/5D7zR3)
 ### *9th August, 2018*
 ### *10th August, 2018*
 ### *11th August, 2018*
