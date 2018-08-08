@@ -105,6 +105,7 @@ Day 12! How  I missed Tim's voice after three days! Today, more data handling, s
 Coding session 4.30PM-XX.XXXM.
 1. [Parsing values from string](https://codeshare.io/5D7zR3)
 2. [Barely overcoming coder's block with this Flour packer](https://codeshare.io/5e4x6A)
+3. [Largest prime factor. Not gluten-free (spaghetti code...)](https://codeshare.io/a33qRD)
 ### *9th August, 2018*
 ### *10th August, 2018*
 ### *11th August, 2018*
