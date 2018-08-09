@@ -112,7 +112,10 @@ Coding session 4.30PM-8PM & 10PM-4AM.
 ### *9th August, 2018*
 Day 13! 21% through my Java course. It's becoming more and more interesting, and I'm getting to do stuff that seemed way above my skills a few days ago. I find the 100DaysOfCode community generally pleasant and encouraging. 
 ***
+Coding session 9.30PM-XX.XXXM.
 1. [Min and max input challenge](https://codeshare.io/29rxo8)
+2. [Classes](https://codeshare.io/ayZbee)
+3. [More classes]()
 ### *10th August, 2018*
 ### *11th August, 2018*
 ### *12th August, 2018*
