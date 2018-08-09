@@ -17,7 +17,7 @@ cons : I may unlearn some JS basics in the process, and have to clean up and par
 Coding session 3PM - 5.30PM: Today, some more coding exercises : 
 1. [Keywords and expressions](https://codeshare.io/aY6nlM)
 2. [Statements, white space and indenting](https://codeshare.io/5PgPgw)
-3. [If keyword and codeblocks](https://codeshare.io/5e4mjK)
+3. [If keyword and codeblocks](https://codeshare.io/5e4mjK)  
 Pizza break. I'll try and not talk about food here, as a general rule, but no promises. Anyway, methods will be handled 
 this evening or tomorrow.
 ### *30th July, 2018*
