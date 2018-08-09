@@ -110,6 +110,9 @@ Coding session 4.30PM-8PM & 10PM-4AM.
 5. [Reading user input](https://codeshare.io/2KvXo7)
 6. [Reading user input challenge](https://codeshare.io/adoWMR)
 ### *9th August, 2018*
+Day 13! 21% through my Java course. It's becoming more and more interesting, and I'm getting to do stuff that seemed way above my skills a few days ago. I find the 100DaysOfCode community generally pleasant and encouraging. 
+***
+1. [Min and max challenge]()
 ### *10th August, 2018*
 ### *11th August, 2018*
 ### *12th August, 2018*
