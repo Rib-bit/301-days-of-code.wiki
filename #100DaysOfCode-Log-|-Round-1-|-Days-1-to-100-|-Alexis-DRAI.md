@@ -115,7 +115,6 @@ Day 13! 21% through my Java course. It's becoming more and more interesting, and
 Coding session 9.30PM-XX.XXXM.
 1. [Min and max input challenge](https://codeshare.io/29rxo8)
 2. [Classes](https://codeshare.io/ayZbee)
-3. [More classes]()
 ### *10th August, 2018*
 ### *11th August, 2018*
 ### *12th August, 2018*
