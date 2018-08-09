@@ -100,13 +100,14 @@ Coding session 10PM-1.30AM.
 3. [Number to words](https://codeshare.io/5e4xVr)  
 That last one felt rough. Back to coding in the morning for me, I need all of my brain for this if I want to move along at a resonable pace. Almost reached 1/5th of my Java course ^^ I grossly underestimated how much time this would take, but this is good. I'm getting bang for my buck, and learning a *lot.*
 ### *8th August, 2018*
-Day 12! How  I missed Tim's voice after three days! Today, more data handling, specifically parsing values from strings.
+Day 12! How  I missed Tim's dulcet tones and springy Australian accent after these last three days! Today, more data handling, specifically parsing values from strings, juggling with statements to get desired results, and introducing interactivity with the user.
 ***
-Coding session 4.30PM-8PM & 10PM-XX.XXXM.
+Coding session 4.30PM-8PM & 10PM-2AM.
 1. [Parsing values from string](https://codeshare.io/5D7zR3)
 2. [Barely overcoming coder's block with this Flour packer](https://codeshare.io/5e4x6A)
 3. [Largest prime factor. Not gluten-free (spaghetti code...)](https://codeshare.io/a33qRD)
 4. [Diagonal star. Not too bad this time](https://codeshare.io/aJyJ7E)
+5. [Reading user input](https://codeshare.io/2KvXo7)
 ### *9th August, 2018*
 ### *10th August, 2018*
 ### *11th August, 2018*
