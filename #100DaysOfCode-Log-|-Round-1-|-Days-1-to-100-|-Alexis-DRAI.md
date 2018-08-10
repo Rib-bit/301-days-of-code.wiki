@@ -113,9 +113,17 @@ Coding session 4.30PM-8PM & 10PM-4AM.
 Day 13! 21% through my Java course. It's becoming more and more interesting, and I'm getting to do stuff that seemed way above my skills a few days ago. I find the 100DaysOfCode community generally pleasant and encouraging. 
 ***
 Coding session 9.30PM-11PM.
-1. [Min and max input challenge](https://codeshare.io/29rxo8)
-2. [Classes](https://codeshare.io/ayZbee)
+1. [Min and max input challenge](https://codeshare.io/29rxo8)  
+Thus starts the next session - Object-Oriented Programming. One issue : I'm using Notepad++ to write, compile and execute my Java programs, and I cannot figure out how to use packages with N++ yet. After doing some research, I decided to just go ahead and start using an IDE, and tune it so my weak CPU doesn't start emitting smoke ^^'. Tomorrow, I learn about IntelliJ IDEA!
 ### *10th August, 2018*
+Day 14! Still 21% through my Java course. The reason is that I've been learning about the IntelliJ Integrated Development Environment. It appears necessary until I understand better how packages can be set up manually with N++. Anyway, I find good reasons for doing things manually, and I also want to learn how to use an IDE, so I'm winning either way.
+***
+Learning session 5PM-7PM.
+1. Editor basics
+2. Code completion
+3. Refactorings
+4. Code assistance
+5. Navigation
 ### *11th August, 2018*
 ### *12th August, 2018*
 ### *13th August, 2018*
