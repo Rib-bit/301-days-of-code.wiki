@@ -128,6 +128,11 @@ Learning session 5PM-7PM.
 Coding session 1AM-2.30AM. Getting started with classes used in constructing new instances of an object. It feels good to start tackling OOP.
 1. [Classes](https://codeshare.io/ayZbee)
 ### *11th August, 2018*
+Day 15%! 22% through my Java course. Trudging along, having fun with it though. Today's session was dedicated to constructors and classes. I learned some useful heuristics, and got a better handle on the 'this' keyword and the possibilities it opens up.
+***
+Coding session 11PM-1AM.
+1. [Constructors 1/2](https://codeshare.io/2EVXPo)
+2. [Constructors 2/2](https://codeshare.io/axZobP)
 ### *12th August, 2018*
 ### *13th August, 2018*
 ### *14th August, 2018*
