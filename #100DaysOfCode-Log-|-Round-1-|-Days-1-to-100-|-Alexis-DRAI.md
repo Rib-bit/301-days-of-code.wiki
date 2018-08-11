@@ -123,7 +123,10 @@ Learning session 5PM-7PM.
 2. Code completion
 3. Refactorings
 4. Code assistance
-5. Navigation
+5. Navigation  
+***
+Coding session 1AM-2.30AM. Getting started with classes used in constructing new instances of an object. It feels good to start tackling OOP.
+1. [Classes](https://codeshare.io/ayZbee)
 ### *11th August, 2018*
 ### *12th August, 2018*
 ### *13th August, 2018*
