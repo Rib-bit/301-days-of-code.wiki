@@ -147,6 +147,15 @@ Coding session 10PM-2AM.
 8. [this() vs. super() 4/4 - Shape](https://codeshare.io/5w3bLK)
 9. [Method overloading vs. method overriding](https://codeshare.io/29rB8K)
 ### *13th August, 2018*
+Day 17! 25% through my Java course. Static vs. instance methods and variables for starters, followed by a challenge on inheritance.
+***
+Coding session 11.30PM-4AM.
+1. [Static & instance methods](https://codeshare.io/5D7wmm)
+2. [Static & instance variables](https://codeshare.io/5g4EdV)
+3. [Inheritance 1/4](https://codeshare.io/aVOQY6)
+4. [Inheritance 2/4](https://codeshare.io/2EV9lN)
+5. [Inheritance 3/4](https://codeshare.io/5My3YR)
+6. [Inheritance 4/4](https://codeshare.io/axZEwX)
 ### *14th August, 2018*
 ### *15th August, 2018*
 ### *16th August, 2018*
