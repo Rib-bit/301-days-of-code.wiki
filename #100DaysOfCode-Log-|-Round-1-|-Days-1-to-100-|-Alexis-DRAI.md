@@ -3,7 +3,7 @@
 Day 18! 95/381 through my Java course. Today was composition, which clarified a lot of things actually. I felt constrained when practicing instancing with inheritance only, and this felt a lot better. Positive stuff all around.
 ***
 Coding session 10PM-00AM.
-1. [Composition 1/12 - tests]()
+1. [Composition 1/12 - tests](https://codeshare.io/2WzYjd)
 2. [Composition 2/12 - PC]()
 3. [Composition 3/12 - Case]()
 4. [Composition 4/12 - Monitor]()
