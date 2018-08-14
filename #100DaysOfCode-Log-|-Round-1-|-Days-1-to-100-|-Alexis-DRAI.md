@@ -1,5 +1,20 @@
 # #100DaysOfCode Log  
-
+### *14th August, 2018*
+Day 18! 95/381 through my Java course. Today was composition, which clarified a lot of things actually. I felt constrained when practicing instancing with inheritance only, and this felt a lot better. Positive stuff all around.
+***
+Coding session 10PM-00AM.
+1. [Composition 1/12 - tests]()
+2. [Composition 2/12 - PC]()
+3. [Composition 3/12 - Case]()
+4. [Composition 4/12 - Monitor]()
+5. [Composition 5/12 - Motherboard]()
+6. [Composition 6/12 - Dimensions]()
+7. [Composition 7/12 - Resolution]()
+8. [Composition 8/12 - Room]()
+9. [Composition 9/12 - Living room]()
+10. [Composition 10/12 - Plant]()
+11. [Composition 11/12 - Table]()
+12. [Composition 12/12 - Drawer]()
 ### *13th August, 2018*
 Day 17! 25% through my Java course. Static vs. instance methods and variables for starters, followed by a challenge on inheritance.
 ***
