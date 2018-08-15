@@ -3,18 +3,18 @@
 Day 18! 95/381 through my Java course. Today was composition, which clarified a lot of things actually. I felt constrained when practicing instancing with inheritance only, and this felt a lot better. Positive stuff all around.
 ***
 Coding session 10PM-00AM.
-1. [Composition 1/12 - tests](https://codeshare.io/2WzYjd)
-2. [Composition 2/12 - PC]()
-3. [Composition 3/12 - Case]()
-4. [Composition 4/12 - Monitor]()
-5. [Composition 5/12 - Motherboard]()
-6. [Composition 6/12 - Dimensions]()
-7. [Composition 7/12 - Resolution]()
-8. [Composition 8/12 - Room]()
-9. [Composition 9/12 - Living room]()
-10. [Composition 10/12 - Plant]()
-11. [Composition 11/12 - Table]()
-12. [Composition 12/12 - Drawer]()
+1. [Composition 1/12 - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/Tests.java)
+2. [Composition 2/12 - PC](https://github.com/Rib-bit/100-days-of-code/blob/master/PC.java)
+3. [Composition 3/12 - Case](https://github.com/Rib-bit/100-days-of-code/blob/master/Case.java)
+4. [Composition 4/12 - Monitor](https://github.com/Rib-bit/100-days-of-code/blob/master/Monitor.java)
+5. [Composition 5/12 - Motherboard](https://github.com/Rib-bit/100-days-of-code/blob/master/Motherboard.java)
+6. [Composition 6/12 - Dimensions](https://github.com/Rib-bit/100-days-of-code/blob/master/Dimensions.java)
+7. [Composition 7/12 - Resolution](https://github.com/Rib-bit/100-days-of-code/blob/master/Resolution.java)
+8. [Composition 8/12 - Room](https://github.com/Rib-bit/100-days-of-code/blob/master/Room.java)
+9. [Composition 9/12 - Living room](https://github.com/Rib-bit/100-days-of-code/blob/master/LivingRoom.java)
+10. [Composition 10/12 - Plant](https://github.com/Rib-bit/100-days-of-code/blob/master/Plant.java)
+11. [Composition 11/12 - Table](https://github.com/Rib-bit/100-days-of-code/blob/master/Table.java)
+12. [Composition 12/12 - Drawer](https://github.com/Rib-bit/100-days-of-code/blob/master/Drawer.java)
 ### *13th August, 2018*
 Day 17! 25% through my Java course. Static vs. instance methods and variables for starters, followed by a challenge on inheritance.
 ***
