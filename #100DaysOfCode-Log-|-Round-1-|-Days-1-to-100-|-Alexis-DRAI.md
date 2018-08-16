@@ -1,4 +1,10 @@
 # #100DaysOfCode Log  
+### *16th August, 2018*
+Day 20! 99/381 through my Java course. I worked on polymorphism for a couple of hours, but I need to do some extra research. The exercises themselves seemed straightforward, but I wouldn't be really able to point out confidently which statements illustrate the use of polymorphism, except for the method overriding.
+***
+Coding session 5.30PM-8.30PM
+1. [Polymorphism 1/2 - Movies](https://github.com/Rib-bit/100-days-of-code/blob/master/Polymorphism.java)
+1. [Polymorphism 2/2 - Car (challenge)](https://github.com/Rib-bit/100-days-of-code/blob/master/Car.java)
 ### *15th August, 2018*
 Day 19! 97/381 through my Java course. Took my time with this one - encapsulation. Seems rather obvious, no doubt I'll get some of it wrong some day, and maybe learn from that mistake. I polished my Printer class for a few hours, experimenting with Java and IntelliJ's functionalities.
 ***
