@@ -1,4 +1,12 @@
 # #100DaysOfCode Log  
+### *15th August, 2018*
+Day 19! 97/381 through my Java course. Took my time with this one - encapsulation. Seems rather obvious, no doubt I'll get some of it wrong some day, and maybe learn from that mistake. I polished my Printer class for a few hours, experimenting with Java and IntelliJ's functionalities.
+***
+Coding session 6PM-7PM & 11PM-3.30AM
+1. [Encapsulation 1/4 - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/TestsEncapsulation.java)
+2. [Encapsulation 2/4 - Player](https://github.com/Rib-bit/100-days-of-code/blob/master/Player.java)
+3. [Encapsulation 3/4 - PlayerEnhanced](https://github.com/Rib-bit/100-days-of-code/blob/master/PlayerEnhanced.java)
+4. [Encapsulation 4/4 - Printer](https://github.com/Rib-bit/100-days-of-code/blob/master/Printer.java)
 ### *14th August, 2018*
 Day 18! 95/381 through my Java course. Today was composition, which clarified a lot of things actually. I felt constrained when practicing instancing with inheritance only, and this felt a lot better. Positive stuff all around.
 ***
