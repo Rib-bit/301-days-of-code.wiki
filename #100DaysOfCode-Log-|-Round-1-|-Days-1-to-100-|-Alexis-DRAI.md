@@ -8,9 +8,9 @@ Hardware and research session 3PM-6.30PM
 3. Diagnosing the components real quick with performance monitor
 ***
 Coding session 00AM-5AM
-1. (OOP Mastery 1/3 - Hamburger)[https://github.com/Rib-bit/100-days-of-code/blob/master/Hamburger.java]
-1. (OOP Mastery 2/3 - Healthy Burger)[https://github.com/Rib-bit/100-days-of-code/blob/master/HealthyBurger.java]
-1. (OOP Mastery 3/3 - Deluxe Burger)[https://github.com/Rib-bit/100-days-of-code/blob/master/DeluxeBurger.java]
+1. [OOP Mastery 1/3 - Hamburger](https://github.com/Rib-bit/100-days-of-code/blob/master/Hamburger.java)
+1. [OOP Mastery 2/3 - Healthy Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/HealthyBurger.java)
+1. [OOP Mastery 3/3 - Deluxe Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/DeluxeBurger.java)
 ### *16th August, 2018*
 Day 20! 99/381 through my Java course. I worked on polymorphism for a couple of hours, but I need to do some extra research. The exercises themselves seemed straightforward, but I wouldn't be really able to point out confidently which statements illustrate the use of polymorphism, except for the method overriding.
 ***
