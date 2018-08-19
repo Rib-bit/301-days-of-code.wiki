@@ -1,4 +1,11 @@
 # #100DaysOfCode Log  
+### *18th August, 2018*
+Day 22! 103/381 through my Java course. I certainly feel that it's taking me longer to get through the note-taking and exercises than it used to at the beginning. First contact with arrays (except the practice I got with JavaScript), it's exciting to see progress, even painful progress. Tonight didn't go too swimmingly, I insisted again on not doing research and trying to solve the problem with what's in my head only.
+***
+Coding session 11PM-4.30AM
+1. [Arrays 1/3 - Arrays](https://github.com/Rib-bit/100-days-of-code/blob/master/Arrays.java)
+1. [Arrays 2/3 - Array challenge](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayChallenge.java)
+1. [Arrays 3/3 - Array challenge draft (ouch)](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayChallengeDraft.java)
 ### *17th August, 2018*
 Day 21! 101/381 through my Java course. I spent the better part of the day working on hardware, as an acquaintance has asked me to bypass their password and do some troubleshooting on an old laptop. Late night coding ensued, with a "OOP Master challenge." The challenge was in implementing everything I'd learnt about OOP in one example, and it was indeed quite interesting. I erred on the side of not using setters for instance, and later found out that the instructor did, thus sticking more closely to the instructions. I need to learn more before I can assess the importance of this detail. Cool stuff though.
 ***
@@ -8,9 +15,10 @@ Hardware and research session 3PM-6.30PM
 3. Diagnosing the components real quick with performance monitor
 ***
 Coding session 00AM-5AM
-1. [OOP Mastery 1/3 - Hamburger](https://github.com/Rib-bit/100-days-of-code/blob/master/Hamburger.java)
-1. [OOP Mastery 2/3 - Healthy Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/HealthyBurger.java)
-1. [OOP Mastery 3/3 - Deluxe Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/DeluxeBurger.java)
+1. [OOP Mastery - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/BurgerTests.java)
+2. [OOP Mastery 1/3 - Hamburger](https://github.com/Rib-bit/100-days-of-code/blob/master/Hamburger.java)
+3. [OOP Mastery 2/3 - Healthy Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/HealthyBurger.java)
+4. [OOP Mastery 3/3 - Deluxe Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/DeluxeBurger.java)
 ### *16th August, 2018*
 Day 20! 99/381 through my Java course. I worked on polymorphism for a couple of hours, but I need to do some extra research. The exercises themselves seemed straightforward, but I wouldn't be really able to point out confidently which statements illustrate the use of polymorphism, except for the method overriding.
 ***
