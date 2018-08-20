@@ -1,4 +1,11 @@
 # #100DaysOfCode Log  
+### *20th August, 2018*
+Day 24! 108/381 through my Java course. Thank Oracle for the ArrayList class! I've been talking about useful, optimized inbuilt methods, and now I get all that I wished for. I think I like it.
+***
+Coding session 10.30PM-1AM
+1. [Arrays - Reverse](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayReverse.java)
+2. [Arrays - Resize](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayResize.java)
+3. [ArrayList - GroceryList](https://github.com/Rib-bit/100-days-of-code/blob/master/GroceryList.java)
 ### *19th August, 2018*
 Day 23! 106/381 through my Java course. Arrays aren't that scary, I just tend to get mixed up with scope when using loops within loops - and there's a lot of inbuilt methods that can change the game, so many that I often don't know about them.
 ***
@@ -6,9 +13,7 @@ Coding session 4PM-6PM
 1. [Arrays - Recap](https://github.com/Rib-bit/100-days-of-code/blob/master/ArraysRecap.java)
 2. [Reference types / value types](https://github.com/Rib-bit/100-days-of-code/blob/master/ReferenceVsValueTypes.java)
 3. [Minimum element challenge](https://github.com/Rib-bit/100-days-of-code/blob/master/MinElementChallenge.java)  
-Sunday evening means... Scavenging session! not-too-old electronic parts, come on! More this evening.
-*** 
-Coding session XX.XXXM-XX.XXXM
+Sunday evening means... Scavenging session! not-too-old electronic parts, come on! 
 ### *18th August, 2018*
 Day 22! 103/381 through my Java course. I certainly feel that it's taking me longer to get through the note-taking and exercises than it used to at the beginning. First contact with arrays (except the practice I got with JavaScript), it's exciting to see progress, even painful progress. Tonight didn't go too swimmingly, I insisted again on not doing research and trying to solve the problem with what's in my head only.
 ***
