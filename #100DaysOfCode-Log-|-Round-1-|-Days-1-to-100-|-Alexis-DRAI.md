@@ -1,4 +1,4 @@
-# #100DaysOfCode Log  
+# 100 Days of Code - Complete Java Masterclass - Log  
 ### *20th August, 2018*
 Day 24! 108/381 through my Java course. Thank Oracle for the ArrayList class! I've been talking about useful, optimized inbuilt methods, and now I get all that I wished for. I think I like it.
 ***
