@@ -1,4 +1,10 @@
 # 100 Days of Code - Complete Java Masterclass  
+### *21st August, 2018*
+Day 25! 110/381 through my Java course. Worked some more on the ArrayList class, and did some extra work on encapsulation in that context. I need to turn in for the night, lest I doze off while typing. I'll try to get some serious work done tomorrow, though.
+***
+Coding session 1AM-2.30AM
+1. [ArrayList - GroceryList - Encapsulated and enhanced](https://github.com/Rib-bit/100-days-of-code/blob/master/GroceryListEncaps.java)
+2. [ArrayList - GroceryList - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/GroceryListMain.java)
 ### *20th August, 2018*
 Day 24! 108/381 through my Java course. Thank Oracle for the ArrayList class! I've been talking about useful, optimized inbuilt methods, and now I get all that I wished for. I think I like it.
 ***
