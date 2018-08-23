@@ -1,4 +1,14 @@
 # 100 Days of Code - Complete Java Masterclass  
+### *22nd August, 2018*
+Day 26! 114/381 through my Java course. ArrayList, encapsulation, wrapping up challenge. Cool stuff, some success, a little too much duplicated code. I need to think ahead before I start typing. Hoping it'll come more easily with practice.  
+On a more material note, I just upgraded my RAM on the old laptop. It sure feels great to be able to open chrome and do some research while my IDE is still open!
+***
+Coding session 11PM-4AM
+1. [ArrayList Challenge - Contacts](https://github.com/Rib-bit/100-days-of-code/blob/master/Contacts.java)
+2. [ArrayList Challenge - MobilePhone](https://github.com/Rib-bit/100-days-of-code/blob/master/MobilePhone.java)
+3. [ArrayList Solution - Contacts](https://github.com/Rib-bit/100-days-of-code/blob/master/ContactsTim.java)
+4. [ArrayList Solution - MobilePhone](https://github.com/Rib-bit/100-days-of-code/blob/master/MobilePhoneTim.java)
+5. [ArrayList Solution - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/MobilePhoneTimMain.java)
 ### *21st August, 2018*
 Day 25! 110/381 through my Java course. Worked some more on the ArrayList class, and did some extra work on encapsulation in that context. I need to turn in for the night, lest I doze off while typing. I'll try to get some serious work done tomorrow, though.
 ***
