@@ -1,5 +1,16 @@
 # 100 Days of Code - Complete Java Masterclass  
 ### *22nd August, 2018*
+Day 26! 118/381 through my Java course. More ArrayList and encapsulation, with a bit of autoboxing and unboxing on top. I have been looking out harder for duplicated code. This time my code looked a lot like the intructor's at the end. Still loving Java, and still feeling unfettered after doubling my RAM. got to keep moving!
+***
+Coding session 5.30PM-8PM & 11PM-3AM
+1. [Autoboxing and unboxing](https://github.com/Rib-bit/100-days-of-code/blob/master/Autoboxing.java)
+2. [Banking Challenge - Customer](https://github.com/Rib-bit/100-days-of-code/blob/master/Customer.java)
+3. [Banking Challenge - Branch](https://github.com/Rib-bit/100-days-of-code/blob/master/Branch.java)
+4. [Banking Challenge - Bank](https://github.com/Rib-bit/100-days-of-code/blob/master/Bank.java)
+5. [Banking Challenge Solution - Customer](https://github.com/Rib-bit/100-days-of-code/blob/master/CustomerTim.java)
+6. [Banking Challenge Solution - Branch](https://github.com/Rib-bit/100-days-of-code/blob/master/BranchTim.java)
+7. [Banking Challenge Solution - Bank](https://github.com/Rib-bit/100-days-of-code/blob/master/BankTim.java)
+### *22nd August, 2018*
 Day 26! 114/381 through my Java course. ArrayList, encapsulation, wrapping up challenge. Cool stuff, some success, a little too much duplicated code. I need to think ahead before I start typing. Hoping it'll come more easily with practice.  
 On a more material note, I just upgraded my RAM on the old laptop. It sure feels great to be able to open chrome and do some research while my IDE is still open!
 ***
