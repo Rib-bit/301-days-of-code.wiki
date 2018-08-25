@@ -54,9 +54,9 @@ Sunday evening means... Scavenging session! not-too-old electronic parts, come o
 Day 22! 103/381 through my Java course. I certainly feel that it's taking me longer to get through the note-taking and exercises than it used to at the beginning. First contact with arrays (except the practice I got with JavaScript), it's exciting to see progress, even painful progress. Tonight didn't go too swimmingly, I insisted again on not doing research and trying to solve the problem with what's in my head only.
 ***
 Coding session 11PM-4.30AM
-1. [Arrays 1/3 - Arrays](https://github.com/Rib-bit/100-days-of-code/blob/master/Arrays.java)
-1. [Arrays 2/3 - Array challenge](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayChallenge.java)
-1. [Arrays 3/3 - Array challenge draft (ouch)](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayChallengeDraft.java)
+1. [Arrays - Arrays](https://github.com/Rib-bit/100-days-of-code/blob/master/Arrays.java)
+1. [Arrays - Array challenge](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayChallenge.java)
+1. [Arrays - Array challenge draft (ouch)](https://github.com/Rib-bit/100-days-of-code/blob/master/ArrayChallengeDraft.java)
 ### *17th August, 2018*
 Day 21! 101/381 through my Java course. I spent the better part of the day working on hardware, as an acquaintance has asked me to bypass their password and do some troubleshooting on an old laptop. Late night coding ensued, with a "OOP Master challenge." The challenge was in implementing everything I'd learnt about OOP in one example, and it was indeed quite interesting. I erred on the side of not using setters for instance, and later found out that the instructor did, thus sticking more closely to the instructions. I need to learn more before I can assess the importance of this detail. Cool stuff though.
 ***
@@ -67,68 +67,68 @@ Hardware and research session 3PM-6.30PM
 ***
 Coding session 00AM-5AM
 1. [OOP Mastery - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/BurgerTests.java)
-2. [OOP Mastery 1/3 - Hamburger](https://github.com/Rib-bit/100-days-of-code/blob/master/Hamburger.java)
-3. [OOP Mastery 2/3 - Healthy Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/HealthyBurger.java)
-4. [OOP Mastery 3/3 - Deluxe Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/DeluxeBurger.java)
+2. [OOP Mastery - Hamburger](https://github.com/Rib-bit/100-days-of-code/blob/master/Hamburger.java)
+3. [OOP Mastery - Healthy Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/HealthyBurger.java)
+4. [OOP Mastery - Deluxe Burger](https://github.com/Rib-bit/100-days-of-code/blob/master/DeluxeBurger.java)
 ### *16th August, 2018*
 Day 20! 99/381 through my Java course. I worked on polymorphism for a couple of hours, but I need to do some extra research. The exercises themselves seemed straightforward, but I wouldn't be really able to point out confidently which statements illustrate the use of polymorphism, except for the method overriding.
 ***
 Coding session 5.30PM-8.30PM
-1. [Polymorphism 1/2 - Movies](https://github.com/Rib-bit/100-days-of-code/blob/master/Polymorphism.java)
-1. [Polymorphism 2/2 - Car (challenge)](https://github.com/Rib-bit/100-days-of-code/blob/master/Car.java)
+1. [Polymorphism - Movies](https://github.com/Rib-bit/100-days-of-code/blob/master/Polymorphism.java)
+1. [Polymorphism - Car (challenge)](https://github.com/Rib-bit/100-days-of-code/blob/master/Car.java)
 ### *15th August, 2018*
 Day 19! 97/381 through my Java course. Took my time with this one - encapsulation. Seems rather obvious, no doubt I'll get some of it wrong some day, and maybe learn from that mistake. I polished my Printer class for a few hours, experimenting with Java and IntelliJ's functionalities.
 ***
 Coding session 6PM-7PM & 11PM-3.30AM
-1. [Encapsulation 1/4 - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/TestsEncapsulation.java)
-2. [Encapsulation 2/4 - Player](https://github.com/Rib-bit/100-days-of-code/blob/master/Player.java)
-3. [Encapsulation 3/4 - PlayerEnhanced](https://github.com/Rib-bit/100-days-of-code/blob/master/PlayerEnhanced.java)
-4. [Encapsulation 4/4 - Printer](https://github.com/Rib-bit/100-days-of-code/blob/master/Printer.java)
+1. [Encapsulation - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/TestsEncapsulation.java)
+2. [Encapsulation - Player](https://github.com/Rib-bit/100-days-of-code/blob/master/Player.java)
+3. [Encapsulation - PlayerEnhanced](https://github.com/Rib-bit/100-days-of-code/blob/master/PlayerEnhanced.java)
+4. [Encapsulation - Printer](https://github.com/Rib-bit/100-days-of-code/blob/master/Printer.java)
 ### *14th August, 2018*
 Day 18! 95/381 through my Java course. Today was composition, which clarified a lot of things actually. I felt constrained when practicing instancing with inheritance only, and this felt a lot better. Positive stuff all around.
 ***
 Coding session 10PM-00AM.
-1. [Composition 1/12 - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/Tests.java)
-2. [Composition 2/12 - PC](https://github.com/Rib-bit/100-days-of-code/blob/master/PC.java)
-3. [Composition 3/12 - Case](https://github.com/Rib-bit/100-days-of-code/blob/master/Case.java)
-4. [Composition 4/12 - Monitor](https://github.com/Rib-bit/100-days-of-code/blob/master/Monitor.java)
-5. [Composition 5/12 - Motherboard](https://github.com/Rib-bit/100-days-of-code/blob/master/Motherboard.java)
-6. [Composition 6/12 - Dimensions](https://github.com/Rib-bit/100-days-of-code/blob/master/Dimensions.java)
-7. [Composition 7/12 - Resolution](https://github.com/Rib-bit/100-days-of-code/blob/master/Resolution.java)
-8. [Composition 8/12 - Room](https://github.com/Rib-bit/100-days-of-code/blob/master/Room.java)
-9. [Composition 9/12 - Living room](https://github.com/Rib-bit/100-days-of-code/blob/master/LivingRoom.java)
-10. [Composition 10/12 - Plant](https://github.com/Rib-bit/100-days-of-code/blob/master/Plant.java)
-11. [Composition 11/12 - Table](https://github.com/Rib-bit/100-days-of-code/blob/master/Table.java)
-12. [Composition 12/12 - Drawer](https://github.com/Rib-bit/100-days-of-code/blob/master/Drawer.java)
+1. [Composition - Tests](https://github.com/Rib-bit/100-days-of-code/blob/master/Tests.java)
+2. [Composition - PC](https://github.com/Rib-bit/100-days-of-code/blob/master/PC.java)
+3. [Composition - Case](https://github.com/Rib-bit/100-days-of-code/blob/master/Case.java)
+4. [Composition - Monitor](https://github.com/Rib-bit/100-days-of-code/blob/master/Monitor.java)
+5. [Composition - Motherboard](https://github.com/Rib-bit/100-days-of-code/blob/master/Motherboard.java)
+6. [Composition - Dimensions](https://github.com/Rib-bit/100-days-of-code/blob/master/Dimensions.java)
+7. [Composition - Resolution](https://github.com/Rib-bit/100-days-of-code/blob/master/Resolution.java)
+8. [Composition - Room](https://github.com/Rib-bit/100-days-of-code/blob/master/Room.java)
+9. [Composition - Living room](https://github.com/Rib-bit/100-days-of-code/blob/master/LivingRoom.java)
+10. [Composition - Plant](https://github.com/Rib-bit/100-days-of-code/blob/master/Plant.java)
+11. [Composition - Table](https://github.com/Rib-bit/100-days-of-code/blob/master/Table.java)
+12. [Composition - Drawer](https://github.com/Rib-bit/100-days-of-code/blob/master/Drawer.java)
 ### *13th August, 2018*
 Day 17! 25% through my Java course. Static vs. instance methods and variables for starters, followed by a challenge on inheritance.
 ***
 Coding session 11.30PM-4AM.
 1. [Static & instance methods](https://codeshare.io/5D7wmm)
 2. [Static & instance variables](https://codeshare.io/5g4EdV)
-3. [Inheritance 1/4](https://codeshare.io/aVOQY6)
-4. [Inheritance 2/4](https://codeshare.io/2EV9lN)
-5. [Inheritance 3/4](https://codeshare.io/5My3YR)
-6. [Inheritance 4/4](https://codeshare.io/axZEwX)
+3. [Inheritance](https://codeshare.io/aVOQY6)
+4. [Inheritance](https://codeshare.io/2EV9lN)
+5. [Inheritance](https://codeshare.io/5My3YR)
+6. [Inheritance](https://codeshare.io/axZEwX)
 ### *12th August, 2018*
 Day 16! 24% through my Java course. On today's menu : inheritance, various definitions, this vs. super, and method overloading vs. overriding.
 ***
 Coding session 10PM-2AM.
-1. [Inheritance 1/3 - Animal](https://codeshare.io/2EVXjK)
-2. [Inheritance 2/3 - Dog](https://codeshare.io/5RyoVB)
-3. [Inheritance 3/3 - Fish](https://codeshare.io/aJywV6)
+1. [Inheritance - Animal](https://codeshare.io/2EVXjK)
+2. [Inheritance - Dog](https://codeshare.io/5RyoVB)
+3. [Inheritance - Fish](https://codeshare.io/aJywV6)
 4. [Reference, Object, Instance, and Class - House](https://codeshare.io/5XvXVl)
-5. [this vs. super 1/4 - Goomba](https://codeshare.io/5OZ8VA)
-6. [this vs. super 2/4 - SuperGoomba](https://codeshare.io/5Q7bB7)
-7. [this() vs. super() 3/4 - Rectangle](https://codeshare.io/G6lBeg)
-8. [this() vs. super() 4/4 - Shape](https://codeshare.io/5w3bLK)
+5. [this vs. super - Goomba](https://codeshare.io/5OZ8VA)
+6. [this vs. super - SuperGoomba](https://codeshare.io/5Q7bB7)
+7. [this() vs. super() - Rectangle](https://codeshare.io/G6lBeg)
+8. [this() vs. super() - Shape](https://codeshare.io/5w3bLK)
 9. [Method overloading vs. method overriding](https://codeshare.io/29rB8K)
 ### *11th August, 2018*
 Day 15! 22% through my Java course. Trudging along, having fun with it though. Today's session was dedicated to constructors and classes. I learned some useful heuristics, and got a better handle on the 'this' keyword and the possibilities it opens up.
 ***
 Coding session 11PM-1AM.
-1. [Constructors 1/2](https://codeshare.io/2EVXPo)
-2. [Constructors 2/2](https://codeshare.io/axZobP)
+1. [Constructors](https://codeshare.io/2EVXPo)
+2. [Constructors](https://codeshare.io/axZobP)
 ### *10th August, 2018*
 Day 14! 22% through my Java course; baby steps. The reason is that I've been learning about the IntelliJ Integrated Development Environment. It appears necessary until I understand better how packages can be set up manually with N++. Anyway, I find good reasons for doing things manually, and I also want to learn how to use an IDE, so I'm winning either way.
 ***
