@@ -1,6 +1,8 @@
 # 100 Days of Code - Complete Java Masterclass  
+### *24th August, 2018*
+Day 28! 121/381 through my Java course.
 ### *23rd August, 2018*
-Day 26! 118/381 through my Java course. More ArrayList and encapsulation, with a bit of autoboxing and unboxing on top. I have been looking out harder for duplicated code. This time my code looked a lot like the intructor's at the end. Still loving Java, and still feeling unfettered after doubling my RAM. Got to keep moving!
+Day 27! 118/381 through my Java course. More ArrayList and encapsulation, with a bit of autoboxing and unboxing on top. I have been looking out harder for duplicated code. This time my code looked a lot like the intructor's at the end. Still loving Java, and still feeling unfettered after doubling my RAM. Got to keep moving!
 ***
 Coding session 5.30PM-8PM & 11PM-3AM
 1. [Autoboxing and unboxing](https://github.com/Rib-bit/100-days-of-code/blob/master/Autoboxing.java)
