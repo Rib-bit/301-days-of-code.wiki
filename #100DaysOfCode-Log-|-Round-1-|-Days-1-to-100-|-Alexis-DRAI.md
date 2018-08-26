@@ -8,7 +8,10 @@ Coding session 4PM-XX.XXPM
 1. [LinkedList - Song](https://github.com/Rib-bit/100-days-of-code/blob/master/Song.java)
 2. [LinkedList - Album](https://github.com/Rib-bit/100-days-of-code/blob/master/Album.java)
 3. [LinkedList - Walkman](https://github.com/Rib-bit/100-days-of-code/blob/master/Walkman.java)
-5. [LinkedList - PlaylistTest](https://github.com/Rib-bit/100-days-of-code/blob/master/PlaylistTest.java)
+4. [LinkedList - PlaylistTest](https://github.com/Rib-bit/100-days-of-code/blob/master/PlaylistTest.java)
+4. [LinkedList - Solution - Song](https://github.com/Rib-bit/100-days-of-code/blob/master/SongTim.java)
+4. [LinkedList - Solution - Album](https://github.com/Rib-bit/100-days-of-code/blob/master/AlbumTim.java)
+4. [LinkedList - Solution - Walkman](https://github.com/Rib-bit/100-days-of-code/blob/master/WalkmanTim.java)
 ### *25th August, 2018*
 Day 29! Still 121/381 through my Java course. LinkedList is kicking my butt here. I've been hacking at the challenge for about twelve hours, bent on finding things out by myself rather than check the solution or look for tools I haven't been introduced to yet.  
 
