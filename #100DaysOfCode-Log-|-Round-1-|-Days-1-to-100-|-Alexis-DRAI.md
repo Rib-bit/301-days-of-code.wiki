@@ -25,7 +25,7 @@ Coding session 6PM-9PM & 00AM-4AM
 1. [LinkedList - Notes](https://github.com/Rib-bit/100-days-of-code/blob/master/LinkedListNotes.java)
 2. [LinkedList - Demo](https://github.com/Rib-bit/100-days-of-code/blob/master/LinkedListDemo.java)
 3. [LinkedList - Challenge - Draft](https://github.com/Rib-bit/100-days-of-code/blob/master/LinkedListChallengeDraft.java)
-4. (LinkedList - Challenge - Album (Class overwritten on Day 30)](https://github.com/Rib-bit/100-days-of-code/blob/master/Album.java)
+4. [LinkedList - Challenge - Album (Class overwritten on Day 30)](https://github.com/Rib-bit/100-days-of-code/blob/master/Album.java)
 5. [LinkedList - Challenge - Song (Class overwritten on Day 30)](https://github.com/Rib-bit/100-days-of-code/blob/master/Song.java)
 ### *23rd August, 2018*
 Day 27! 118/381 through my Java course. More ArrayList and encapsulation, with a bit of autoboxing and unboxing on top. I have been looking out harder for duplicated code. This time my code looked a lot like the intructor's at the end. Still loving Java, and still feeling unfettered after doubling my RAM. Got to keep moving!
