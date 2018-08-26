@@ -1,6 +1,9 @@
 # 100 Days of Code - Complete Java Masterclass  
 ### *24th August, 2018*
-Day 29! Still 121/381 through my Java course. LinkedList is kicking my butt here. I 've been hacking at the challenge for about twelve hours, bent on finding things out by myself rather than check the solution or look for tools I haven't been introduced to yet. That may seem unreasonable, and I'll be the first to say it feels bad to spend a day with no progress on my course, but it's not time lost. I'm trying things out, handling data and objects, and learning a lot. It turns out the extra requirements I invented for the challenge actually might make it impossible for me to solve with my current tools.  
+Day 29! Still 121/381 through my Java course. LinkedList is kicking my butt here. I 've been hacking at the challenge for about twelve hours, bent on finding things out by myself rather than check the solution or look for tools I haven't been introduced to yet.  
+
+That may seem unreasonable, and I'll be the first to say it feels bad to spend a day with no progress on my course, but it's not time lost. I'm trying things out, handling data and objects, and learning a lot. It turns out the extra requirements I invented for the challenge actually might make it impossible for me to solve with my current tools. 
+ 
 Tomorrow, I roll back on those extra requirements, try to get the playList working, and. Do. It. Not checking the solution; I'm studying, not working. I'm spending more time on this, but again, I'm learning more this way.
 ***
 Coding session 4PM-6.30PM & 10PM-3AM
