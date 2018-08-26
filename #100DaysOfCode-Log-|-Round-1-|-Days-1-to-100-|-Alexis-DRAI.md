@@ -4,7 +4,7 @@ Day 30! 125/381 through my Java course. LinkedList challenge overcome. Funny how
 
 I shall take notes and type down the whole solution as suggested by the instructor, and probably call it a day there. Sunday is scavenging day ^^ Tomorrow, session 10 starts: Inner and Abstract Classes & Interfaces.
 ***
-Coding session 4PM-XX.XXPM
+Coding session 4PM-6PM & 9.30PM-00AM
 1. [LinkedList - Song](https://github.com/Rib-bit/100-days-of-code/blob/master/Song.java)
 2. [LinkedList - Album](https://github.com/Rib-bit/100-days-of-code/blob/master/Album.java)
 3. [LinkedList - Walkman](https://github.com/Rib-bit/100-days-of-code/blob/master/Walkman.java)
