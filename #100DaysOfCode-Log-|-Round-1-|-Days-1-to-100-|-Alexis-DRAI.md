@@ -1,6 +1,16 @@
 # 100 Days of Code - Complete Java Masterclass  
-### *24th August, 2018*
-Day 29! Still 121/381 through my Java course. LinkedList is kicking my butt here. I 've been hacking at the challenge for about twelve hours, bent on finding things out by myself rather than check the solution or look for tools I haven't been introduced to yet.  
+### *26th August, 2018*
+Day 30! 125/381 through my Java course. LinkedList challenge overcome. Funny how sleeping on it can help sometimes. In my hours of hacking at it, I must have deleted a line by mistake, and it took me taking a fresh look at the code to notice something was missing in the listIterator switch block. As far as I can tell before checking out the solution, I got the LinkedList, the ArrayList, the instantiation and the encapsulation right. Before sundown.  
+
+I shall take notes and type down the whole solution as suggested by the instructor, and probably call it a day there. Sunday is scavenging day ^^ Tomorrow, session 10 starts: Inner and Abstract Classes & Interfaces.
+***
+Coding session 4PM-XX.XXPM
+1. [LinkedList - Song](https://github.com/Rib-bit/100-days-of-code/blob/master/Song.java)
+2. [LinkedList - Album](https://github.com/Rib-bit/100-days-of-code/blob/master/Album.java)
+3. [LinkedList - Walkman](https://github.com/Rib-bit/100-days-of-code/blob/master/Walkman.java)
+5. [LinkedList - PlaylistTest](https://github.com/Rib-bit/100-days-of-code/blob/master/PlaylistTest.java)
+### *25th August, 2018*
+Day 29! Still 121/381 through my Java course. LinkedList is kicking my butt here. I've been hacking at the challenge for about twelve hours, bent on finding things out by myself rather than check the solution or look for tools I haven't been introduced to yet.  
 
 That may seem unreasonable, and I'll be the first to say it feels bad to spend a day with no progress on my course, but it's not time lost. I'm trying things out, handling data and objects, and learning a lot. It turns out the extra requirements I invented for the challenge actually might make it impossible for me to solve with my current tools. 
  
@@ -15,8 +25,8 @@ Coding session 6PM-9PM & 00AM-4AM
 1. [LinkedList - Notes](https://github.com/Rib-bit/100-days-of-code/blob/master/LinkedListNotes.java)
 2. [LinkedList - Demo](https://github.com/Rib-bit/100-days-of-code/blob/master/LinkedListDemo.java)
 3. [LinkedList - Challenge - Draft](https://github.com/Rib-bit/100-days-of-code/blob/master/LinkedListChallengeDraft.java)
-4. [LinkedList - Challenge - Album](https://github.com/Rib-bit/100-days-of-code/blob/master/Album.java)
-5. [LinkedList - Challenge - Song](https://github.com/Rib-bit/100-days-of-code/blob/master/Song.java)
+4. (LinkedList - Challenge - Album (Class overwritten on Day 30)](https://github.com/Rib-bit/100-days-of-code/blob/master/Album.java)
+5. [LinkedList - Challenge - Song (Class overwritten on Day 30)](https://github.com/Rib-bit/100-days-of-code/blob/master/Song.java)
 ### *23rd August, 2018*
 Day 27! 118/381 through my Java course. More ArrayList and encapsulation, with a bit of autoboxing and unboxing on top. I have been looking out harder for duplicated code. This time my code looked a lot like the intructor's at the end. Still loving Java, and still feeling unfettered after doubling my RAM. Got to keep moving!
 ***
