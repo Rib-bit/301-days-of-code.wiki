@@ -1,4 +1,18 @@
-# 100 Days of Code - Complete Java Masterclass  
+# 100 Days of Code - Currently: Complete Java Masterclass  
+### *27th August, 2018*
+Day 31! 129/381 through my Java course. Interfaces have so much depth, so many possibilities. The challenge was worded a bit strangely though, I'm not surprised it took me hours, but I am surprised that I got a lot of it right. 
+***
+Coding session 5PM-7PM & 8.30PM-00AM
+1. [Interfaces](https://github.com/Rib-bit/100-days-of-code/blob/master/Interfaces.java)
+2. [Interfaces - Challenge](https://github.com/Rib-bit/100-days-of-code/blob/master/InterfacesChallengeMain.java)
+3. [Interfaces - ISaveable](https://github.com/Rib-bit/100-days-of-code/blob/master/ISaveable.java)
+4. [Interfaces - Weapon](https://github.com/Rib-bit/100-days-of-code/blob/master/Weapon.java)
+5. [Interfaces - Armour](https://github.com/Rib-bit/100-days-of-code/blob/master/Armour.java)
+6. [Interfaces - Shield](https://github.com/Rib-bit/100-days-of-code/blob/master/Shield.java)
+7. [Interfaces - Solution - Challenge](https://github.com/Rib-bit/100-days-of-code/blob/master/InterfacesChallengeMainTim.java)
+8. [Interfaces - Solution - ISaveable](https://github.com/Rib-bit/100-days-of-code/blob/master/ISaveableTim.java)
+9. [Interfaces - Solution - Player](https://github.com/Rib-bit/100-days-of-code/blob/master/PlayerTim.java)
+10. [Interfaces - Solution - Monster](https://github.com/Rib-bit/100-days-of-code/blob/master/MonsterTim.java)
 ### *26th August, 2018*
 Day 30! 125/381 through my Java course. LinkedList challenge overcome. Funny how sleeping on it can help sometimes. In my hours of hacking at it, I must have deleted a line by mistake, and it took me taking a fresh look at the code to notice something was missing in the listIterator switch block. As far as I can tell before checking out the solution, I got the LinkedList, the ArrayList, the instantiation and the encapsulation right. Before sundown.  
 
