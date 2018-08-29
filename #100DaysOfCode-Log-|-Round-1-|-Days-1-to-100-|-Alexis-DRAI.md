@@ -1,4 +1,17 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *29th August, 2018*
+Day 33! 135/381 through my Java course. Abstract classes, and another look at Interfaces today. I guess I'll have a look at anonymous classes and local classes some time this week. I'll need to check out Binary Search Trees as well, for tomorrow's challenge. I mostly took note and tested some code today; for a good 3 hours though.  
+
+Tomorrow is also when I have another interview with a headhunting agency; seems like the skills I am learning really are a commodity. I'd love to train with professionals, once I feel like I can follow what's going on!
+***
+Coding session 9PM-0.30AM
+1. [Abstract classes](https://github.com/Rib-bit/100-days-of-code/blob/master/AbstractMain.java)
+2. [Abstract classes - Animal](https://github.com/Rib-bit/100-days-of-code/blob/master/Animal.java)
+3. [Abstract classes - Dog](https://github.com/Rib-bit/100-days-of-code/blob/master/Dog.java)
+4. [Abstract classes - Bird](https://github.com/Rib-bit/100-days-of-code/blob/master/Bird.java)
+5. [Abstract classes - Parrot](https://github.com/Rib-bit/100-days-of-code/blob/master/Parrot.java)
+6. [Abstract classes - Penguin](https://github.com/Rib-bit/100-days-of-code/blob/master/Penguin.java)
+7. [Abstract classes - CanFly](https://github.com/Rib-bit/100-days-of-code/blob/master/CanFly.java)
 ### *28th August, 2018*
 Day 32! 132/381 through my Java course. Nested classes were on today's menu. Rather tasty actually, I think I like inner classes. We'll see how it goes with anonymous classes and local classes later on.  
 
