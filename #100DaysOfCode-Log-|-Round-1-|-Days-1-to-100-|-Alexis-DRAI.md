@@ -19,6 +19,7 @@ I also checked out Golang (Google's own programming language) a little on Progat
 ***
 Coding session 1PM-4PM
 1. Go Study I - More to come...
+***
 Coding session 8PM-0.30AM
 1. [Nested classes](https://github.com/Rib-bit/100-days-of-code/blob/master/NestedClassesMain.java)
 1. [Nested classes - Gearbox](https://github.com/Rib-bit/100-days-of-code/blob/master/Gearbox.java)
