@@ -18,17 +18,21 @@ Day 32! 132/381 through my Java course. Nested classes were on today's menu. Rat
 I also checked out Golang (Google's own programming language) a little on Progate (a free online learning platform), and I must say I like the few examples I've seen. Everything in Go seems to flow from a golden rule that would sound like this: 'Keep it simple.' Which works well with what I've seen of Progate so far. Cool finds.
 ***
 Coding session 1PM-4PM
-1. Go Study I - More to come...
+1. Progate - Go Study I - More to come...
 ***
 Coding session 8PM-0.30AM
 1. [Nested classes](https://github.com/Rib-bit/100-days-of-code/blob/master/NestedClassesMain.java)
-1. [Nested classes - Gearbox](https://github.com/Rib-bit/100-days-of-code/blob/master/Gearbox.java)
-1. [Nested classes - Button](https://github.com/Rib-bit/100-days-of-code/blob/master/Button.java)
-1. [Nested classes - Challenge - SongIPod](https://github.com/Rib-bit/100-days-of-code/blob/master/SongIPod.java)
-1. [Nested classes - Challenge - AlbumIPod](https://github.com/Rib-bit/100-days-of-code/blob/master/AlbumIPod.java)
-1. [Nested classes - Challenge - IPod](https://github.com/Rib-bit/100-days-of-code/blob/master/IPod.java)
-1. [Nested classes - Challenge - IPod Main](https://github.com/Rib-bit/100-days-of-code/blob/master/IPodMain.java)
-1. [Nested classes - Solution - AlbumTim](https://github.com/Rib-bit/100-days-of-code/blob/master/AlbumTim.java)
+2. [Nested classes - Gearbox](https://github.com/Rib-bit/100-days-of-code/blob/master/Gearbox.java)
+3. [Nested classes - Button](https://github.com/Rib-bit/100-days-of-code/blob/master/Button.java)
+4. [Nested classes - Challenge - SongIPod](https://github.com/Rib-bit/100-days-of-code/blob/master/SongIPod.java)
+5. [Nested classes - Challenge - AlbumIPod](https://github.com/Rib-bit/100-days-of-code/blob/master/AlbumIPod.java)
+6. [Nested classes - Challenge - IPod](https://github.com/Rib-bit/100-days-of-code/blob/master/IPod.java)
+7. [Nested classes - Challenge - IPod Main](https://github.com/Rib-bit/100-days-of-code/blob/master/IPodMain.java)
+8. [Nested classes - Solution - AlbumTim](https://github.com/Rib-bit/100-days-of-code/blob/master/AlbumTim.java)
+***
+Coding session 2AM-4AM
+1. Progate - Command Study I 
+2. Progate - Git Study I
 ### *27th August, 2018*
 Day 31! 129/381 through my Java course. Interfaces have so much depth, so many possibilities. The challenge was worded a bit strangely though, I'm not surprised it took me hours, but I am surprised that I got a lot of it right. 
 ***
