@@ -1,4 +1,11 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *30th August, 2018*
+Day 34! No Java today. I know, I know. I had a long look at Python instead - basic syntax, operators, control flow statements, inputs and outputs.  
+
+The interview was a bit disappointing, not for what I applied for. Staff was a bit too relax, yet rather pushy at the same time; it was weird. I think I'll be sticking to  e-learning for a while longer.
+***
+Coding session 2PM-5PM  
+1. Progate - Pyhton Study I
 ### *29th August, 2018*
 Day 33! 135/381 through my Java course. Abstract classes, and another look at Interfaces today. I guess I'll have a look at anonymous classes and local classes some time this week. I'll need to check out Binary Search Trees as well, for tomorrow's challenge. I mostly took note and tested some code today; for a good 3 hours though.  
 
