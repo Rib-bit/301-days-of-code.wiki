@@ -1,4 +1,19 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *1st September, 2018*
+Day 36! 138/381 through my Java course. So, I kept hacking at the 'make your own LinkedList' challenge, using abstract classes. Let's just say the requirements were way more confusing than the topic itself. I managed to do what I wanted to do, but that's not what I was supposed to do precisely. You may compare my code to the instructor's, but basically I made an basic array into a linked list with auto-sorting, and Tim made a class into a linked list with auto-sorting. And I stopped before adding deletion, after getting stuck on binary search to avoid looping through the array ^^' which was another misunderstanding; I now know what was meant by binary search tree and, oh boy! really interesting I think, but I don't understand it enough to say.  
+
+What a beautiful mess...
+***
+Coding session 4PM-6PM & 9.30PM-00AM
+1. [Abstract classes - Challenge - Main ](https://github.com/Rib-bit/100-days-of-code/blob/master/AbstractChallengeMain.java)
+2. [Abstract classes - Challenge - Food](https://github.com/Rib-bit/100-days-of-code/blob/master/Food.java)
+3. [Abstract classes - Challenge - FoodItem](https://github.com/Rib-bit/100-days-of-code/blob/master/FoodItem.java)
+4. [Abstract classes - Challenge - GroceryList](https://github.com/Rib-bit/100-days-of-code/blob/master/GroceryList.java)
+5. [Abstract classes - Solution - ListItem](https://github.com/Rib-bit/100-days-of-code/blob/master/ListItem.java)
+6. [Abstract classes - Solution - Node](https://github.com/Rib-bit/100-days-of-code/blob/master/Node.java)
+7. [Abstract classes - Solution - NodeList](https://github.com/Rib-bit/100-days-of-code/blob/master/NodeList.java)
+8. [Abstract classes - Solution - MyLinkedList](https://github.com/Rib-bit/100-days-of-code/blob/master/MyLinkedList.java)
+9. [Abstract classes - Solution - SearchTree](https://github.com/Rib-bit/100-days-of-code/blob/master/SearchTree.java)
 ### *31st August, 2018*
 Day 35! Plenty of Java today, but I'll post the files tomorrow. That's because I wasn't able to finish today's challenge. Had a tough time focusing, kept typing instead of getting back to it after a rest. I might have been able to do it, I don't know. Challenge is basically creating a class that emulates the LinkedList class' behaviour. The binary search tree part has given me more trouble than I thought it would, some details feel hard to nail down.
 ***
