@@ -1,4 +1,9 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *31st August, 2018*
+Day 35! Plenty of Java today, but I'll post the files tomorrow. That's because I wasn't able to finish today's challenge. Had a tough time focusing, kept typing instead of getting back to it after a rest. I might have been able to do it, I don't know. Challenge is basically creating a class that emulates the LinkedList class' behaviour. The binary search tree part has given me more trouble than I thought it would, some details feel hard to nail down.
+***
+Coding session 4PM-8PM & 11PM-5.30PM  
+Files will be posted tomorrow, provided I can finish this off.
 ### *30th August, 2018*
 Day 34! No Java today. I know, I know. I had a long look at Python instead - basic syntax, operators, control flow statements, inputs and outputs.  
 
