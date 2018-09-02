@@ -1,4 +1,18 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *2nd September, 2018*
+Day 36! 143/381 through my Java course. Today felt easier, probably because the topic at hand was less challenging. Generic types seem obviously useful and reasonably easy to use. I move on to naming conventions tomorrow, among other things I'm sure. As a Languages major, I'd say that learning to handle syntax is a faster process for me.
+***
+Coding session 10PM-1.30AM
+1. [Generics - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/GenericsMain.java)
+2. [Generics - Athlete](https://github.com/Rib-bit/100-days-of-code/blob/master/Athlete.java)
+3. [Generics - FootballPlayer](https://github.com/Rib-bit/100-days-of-code/blob/master/FootballPlayer.java)
+4. [Generics - BaseballPlayer](https://github.com/Rib-bit/100-days-of-code/blob/master/BaseballPlayer.java)
+5. [Generics - SoccerPlayer](https://github.com/Rib-bit/100-days-of-code/blob/master/SoccerPlayer.java)
+6. [Generics - Team](https://github.com/Rib-bit/100-days-of-code/blob/master/Team.java)
+7. [Generics - Challenge - LeagueTable](https://github.com/Rib-bit/100-days-of-code/blob/master/LeagueTable.java)
+8. [Generics - Solution - League](https://github.com/Rib-bit/100-days-of-code/blob/master/League.java)
+9. [Generics - Solution - GenericsChallengeMain](https://github.com/Rib-bit/100-days-of-code/blob/master/GenericsChallengeMain.java)
+
 ### *1st September, 2018*
 Day 36! 138/381 through my Java course. So, I kept hacking at the 'make your own LinkedList' challenge, using abstract classes. Let's just say the requirements were way more confusing than the topic itself. I managed to do what I wanted to do, but that's not what I was supposed to do precisely. You may compare my code to the instructor's, but basically I made an basic array into a linked list with auto-sorting, and Tim made a class into a linked list with auto-sorting. And I stopped before adding deletion, after getting stuck on binary search to avoid looping through the array ^^' which was another misunderstanding; I now know what was meant by binary search tree and, oh boy! really interesting I think, but I don't understand it enough to say.  
 
