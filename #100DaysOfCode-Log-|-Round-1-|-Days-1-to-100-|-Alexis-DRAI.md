@@ -1,6 +1,6 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
 ### *2nd September, 2018*
-Day 36! 143/381 through my Java course. Today felt easier, probably because the topic at hand was less challenging. Generic types seem obviously useful and reasonably easy to use. I move on to naming conventions tomorrow, among other things I'm sure. As a Languages major, I'd say that learning to handle syntax is a faster process for me.
+Day 37! 143/381 through my Java course. Today felt easier, probably because the topic at hand was less challenging. Generic types seem obviously useful and reasonably easy to use. I move on to naming conventions tomorrow, among other things I'm sure. As a Languages major, I'd say that learning to handle syntax is a faster process for me.
 ***
 Coding session 10PM-1.30AM
 1. [Generics - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/GenericsMain.java)
