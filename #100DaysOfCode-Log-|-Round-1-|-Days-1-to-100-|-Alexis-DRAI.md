@@ -1,4 +1,11 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *5th September, 2018*
+Day 39! I did some Kata on Codewars.com today, instead of the usual Udemy stuff. I'm not sure what to think about the website yet, but the exercises are interesting in that they challenge me somewhat but are manageable. I think what's most interesting there, is bug squishing in small programs. That's a good skill to get, right? A good start at least.
+***
+Coding session 5PM-8PM & 11PM-2AM
+1. [Building with cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047)
+2. [Multiples of 3 or 5](https://www.codewars.com/kata/514b92a657cdc65150000006)
+3. [Sorting the odd](https://www.codewars.com/kata/578aa45ee9fd15ff4600090d)
 ### *4th September, 2018*
 Day 38! 148/381 through my Java course. Yesterday was a day off for me. Naming conventions, followed by packages and libraries handling. Pretty cool actually; it may not sound like much, but it's nice to finally learn more about those things. More note taking than coding, but I still managed to move my fingers about for a few hours.
 ***
