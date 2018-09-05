@@ -1,4 +1,11 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *4th September, 2018*
+Day 38! 148/381 through my Java course. Yesterday was a day off for me. Naming conventions, followed by packages and libraries handling. Pretty cool actually; it may not sound like much, but it's nice to finally learn more about those things. More note taking than coding, but I still managed to move my fingers about for a few hours.
+***
+Coding session 9.30PM-2AM
+1. [Naming conventions](https://github.com/Rib-bit/100-days-of-code/blob/master/ConventionsNotes.java)
+2. [Libraries](https://github.com/Rib-bit/100-days-of-code/blob/master/MyWindow.java)
+3. [Packages](https://github.com/Rib-bit/100-days-of-code/blob/master/Series.java)
 ### *2nd September, 2018*
 Day 37! 143/381 through my Java course. Today felt easier, probably because the topic at hand was less challenging. Generic types seem obviously useful and reasonably easy to use. I move on to naming conventions tomorrow, among other things I'm sure. As a Languages major, I'd say that learning to handle syntax is a faster process for me.
 ***
