@@ -12,7 +12,8 @@ Coding session 9.30PM-1AM
 5. [Final - Example](https://github.com/Rib-bit/100-days-of-code/blob/master/FinalExample.java)
 6. [Final - Password](https://github.com/Rib-bit/100-days-of-code/blob/master/Password.java)
 7. [Final - ExtendedPassword](https://github.com/Rib-bit/100-days-of-code/blob/master/ExtendedPassword.java)
-8. [Final & static - SIB](https://github.com/Rib-bit/100-days-of-code/blob/master/SIBTest.java)
+8. [Final & static - SIB](https://github.com/Rib-bit/100-days-of-code/blob/master/SIBTest.java)  
+
 Coding session 1AM-XXM
 ### *6th September, 2018*
 Day 40! 151/381 through my Java course. Scope. I know, pretty vague, right? But again, clarifying those things is always at least a little helpful. Thus far, I had been working with the JavaScript knowledge I had, and it had worked out fairly well, but knowing more about how scope works when different classes are involved makes me feel more rational when I code. 
