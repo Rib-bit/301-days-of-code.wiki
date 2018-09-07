@@ -1,4 +1,12 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *6th September, 2018*
+Day 40! 151/381 through my Java course. Scope. I know, pretty vague, right? But again, clarifying those things is always at least a little helpful. Thus far, I had been working with the JavaScript knowledge I had, and it had worked out fairly well, but knowing more about how scope works when different classes are involved makes me feel more rational when I code. 
+***
+Coding session 3PM-7PM
+1. [Scope - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/ScopeMain.java)
+2. [Scope - Notes & Example](https://github.com/Rib-bit/100-days-of-code/blob/master/ScopeCheck.java)
+3. [Scope - Challenge](https://github.com/Rib-bit/100-days-of-code/blob/master/X.java)
+4. [Scope - Solution](https://github.com/Rib-bit/100-days-of-code/blob/master/XTim.java)
 ### *5th September, 2018*
 Day 39! I did some Kata on Codewars.com today, instead of the usual Udemy stuff. I'm not sure what to think about the website yet, but the exercises are interesting in that they challenge me somewhat but are manageable. I think what's most interesting there, is bug squishing in small programs. That's a good skill to get, right? A good start at least.
 ***
