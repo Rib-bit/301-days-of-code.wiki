@@ -1,4 +1,10 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *8th September, 2018*
+Day 42! 158/381 through my Java course. Taking a long look at the Collections framework, its limitations and the possibilities it offers. binarySearch, sort, compareTo, shuffle, reverse, copy... More tomorrow.
+***
+Coding session 5PM-7.30PM & 10.30PM-00AM
+1. [Collections - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/CollectionsMain.java)
+2. [Collections - Example](https://github.com/Rib-bit/100-days-of-code/blob/master/Theater.java)
 ### *7th September, 2018*
 Day 41! 155/381 through my Java course. Today, I reviewed access modifiers, and covered for the 'final' and 'static' keyword. No longer shall I switch them around aimlessly when my IDE screams at me!  
 
