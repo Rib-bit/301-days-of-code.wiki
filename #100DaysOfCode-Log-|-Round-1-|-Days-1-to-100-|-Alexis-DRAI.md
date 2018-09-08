@@ -14,7 +14,9 @@ Coding session 9.30PM-1AM
 7. [Final - ExtendedPassword](https://github.com/Rib-bit/100-days-of-code/blob/master/ExtendedPassword.java)
 8. [Final & static - SIB](https://github.com/Rib-bit/100-days-of-code/blob/master/SIBTest.java)  
 
-Coding session 1AM-XXM
+Coding session 1AM-3AM
+1. [Squares and rectangle](https://www.codewars.com/kata/5a62da60d39ec5d947000093)
+2. [Square every digit](https://www.codewars.com/kata/546e2562b03326a88e000020)
 ### *6th September, 2018*
 Day 40! 151/381 through my Java course. Scope. I know, pretty vague, right? But again, clarifying those things is always at least a little helpful. Thus far, I had been working with the JavaScript knowledge I had, and it had worked out fairly well, but knowing more about how scope works when different classes are involved makes me feel more rational when I code. 
 ***
