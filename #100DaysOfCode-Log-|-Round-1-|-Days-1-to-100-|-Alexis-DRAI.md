@@ -1,4 +1,11 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *10th September, 2018*
+Day 44! 163/381 through my Java course. Maps, specifically HashMaps. Got started on a simple text based exploring game, using substring() and split() to 'interpret' player input. More work done today, I'd like to keep it up and get back to one challenge a day. Over and out.
+***
+Coding session 10PM-1.30AM
+1. [Map - Example](https://github.com/Rib-bit/100-days-of-code/blob/master/MapProgram.java)
+2. [Map - Challenge - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/AdventureGameMain.java)
+3. [Map - Challenge - Location class](https://github.com/Rib-bit/100-days-of-code/blob/master/Location.java)
 ### *9th September, 2018*
 Day 43! 159/381 through my Java course. Comparable vs Comparator, and I went off rail. I took the instructor's template and elaborated on it for fun, basically, adding states and behaviours and tuning them in accordance with the entertainment industry traditions. I'll try to focus more on the topic at hand tomorrow; this was fun, but time consuming.
 ***
