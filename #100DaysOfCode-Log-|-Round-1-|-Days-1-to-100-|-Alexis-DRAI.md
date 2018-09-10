@@ -1,4 +1,10 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *9th September, 2018*
+Day 43! 159/381 through my Java course. Comparable vs Comparator, and I went off rail. I took the instructor's template and elaborated on it for fun, basically, adding states and behaviours and tuning them in accordance with the entertainment industry traditions. I'll try to focus more on the topic at hand tomorrow; this was fun, but time consuming.
+***
+Coding session 11PM-4AM
+1. [Comparator - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/CollectionsMainComp.java)
+2. [Comparator - Example](https://github.com/Rib-bit/100-days-of-code/blob/master/TheaterComp.java)
 ### *8th September, 2018*
 Day 42! 158/381 through my Java course. Taking a long look at the Collections framework, its limitations and the possibilities it offers. binarySearch, sort, compareTo, shuffle, reverse, copy... More tomorrow.
 ***
