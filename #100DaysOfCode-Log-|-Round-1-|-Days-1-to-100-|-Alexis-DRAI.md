@@ -1,4 +1,10 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *11th September, 2018*
+Day 45! 166/381 through my Java course. Still in the Collections interface, I spent this evening working on Set and HashSet. Quite interesting how we can forego the ordering features and improve speed. 
+***
+Coding session 10PM-3.30AM
+1. [Set - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/SetMain.java)
+2. [Set - Example](https://github.com/Rib-bit/100-days-of-code/blob/master/HeavenlyBody.java)
 ### *10th September, 2018*
 Day 44! 163/381 through my Java course. Maps, specifically HashMaps. Got started on a simple text based exploring game, using substring() and split() to 'interpret' player input. More work done today, I'd like to keep it up and get back to one challenge a day. Over and out.
 ***
