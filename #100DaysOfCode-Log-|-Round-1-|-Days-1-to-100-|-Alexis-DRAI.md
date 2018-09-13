@@ -1,4 +1,21 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *12th September, 2018*
+Day 46! 174/381 through my Java course. Sets everywhere, with Maps on top. I'll try to point out the best and worst (as far as personal performance is concerned) in each session, from now on.  
+Pro: I paused the video to turn descriptions of what we're about to do into small challenges, thus learning through experiments before checking the solution.  
+Con: but overlooked a simple solution that I knew about : casting. General tendency to over-complicate things?
+***
+Coding session 9PM-5AM
+1. [Set - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/SetMainAgain.java)
+2. [Set - Example](https://github.com/Rib-bit/100-days-of-code/blob/master/HeavenlyBodyAgain.java)
+3. [Set - Inheritance - Super](https://github.com/Rib-bit/100-days-of-code/blob/master/Chipmunk.java)
+4. [Set - Inheritance - Sub](https://github.com/Rib-bit/100-days-of-code/blob/master/Pikachu.java)
+5. [Set - Inheritance - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/SetMainThreeTheReturn.java)
+6. [Set - Symmetry](https://github.com/Rib-bit/100-days-of-code/blob/master/SymmetrySetMain.java)
+7. [Set - Challenge - Super](https://github.com/Rib-bit/100-days-of-code/blob/master/HeavenlyBodyChallenge.java)
+8. [Set - Challenge - Sub1](https://github.com/Rib-bit/100-days-of-code/blob/master/Star.java)
+9. [Set - Challenge - Sub2](https://github.com/Rib-bit/100-days-of-code/blob/master/Planet.java)
+10. [Set - Challenge - Sub3](https://github.com/Rib-bit/100-days-of-code/blob/master/Satellite.java)
+11. [Set - Challenge - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/SetChallenge.java)
 ### *11th September, 2018*
 Day 45! 166/381 through my Java course. Still in the Collections interface, I spent this evening working on Set and HashSet. Quite interesting how we can forego the ordering features and improve speed. 
 ***
