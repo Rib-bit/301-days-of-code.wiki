@@ -1,7 +1,9 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
 ### *12th September, 2018*
 Day 46! 174/381 through my Java course. Sets everywhere, with Maps on top. I'll try to point out the best and worst (as far as personal performance is concerned) in each session, from now on.  
+
 Pro: I paused the video to turn descriptions of what we're about to do into small challenges, thus learning through experiments before checking the solution.  
+
 Con: but overlooked a simple solution that I knew about : casting. General tendency to over-complicate things?
 ***
 Coding session 9PM-5AM
