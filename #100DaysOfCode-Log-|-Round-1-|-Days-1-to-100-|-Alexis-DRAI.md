@@ -1,6 +1,6 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
 ### *13th September, 2018*
-Day 47! 182/381 through my Java course. Last challenge on the Collections interface. I had more trouble implementing the instructor's version of the solution than my own; forgot to make a copy of the base classes beforehand, and some of my code sneaked into his code.  
+Day 47! 182/381 through my Java course. Last challenge on the Collections interface. I had more trouble implementing the instructor's version of the solution than my own; forgot to make a copy of the base classes beforehand, and some of my code sneaked into his code. Tomorrow, I start working with JavaFX!  
 
 Pro: Practiced debugging with a whole lot of System.out.println() and some thought experiments; if I was this or that variable, where would I be led to, and how would I change, with this or that method call?  
 
