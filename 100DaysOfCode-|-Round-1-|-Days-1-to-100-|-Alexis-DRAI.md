@@ -1,4 +1,20 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *14th-17th September, 2018* (WRITING TEMPLATE AHEAD OF TIME)
+Days 48, 49, 50, and 51! XXX/381 through my Java course. I've been away from reliable internet for a long obligatory countryside weekend. But I've been working offline thanks to Udemy's downloadable courses, mostly on JavaFX, everyday for several hours at a time.  
+Pro:
+Con:
+***
+Coding session 14/09 XXXM-XXXM7
+1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
+***
+Coding session 15/09 XXXM-XXXM
+1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
+***
+Coding session 16/09 XXXM-XXXM
+1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
+***
+Coding session 17/09 XXXM-XXXM
+1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
 ### *13th September, 2018*
 Day 47! 182/381 through my Java course. Last challenge on the Collections interface. I had more trouble implementing the instructor's version of the solution than my own; forgot to make a copy of the base classes beforehand, and some of my code sneaked into his code. Tomorrow, I start working with JavaFX!  
 
