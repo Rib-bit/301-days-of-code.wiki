@@ -1,4 +1,19 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
+### *13th September, 2018*
+Day 47! 182/381 through my Java course. Last challenge on the Collections interface. I had more trouble implementing the instructor's version of the solution than my own; forgot to make a copy of the base classes beforehand, and some of my code sneaked into his code.  
+
+Pro: Practiced debugging with a whole lot of System.out.println() and some thought experiments; if I was this or that variable, where would I be led to, and how would I change, with this or that method call?  
+
+Con: Introduced bugs in the first place, by being forgetful and then trying to cut corners. I need to cut back on cutting back on coffee ^^'
+***
+Coding session 00AM-6AM
+1. [Sorted Set - Challenge - Item](https://github.com/Rib-bit/100-days-of-code/blob/master/StockItem.java)
+2. [Sorted Set - Challenge - List](https://github.com/Rib-bit/100-days-of-code/blob/master/StockList.java)
+3. [Sorted Set - Challenge - Basket](https://github.com/Rib-bit/100-days-of-code/blob/master/ShoppingBasket.java)
+4. [Sorted Set - Solution - Item](https://github.com/Rib-bit/100-days-of-code/blob/master/StockItemTim.java)
+5. [Sorted Set - Solution - List](https://github.com/Rib-bit/100-days-of-code/blob/master/StockListTim.java)
+6. [Sorted Set - Solution - Basket](https://github.com/Rib-bit/100-days-of-code/blob/master/ShoppingBasketTim.java)
+7. [Sorted Set - Solution - Main](https://github.com/Rib-bit/100-days-of-code/blob/master/SortedCollectionsMain.java)
 ### *12th September, 2018*
 Day 46! 174/381 through my Java course. Sets everywhere, with Maps on top. I'll try to point out the best and worst (as far as personal performance is concerned) in each session, from now on.  
 
