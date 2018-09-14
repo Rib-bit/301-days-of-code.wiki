@@ -4,7 +4,7 @@ Days 48, 49, 50, and 51! XXX/381 through my Java course. I've been away from rel
 Pro:
 Con:
 ***
-Coding session 14/09 XXXM-XXXM7
+Coding session 14/09 XXXM-XXXM
 1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
 ***
 Coding session 15/09 XXXM-XXXM
