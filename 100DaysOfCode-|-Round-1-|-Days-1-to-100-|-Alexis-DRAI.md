@@ -1,7 +1,7 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
 ### *14th-17th September, 2018* (WRITING TEMPLATE AHEAD OF TIME)
 Days 48, 49, 50, and 51! XXX/381 through my Java course. I've been away from reliable internet for a long obligatory countryside weekend. But I've been working offline thanks to Udemy's downloadable courses, mostly on JavaFX, everyday for several hours at a time.  
-Pro:
+Pro:  
 Con:
 ***
 Coding session 14/09 XXXM-XXXM
