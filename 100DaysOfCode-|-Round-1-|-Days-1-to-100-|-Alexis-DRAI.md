@@ -1,20 +1,20 @@
 # 100 Days of Code - Currently: Complete Java Masterclass  
-### *14th-17th September, 2018* (WRITING TEMPLATE AHEAD OF TIME)
-Days 48, 49, 50, and 51! XXX/381 through my Java course. I've been away from reliable internet for a long obligatory countryside weekend. But I've been working offline thanks to Udemy's downloadable courses, mostly on JavaFX, everyday for several hours at a time.  
-Pro:  
-Con:
-***
-Coding session 14/09 XXXM-XXXM
-1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
-***
-Coding session 15/09 XXXM-XXXM
-1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
-***
-Coding session 16/09 XXXM-XXXM
-1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
-***
-Coding session 17/09 XXXM-XXXM
-1. [Topic - File](https://github.com/Rib-bit/100-days-of-code/blob/master/xxxxxxx.java)
+### 100DaysOfCode | Round 1.1 | Days 1 to 100 | Alexis DRAI
+### *14-26th September, 2018* 
+I have dire news. Disaster struck, in the night between 15 and 16 September. It struck my laptop. Its screen, to be specific. If that doesn't sound too bad, just wait; it gets worse. I don't quite understand what happened actually, so maybe laying it down in text will help me discover the truth.  
+
+I attempted to diagnose the laptop visually, and figured that the backlight was out of order. I could shine a torch on the screen and see my GUI, the OS was still working, etc. The backlight went out suddenly, as far as I can tell. So it was probably not the backlight itself, rather the inverter or the cable. Now, the screen plastic case had been broken a few years ago, no damage other than superficial, but some cables were exposed. I had dismantled the thing and reinforced it a few times; and the last time I did that, I left a cable exposed. I then took the laptop with me on a weekend in the countryside, to keep working on 100DaysOfCode. And the aforementioned tragedy occurred. Naturally, I identified the cable sticking out as the likely culprit, since it would likely have been worn and twisted just by folding the laptop.  
+
+When I got back, I unscrewed the screen, took it off, and disconnected the few cables that linked it to the motherboard. I dusted and cleaned inside as I went. I plugged the functioning laptop half to a desktop monitor, and it worked. Great, right? The only problem was... I had unplugged the WiFi antenna, not realising that that was what it was, connected as it was to the laptop screen. The laptop worked, but wasn't getting any signal. My better half had expressed the view that that particular cable was probably the antenna, and now I had evidence suggesting that she was right.  
+
+I opened the laptop again, plugged the antenna, closed it, and booted it up; the desktop monitor couldn't detect the laptop anymore. Super weird, right? I booted the laptop again, tried unplugging and plugging the screen back in, no change. Okay, what if I remove the antenna, will I get a visual but no WiFi signal, like before? Nope, nothing. What if I plug the original, broken screen back in, to see if I get a visual, albeit without backlight? Nothing. After a few tests like that, and a few rounds of taking the laptop apart and putting it back together, it wouldn't even boot anymore. I know I forgot to turn the laptop off before opening it at least once. It seems likely I broke something, caused it to short or something.  
+
+So there, no more laptop. I don't know what is broken, beyond the screen, and I don't really have the tools to test all the important parts. Yet. I'll get a good multimeter soon, and I'll see if I can resurrect that old husk and install Linux on it or whatever. For now, since I can't boot from the HDD, I'll assume I managed to wipe it or damage it. Maybe the motherboard still works. Holy crap, I just need to plug another, working 2.5" HDD to the motherboard and give it a try! Stay tuned :)  
+
+Pros: that gives me a good reason to build a good desktop PC from a custom list of parts. It'll obviously have much more computing power, more RAM, better cooling solutions, greater maintenance options, and I can perform more upgrades in the future than I ever could on a laptop. Plus, I get a break from coding, which... is probably a con. The pro would be that I read about the process of developing, different programming languages, and broaden my knowledge of the field in general, since I can no longer actively work on Java particulars. I even started learning Mandarin Chinese, Swedish, Italian, Spanish, German, and Japanese! And desktops need desks, so I'll need to finally get around to getting an actual desk to work at, maybe with an ergonomic chair; and my body would really appreciate that.  
+
+Cons: I can no longer actively work on Java particulars. I stopped my 100DaysOfCode challenge before day 50. I walk around in my apartment waiting for my PC parts to come through the mail, or waiting for the check at the end of the month to order the more expensive ones. 
+
 ### *13th September, 2018*
 Day 47! 182/381 through my Java course. Last challenge on the Collections interface. I had more trouble implementing the instructor's version of the solution than my own; forgot to make a copy of the base classes beforehand, and some of my code sneaked into his code. Tomorrow, I start working with JavaFX!  
 
