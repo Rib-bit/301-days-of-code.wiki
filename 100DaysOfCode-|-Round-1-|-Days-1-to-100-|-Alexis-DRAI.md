@@ -1,4 +1,4 @@
-# 100 Days of Code - Currently: Complete Java Masterclass  
+# 100 Days of Code - Next : 100DaysOfCode R1.2 : Complete Java Masterclass (by T. Buchalka)
 ### 100DaysOfCode | Round 1.1 | Days 1 to 100 | Alexis DRAI
 ### *14-26th September, 2018* 
 I have dire news. Disaster struck, in the night between 15 and 16 September. It struck my laptop. Its screen, to be specific. If that doesn't sound too bad, just wait; it gets worse. I don't quite understand what happened actually, so maybe laying it down in text will help me discover the truth.  
