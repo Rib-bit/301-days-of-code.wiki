@@ -4,6 +4,5 @@ Day 1! Round 2 begins in the sweltering heat of the greater Paris in June. My fi
 
 After spending yesterday brushing up on HTML5 and CSS, I tackle freeCodeCamp's set of challenges on Applied Visual Design.
 ***
-Coding session 10AM-2PM
-52 green check marks later, I have a new outlook on the possible applications of CSS.
+Coding session 10AM-2PM52 green check marks later, I have a new outlook on the possible applications of CSS.
 
