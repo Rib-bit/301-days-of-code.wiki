@@ -1,7 +1,7 @@
 # 100 Days of Code - Next : 100DaysOfCode R1.2 : Complete Java Masterclass (by T. Buchalka)
 ### 100DaysOfCode | Round 1.1 | Days 1 to 47 | Alexis DRAI
 ### *14-26th September, 2018* 
-I have dire news. Disaster struck, in the night between 15 and 16 September. It struck my laptop. Its screen, to be specific. If that doesn't sound too bad, just wait; it gets worse. I don't quite understand what happened actually, so maybe laying it down in text will help me discover the truth.  
+I have dire news. Disaster struck, in the night between 15 and 16 September. It struck my laptop. Its screen, to be specific. If that doesn't sound too bad, just wait; it gets worse. I don't quite understand what happened actually, so maybe laying it down in text will help me uncover the truth.  
 
 I attempted to diagnose the laptop visually, and figured that the backlight was out of order. I could shine a torch on the screen and see my GUI, the OS was still working, etc. The backlight went out suddenly, as far as I can tell. So it was probably not the backlight itself, rather the inverter or the cable. Now, the screen plastic case had been broken a few years ago, no damage other than superficial, but some cables were exposed. I had dismantled the thing and reinforced it a few times; and the last time I did that, I left a cable exposed. I then took the laptop with me on a weekend in the countryside, to keep working on 100DaysOfCode. And the aforementioned tragedy occurred. Naturally, I identified the cable sticking out as the likely culprit, since it would likely have been worn and twisted just by folding the laptop.  
 
