@@ -1,6 +1,10 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *3rd June, 2019*
+Day 3! CSS Flexbox & Some more [Flexbox zombies](https://flexboxzombies.com/p/flexbox-zombies) on top ^^ 
+***
+***
 ### *2nd June, 2019*
 Day 2! Mechanical keyboard day! I really like this new one I just got. Now you know. Today, I had a look at principles of Applied Accessibility. All interesting stuff, although maybe more akin to writing than coding. 
 
