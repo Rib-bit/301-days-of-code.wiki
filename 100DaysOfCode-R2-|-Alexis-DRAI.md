@@ -1,8 +1,10 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ### *2nd June, 2019*
 Day 2! Mechanical keyboard day! I really like this new one I just got. Now you know. Today, I had a look at principles of Applied Accessibility. All interesting stuff, although maybe more akin to writing than coding. 
+
+I ended up going through the few chapters on Responsive Web Design principles today as well. Handy, concise stuff, so far. I have a lot more of CSS to review before I'm comfortable making my future projects responsive though.
 ***
-Coding session 12.30-15.00
+Coding session 12.30-15.00 & 17.00-18.00
 
 In a strange way, I'm glad for extra constraints. Gets the creative process started sometimes, somehow.
 ***
