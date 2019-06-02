@@ -1,4 +1,6 @@
-# 100 Days of Code - Following along the complete freeCodeCamp curriculum - Currently going through the Responsive Web Design Certification
+# 100 Days of Code
+*Following along the complete freeCodeCamp curriculum
+*Currently going through the Responsive Web Design Certification
 ***
 ***
 ### *2nd June, 2019*
