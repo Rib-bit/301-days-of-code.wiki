@@ -10,7 +10,7 @@ Day 2! Mechanical keyboard day! I really like this new one I just got. Now you k
 
 I ended up going through the few chapters on Responsive Web Design principles today as well. Handy, concise stuff, so far. I have a lot more of CSS to review before I'm comfortable making my future projects responsive though. Gave Flexbox zombies a try in advance, seems pretty neat.
 ***
-Coding session 12.30-15.00 & 17.00-18.00
+Coding session 12.30-15.00 & 17.00-19.00
 
 In a strange way, I'm glad for extra constraints. Gets the creative process started sometimes, somehow.
 ***
