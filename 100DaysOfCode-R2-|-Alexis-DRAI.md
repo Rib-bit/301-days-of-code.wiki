@@ -12,4 +12,4 @@ Still taking a break from Java, I decided to go back to finish something first :
 ***
 Coding session 10AM-2PM
 
-52 green check marks later, I have a new outlook on the possible applications of CSS. 
+Fifty-two green check marks later, I have a new outlook on the possible applications of CSS. 
