@@ -1,6 +1,6 @@
 # 100 Days of Code - Following along the complete freeCodeCamp curriculum
 ### *2nd June, 2019*
-Day 2! Applied Accessibility. All interesting stuff, although maybe more akin to writing than coding. 
+Day 2! Mechanical keyboard day! I really like this new on I just got.Now you know. Today, I had a look at principls of Applied Accessibility. All interesting stuff, although maybe more akin to writing than coding. 
 ***
 Coding session 12.30PM-2PM
 
