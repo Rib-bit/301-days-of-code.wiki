@@ -2,9 +2,11 @@
 ***
 ***
 ### *3rd June, 2019*
-Day 3! CSS Flexbox & Some more [Flexbox zombies](https://flexboxzombies.com/p/flexbox-zombies) on top ^^
+Day 3! CSS Flexbox & Some more [Flexbox zombies](https://flexboxzombies.com/p/flexbox-zombies) on top ^^. I think I like David Geddes' approach on learning, repetition and entertainment combined.
 ***
-Coding session 10.30-12.00 & XX.XX-XX.XX
+Coding session 10.30-13.00
+
+CSS Flexbox seems rather easy to handle so far, and really useful for keeping a webpage's aspect consistent on different viewports.
 ***
 ***
 ### *2nd June, 2019*
