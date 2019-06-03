@@ -4,7 +4,7 @@
 ### *3rd June, 2019*
 Day 3! CSS Flexbox & Some more [Flexbox zombies](https://flexboxzombies.com/p/flexbox-zombies) on top ^^
 ***
-Coding session XX.XX-XX.XX
+Coding session 10.30-12.00 & XX.XX-XX.XX
 ***
 ***
 ### *2nd June, 2019*
