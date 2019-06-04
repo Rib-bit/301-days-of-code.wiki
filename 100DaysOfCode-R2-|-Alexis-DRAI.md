@@ -6,7 +6,7 @@ Day 4! A lot more Flexbox Zombies, followed by some CSS Grid. Geddes made anothe
 ***
 Coding session 13.00-15.30
 
-Finished Flexbox Zombies today. Really good example of gamification done right, I hope we'll see more from D. Geddes in the near future.
+Finished Flexbox Zombies today. Really good example of gamification done right, I hope we'll see more from D. Geddes in the near future. Can't wait to need those skills and feel the muscle memory kick in ^^
 ***
 ***
 ### *3rd June, 2019*
