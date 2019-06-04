@@ -1,10 +1,12 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
-### *(4th June, 2019)*
-(Day 4! CSS Grid, and a little more Flexbox Zombies. Geddes made another educational game called Grid Critters specifically for CSS Grid, but that one is $100+ so I'm pretty sure I'll do without it.)
+### *4th June, 2019*
+Day 4! A lot more Flexbox Zombies, followed by some CSS Grid. Geddes made another educational game called Grid Critters specifically for CSS Grid, but that one is $150+ so I'm pretty sure I'll have to do without it for now.
 ***
-(Coding session XX.XX-XX.XX)
+Coding session 13.00-15.30
+
+Finished Flexbox Zombies today. Really good example of gamification done right, I hope we'll see more from D. Geddes in the near future.
 ***
 ***
 ### *3rd June, 2019*
