@@ -1,6 +1,14 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *5th June, 2019*
+Day 5! Brushed up on Applied Accessibility again, took clean notes and printed them for support during the upcoming five Responsive Web Design Projects. I dedicated today to project #1, the Tribute page. This is one of the projects I finished during my first foray into web development, so I was glad to have an incentive to come back to it and fix the little things that didn't make sense. 
+***
+Coding session 11.30-15.00
+
+Aaaand done! Here's hoping I'll be able to start and finish project #2 tomorrow.
+***
+***
 ### *4th June, 2019*
 Day 4! A lot more Flexbox Zombies, followed by some CSS Grid. Geddes made another educational game called Grid Critters specifically for CSS Grid, but that one is $150+ so I'm pretty sure I'll have to do without it for now.
 ***
