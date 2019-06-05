@@ -2,7 +2,7 @@
 ***
 ***
 ### *5th June, 2019*
-Day 5! Brushed up on Applied Accessibility again, took clean notes and printed them for support during the upcoming five Responsive Web Design Projects. I dedicated today to project #1, the Tribute page. This is one of the projects I finished during my first foray into web development, so I was glad to have an incentive to come back to it and fix the little things that didn't make sense. 
+Day 5! Brushed up on Applied Accessibility again, took clean notes and printed them for support during the upcoming five Responsive Web Design Projects. I dedicated today to project #1, the Tribute page. This is one of the projects I finished during my first foray into web development, so I was glad to have an incentive to come back to it and fix the little things that didn't make sense, while readjusting the content and code to the revised user stories. 
 ***
 Coding session 11.30-15.00
 
