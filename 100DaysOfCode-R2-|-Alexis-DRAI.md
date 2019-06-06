@@ -1,6 +1,14 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *6th June, 2019*
+Day 6! The second project on the list was the Survey Form. I took a few hours to prototype it, mostly taking care of the HTML. When I get back to coding this evening, I'll play around with CSS Grid to make it look neat and formal. I really like the test suite FCC now provides; it helps to have smaller milestones during a project.
+***
+Coding session 11.30-14.30
+
+More to follow today
+***
+***
 ### *5th June, 2019*
 Day 5! Brushed up on Applied Accessibility again, took clean notes and printed them for support during the upcoming five Responsive Web Design Projects. I dedicated today to project #1, the Tribute page. This is one of the projects I finished during my first foray into web development, so I was glad to have an incentive to come back to it and fix the little things that didn't make sense, while readjusting the content and code to the revised user stories. 
 ***
