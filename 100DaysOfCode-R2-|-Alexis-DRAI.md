@@ -4,9 +4,9 @@
 ### *6th June, 2019*
 Day 6! The second project on the list was the Survey Form. I took a few hours to prototype it, mostly taking care of the HTML. When I get back to coding this evening, I'll play around with CSS Grid to make it look neat and formal. I really like the test suite FCC now provides; it helps to have smaller milestones during a project.
 ***
-Coding session 11.30-14.30
+Coding session 11.30-14.30 & 17.30-19.00
 
-More to follow today
+Took an extra hour and a half to polish my Survey Form page and make it decently responsive. I went with media queries and CSS Flexbox, although it appears I'm struggling with it. Maybe I'll try it on my portfolio next to see how it applies on a classic web page.
 ***
 ***
 ### *5th June, 2019*
