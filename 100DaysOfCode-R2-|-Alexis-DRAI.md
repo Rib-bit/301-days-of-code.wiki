@@ -2,15 +2,15 @@
 ***
 ***
 ### *6th June, 2019*
-Day 6! The second project on the list was the Survey Form. I took a few hours to prototype it, mostly taking care of the HTML. When I get back to coding this evening, I'll play around with CSS Grid to make it look neat and formal. I really like the test suite FCC now provides; it helps to have smaller milestones during a project.
+Day 6! The second project on the list was the [Survey Form](https://codepen.io/Rib-bit/full/ZNZPmJ). I took a few hours to prototype it, mostly taking care of the HTML. When I get back to coding this evening, I'll play around with CSS Grid to make it look neat and formal. I really like the test suite FCC now provides; it helps to have smaller milestones during a project.
 ***
 Coding session 11.30-14.30 & 17.30-19.00
 
-Took an extra hour and a half to polish my Survey Form page and make it decently responsive. I went with media queries and CSS Flexbox, although it appears I'm struggling with it. Maybe I'll try it on my portfolio next to see how it applies on a classic web page.
+Took an extra hour and a half to polish my [Survey Form](https://codepen.io/Rib-bit/full/ZNZPmJ) page and make it decently responsive. I went with media queries and CSS Flexbox, although it appears I'm struggling with it. Maybe I'll try it on my portfolio next to see how it applies on a classic web page.
 ***
 ***
 ### *5th June, 2019*
-Day 5! Brushed up on Applied Accessibility again, took clean notes and printed them for support during the upcoming five Responsive Web Design Projects. I dedicated today to project #1, the Tribute page. This is one of the projects I finished during my first foray into web development, so I was glad to have an incentive to come back to it and fix the little things that didn't make sense, while readjusting the content and code to the revised user stories. 
+Day 5! Brushed up on Applied Accessibility again, took clean notes and printed them for support during the upcoming five Responsive Web Design Projects. I dedicated today to project #1, the [Tribute](https://codepen.io/Rib-bit/full/mpmWdV) page. This is one of the projects I finished during my first foray into web development, so I was glad to have an incentive to come back to it and fix the little things that didn't make sense, while readjusting the content and code to the revised user stories. 
 ***
 Coding session 11.30-15.00
 
