@@ -1,6 +1,13 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *7th June, 2019*
+Day 7! My niece is born today. All right, enough of that. I started and finished the third Responsive Web Design Project: the Product Landing Page. It went rather smoothly, except for a few brain farts that slowed me down a little.
+***
+Coding session 14.00-18.30
+
+I should take the time to design footers for those page projects I've done so far. Let's say, tomorrow.
+***
 ### *6th June, 2019*
 Day 6! The second project on the list was the [Survey Form](https://codepen.io/Rib-bit/full/ZNZPmJ). I took a few hours to prototype it, mostly taking care of the HTML. When I get back to coding this evening, I'll play around with CSS Grid to make it look neat and formal. I really like the test suite FCC now provides; it helps to have smaller milestones during a project.
 ***
