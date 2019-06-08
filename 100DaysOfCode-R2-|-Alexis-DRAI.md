@@ -2,12 +2,14 @@
 ***
 ***
 ### *8th June, 2019*
-Day 8! My niece is born today. All right, enough of that. I took care of RWD Projects #4 and #5, although I still have to come back to them and prettify them a bit. The portfolio in particular seems like an important one.
+Day 8! My niece is born today. All right, enough of that. I took care of RWD Projects #4 and #5, although I still have to come back to them and prettify them a bit. The portfolio in particular seems like an important one. It'll be an opportunity to take care of those footers, while I'm at it.
 
 
 On the other hand, I now possess a Responsive Web Design Developer Certification to my name!
 ***
 Coding session 12.00-14.30
+
+Tomorrow, JavaScript awaits.
 ***
 ***
 ### *7th June, 2019*
