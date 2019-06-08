@@ -9,7 +9,7 @@ On the other hand, I now possess a Responsive Web Design Developer Certification
 ***
 Coding session 12.00-14.30
 
-Tomorrow, JavaScript awaits.
+So, I went back through all my previous projects and touched them up a bit. Pretty happy about that, feels just like when I've cleaned behind the heaters; it's not like I'm going to see any difference on a daily basis, but it's still a comfortable feeling. Plus, I designed a footer that I can insert in any new project I take on :) Tomorrow, JavaScript awaits.
 ***
 ***
 ### *7th June, 2019*
