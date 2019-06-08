@@ -1,8 +1,17 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *8th June, 2019*
+Day 8! My niece is born today. All right, enough of that. I took care of RWD Projects #4 and #5, although I still have to come back to them and prettify them a bit. The portfolio in particular seems like an important one.
+
+
+On the other hand, I now possess a Responsive Web Design Developer Certification to my name!
+***
+Coding session 12.00-14.30
+***
+***
 ### *7th June, 2019*
-Day 7! My niece is born today. All right, enough of that. I started and finished the third Responsive Web Design Project: the Product Landing Page. It went rather smoothly, except for a few brain farts that slowed me down a little.
+Day 7!I started and finished the third Responsive Web Design Project: the Product Landing Page. It went rather smoothly, except for a few brain farts that slowed me down a little.
 ***
 Coding session 14.00-18.30
 
