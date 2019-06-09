@@ -1,6 +1,14 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *9th June, 2019*
+Day 9! My whole day was spent going through JavaScript basics again. I feel my interest in it is somewhat renewed, while the little mastery I had is definitely coming back. I also have to say it feels good to stray away from visual design and delve into nerdier stuff. 
+***
+Coding session 14.00-20.30
+
+While most of what I did today was going through old stuff, tomorrow will be dedicated to ES6 and its particular features. I suspect I will type 'let' quite a lot.
+***
+***
 ### *8th June, 2019*
 Day 8! My niece is born today. All right, enough of that. I took care of RWD Projects #4 and #5, although I still have to come back to them and prettify them a bit. The portfolio in particular seems like an important one. It'll be an opportunity to take care of those footers, while I'm at it.
 
