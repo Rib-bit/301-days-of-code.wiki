@@ -6,6 +6,8 @@ Day 10! Holy crap do I have mixed feelings about ES6 and the new features it off
 ***
 Coding session 12.00-16.30
 
+Had a close look at [w3schools](https://www.w3schools.com/js/js_es6.asp) and [developer.mozilla](https://exploringjs.com/es6/)'s sections on ES6 and arrow functions specifically. It all seems much clearer now.
+
 Tomorrow, I will have a look at regular expressions in JavaScript. I suspect it's easier than people make it sound to be, but we'll have to see.
 ***
 ***
