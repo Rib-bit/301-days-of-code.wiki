@@ -2,7 +2,7 @@
 ***
 ***
 ### *11th June, 2019*
-Day 11! Regular expressions kinda look like language at first, to lure you in, and then they cudgel you over the skull with their incomprehensible gobbledygook. I may very well always have to look up anything more complicated than 'find any instance of three-letter words that start with "a" and end with "s"'. But I did figure out stuff that I didn't get before, so yay! 
+Day 11! Regular expressions kinda look like language at first, to lure you in, and then they cudgel you over the skull with their incomprehensible gobbledygook. I may very well always have to look up anything more complicated than 'find any instance of three-letter words that start with "a" and end with "s"'. But I did figure out stuff that I didn't get before, so yay! I also started getting involved with French MOOCs, since some of them are reputable, seem easy to follow and varied, and since I will be looking for a job in France when all this is said and done.
 ***
 Coding session 15.30-18.00
 
