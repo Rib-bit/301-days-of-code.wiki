@@ -6,6 +6,7 @@ Day 11! Regular expressions kinda look like language at first, to lure you in, a
 ***
 Coding session 15.30-18.00
 
+Since that only took an hour and a half, with little coding, I went through the Debugging section as well, which was full of useful tips, examples and exercises about what to do once you've done what you shouldn't. I recognized myself in all those examples, too.
 ***
 ***
 ### *10th June, 2019*
