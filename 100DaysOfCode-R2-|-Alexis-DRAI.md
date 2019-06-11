@@ -1,8 +1,15 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *11th June, 2019*
+Day 11! Regular expressions kinda look like language at first, to lure you in, and then they cudgel you over the skull with their incomprehensible gobbledygook. I may very well always have to look up anything more complicated than 'find any instance of three-letter words that start with "a" and end with "s"'. But I did figure out stuff that I didn't get before, so yay! 
+***
+Coding session 15.30-18.00
+
+***
+***
 ### *10th June, 2019*
-Day 10! Holy crap do I have mixed feelings about ES6 and the new features it offers. I hated the way the content was presented in freeCodeCamp's section on the topic. New variable declarations feel super useful and not too hard to handle, provided one is somewhat familiar with issues related to scope. Getters and setters are a welcome addition, although quite different from their Java relatives. I'm cool with template literals, fine with the rest and spread operators, and OK with destructuring assignment. Arrow functions are a bit confusing at first glance, but I bet I can get a handle on those if I go look for better presented explanations on other websites; which I should do soon, probably...
+Day 10! Holy crap do I have mixed feelings about ES6 and the new features it offers. I mostly hated the way the content was presented in freeCodeCamp's section on the topic, actually. New variable declarations feel super useful and not too hard to handle, provided one is somewhat familiar with issues related to scope. Getters and setters are a welcome addition, although quite different from their Java relatives. I'm cool with template literals, fine with the rest and spread operators, and OK with destructuring assignment. Arrow functions are a bit confusing at first glance, but I bet I can get a handle on those if I go look for better presented explanations on other websites; which I should do soon, probably...
 ***
 Coding session 12.00-16.30
 
