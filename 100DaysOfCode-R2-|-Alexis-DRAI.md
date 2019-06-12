@@ -4,7 +4,7 @@
 ### *12th June, 2019*
 Day 12! Didn't do as much as I would have wanted today. Appointments outside and visiting family member kinda got in the way. On the other hand, what I did do (the entire Basic Data Structure section on FCC-JS) didn't tire me so much, with little breaks in between sessions of sitting down and solving problems. I might try to work breaks in my daily studying time, see if it doesn't make me faster on the whole...
 ***
-Coding session 12.00-13.30 & 15.30-16.30 & 18.00-20.00
+Coding session 12.00-13.30 & 15.30-16.30 & 18.00-23.00
 
 And I ended up doing the following section on Basic Algorithm Scripting, just to feel the burn. I had a feeling those scary words designated something quite approachable. Maybe the 'Basic' gave it away. Tomorrow, Object Oriented Programming in JavaScript. I'm curious.
 ***
