@@ -1,6 +1,13 @@
 # 100 Days of Code - _Following freeCodeCamp's Responsive Web Design Certification_
 ***
 ***
+### *12th June, 2019*
+Day 12! Didn't do as much as I would have wanted today. Appointments outside and visiting family member kinda got in the way. On the other hand, what I did do (the entire Basic Data Structure section on FCC-JS) didn't tire me so much, with little breaks in between sessions of sitting down and solving problems. I might try to work breaks in my daily studying time, see if it doesn't make me faster on the whole...
+***
+Coding session 12.00-13.30 & 15.30-16.30 & 18.00-20.00
+
+And I ended up doing the following section on Basic Algorithm Scripting, just to feel the burn. I had a feeling those scary words designated something quite approachable. Maybe the 'Basic' gave it away. Tomorrow, Object Oriented Programming in JavaScript. I'm curious.
+***
 ### *11th June, 2019*
 Day 11! Regular expressions kinda look like language at first, to lure you in, and then they cudgel you over the skull with their incomprehensible gobbledygook. I may very well always have to look up anything more complicated than 'find any instance of three-letter words that start with "a" and end with "s"'. But I did figure out stuff that I didn't get before, so yay! I also started getting involved with French MOOCs, since some of them are reputable, seem easy to follow and varied, and since I will be looking for a job in France when all this is said and done.
 ***
