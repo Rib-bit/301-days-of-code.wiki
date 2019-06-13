@@ -5,6 +5,7 @@
 Day 13! I did way more than I should have today, and it showed. I seriously slowed down and couldn't think straight past a certain point. Just goes to show how there's a fine line between perseverance and wasting time that could be better spent doing something else productive. Anyhoozlebees, I went through FCC's Object Oriented Programming section so fast that I went on to tackle the Functional Programming section too. And my brain shorted halfway through. Done and done though, I guess.
 ***
 Coding session 13.00-17.00 & 18.00-00.00
+
 Tomorrow, I make myself start coding, but I also make myself stop coding. With Intermediate Algorithm Scripting. The real challenge may be to stop before getting the certification, but that's a first world problem if ever I saw one.
 ***
 ***
