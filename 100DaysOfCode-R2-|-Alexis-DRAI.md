@@ -6,7 +6,7 @@ Day 13! I did way more than I should have today, and it showed. I seriously slow
 ***
 Coding session 13.00-17.00 & 18.00-00.00
 
-Tomorrow, I make myself start coding, but I also make myself stop coding. With Intermediate Algorithm Scripting. The real challenge may be to stop before getting the certification, but that's a first world problem if ever I saw one.
+Tomorrow, I make myself start coding, but I also make myself stop coding. On the menu : Intermediate Algorithm Scripting. The real challenge may be to stop before getting the certification, but that's a first world problem if ever I saw one.
 ***
 ***
 ### *12th June, 2019*
