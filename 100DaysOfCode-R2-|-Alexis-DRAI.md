@@ -1,6 +1,12 @@
 # 100 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
+### *14th June, 2019*
+Day 14! I slept so much this morning, I didn't have time to do much at all before I had to go out. Still went through five of the twenty-one challenges in Intermediate Algorithm Scripting. Will do a little more before going to bed, and I hope I can finish the section tomorrow.
+***
+Coding session 15.30-18.00
+***
+***
 ### *13th June, 2019*
 Day 13! I did way more than I should have today, and it showed. I seriously slowed down and couldn't think straight past a certain point. Just goes to show how there's a fine line between perseverance and wasting time that could be better spent doing something else productive. Anyhoozlebees, I went through FCC's Object Oriented Programming section so fast that I went on to tackle the Functional Programming section too. And my brain shorted halfway through. Done and done though, I guess.
 ***
