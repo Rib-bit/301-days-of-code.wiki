@@ -97,7 +97,7 @@ Day 3! CSS Flexbox & Some more [Flexbox Zombies](https://flexboxzombies.com/p/fl
 ***
 ✔ Coding session 10.30-13.00
 
-CSS Flexbox seems rather easy to handle so far, and really useful for keeping a webpage's aspect consistent on different viewports.
+CSS Flexbox seems rather easy to handle so far, and really useful for keeping a web page's aspect consistent on different view ports.
 ***
 ***
 ### *2nd June, 2019*
@@ -113,7 +113,7 @@ In a strange way, I'm glad for extra constraints. Gets the creative process star
 ### *1st June, 2019*
 Day 1! Round 2 begins in the sweltering heat of the greater Paris in June. My fingers tremble with excitement - or early onset caffeine overload - as I prepare to embark anew on this great journey. 
 
-Still taking a break from Java, I decided to go back to finish something first : freeCodeCamp's complete curriculum. After spending yesterday brushing up on HTML5 and CSS, I've just tackled their set of challenges on Applied Visual Design.
+Still taking a break from Java, I decided to go back to finish something first : freeCodeCamp's complete curriculum. After spending yesterday brushing up on HTML5 and CSS3, I've just tackled their set of challenges on Applied Visual Design.
 ***
 ✔ Coding session 10.00-14.00
 
