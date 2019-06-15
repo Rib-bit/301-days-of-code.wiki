@@ -1,4 +1,4 @@
-# 100 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
+# 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
 ### *15th June, 2019*
