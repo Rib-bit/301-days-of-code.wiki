@@ -62,7 +62,7 @@ While most of what I did today was going through old stuff, tomorrow will be ded
 Day 8! My niece is born today. All right, enough of that. I took care of RWD Projects #4 and #5, although I still have to come back to them and prettify them a bit. The portfolio in particular seems like an important one. It'll be an opportunity to take care of those footers, while I'm at it.
 
 
-On the other hand, I now own a ![Responsive Web Design Certification](https://live.staticflickr.com/65535/48069056082_c3b5dc3f77_h.jpg) to my name!
+On the other hand, I now own a Responsive Web Design Certification to my name! ![Responsive Web Design Certification](https://live.staticflickr.com/65535/48069056082_c3b5dc3f77_h.jpg)
 ***
 ✔ Coding session 12.00-14.30 & 20.00-23.30
 
