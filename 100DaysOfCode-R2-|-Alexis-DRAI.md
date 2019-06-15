@@ -2,6 +2,14 @@
 ***
 ***
 ### *14th June, 2019*
+Day 15! Nonstop coding again, seems I already forgot to make sure I stop at a reasonable time. Although I did force myself to take a short break to grab a snack and get my dinner started, so I really should give myself a pat on the back.
+
+Not to mention I managed to get all the way through the Intermediate Algorithm Scripting exercises I had left, followed by the five final challenges, which means I now have a Javascript Algorithms and Data Structures Certification
+***
+✔ Coding session 15.00-19.30 & 20.00-22.30
+***
+***
+### *14th June, 2019*
 Day 14! I slept so much this morning, I didn't have time to do much at all before I had to go out. Still went through five of the twenty-one challenges in Intermediate Algorithm Scripting. Will do a little more before going to bed, and I hope I can finish the section tomorrow.
 ***
 ✔ Coding session 15.30-18.00 & 00.30-2.30
@@ -54,7 +62,7 @@ While most of what I did today was going through old stuff, tomorrow will be ded
 Day 8! My niece is born today. All right, enough of that. I took care of RWD Projects #4 and #5, although I still have to come back to them and prettify them a bit. The portfolio in particular seems like an important one. It'll be an opportunity to take care of those footers, while I'm at it.
 
 
-On the other hand, I now possess a Responsive Web Design Developer Certification to my name!
+On the other hand, I now own a ![Responsive Web Design Certification](https://drive.google.com/open?id=1FkO2juHstuxh9a_3tLCP95eqxPMuT8fy) to my name!
 ***
 ✔ Coding session 12.00-14.30 & 20.00-23.30
 
