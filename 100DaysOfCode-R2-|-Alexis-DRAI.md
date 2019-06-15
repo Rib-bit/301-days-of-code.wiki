@@ -1,7 +1,7 @@
 # 100 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
-### *14th June, 2019*
+### *15th June, 2019*
 Day 15! Nonstop coding again, seems I already forgot to make sure I stop at a reasonable time. Although I did force myself to take a short break to grab a snack and get my dinner started, so I really should give myself a pat on the back.
 
 Not to mention I managed to get all the way through the Intermediate Algorithm Scripting exercises I had left, followed by the five final challenges, which means I now have a Javascript Algorithms and Data Structures Certification! ![Javascript Algorithms and Data Structures Certification](https://live.staticflickr.com/65535/48069056082_c3b5dc3f77_h.jpg)
