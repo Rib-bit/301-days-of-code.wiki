@@ -4,13 +4,15 @@
 ### *14th June, 2019*
 Day 14! I slept so much this morning, I didn't have time to do much at all before I had to go out. Still went through five of the twenty-one challenges in Intermediate Algorithm Scripting. Will do a little more before going to bed, and I hope I can finish the section tomorrow.
 ***
-Coding session 15.30-18.00
+✔ Coding session 15.30-18.00 & 00.30-2.30
+
+Make it 11/21. Now I'm pretty sure I can handle the rest tomorrow, and maybe even get started on the final projects for the Javascript Algorithms And Data Structures Certification. ribBit out.
 ***
 ***
 ### *13th June, 2019*
 Day 13! I did way more than I should have today, and it showed. I seriously slowed down and couldn't think straight past a certain point. Just goes to show how there's a fine line between perseverance and wasting time that could be better spent doing something else productive. Anyhoozlebees, I went through FCC's Object Oriented Programming section so fast that I went on to tackle the Functional Programming section too. And my brain shorted halfway through. Done and done though, I guess.
 ***
-Coding session 13.00-17.00 & 18.00-00.00
+✔ Coding session 13.00-17.00 & 18.00-00.00
 
 Tomorrow, I make myself start coding, but I also make myself stop coding. On the menu : Intermediate Algorithm Scripting. The real challenge may be to stop before getting the certification, but that's a first world problem if ever I saw one.
 ***
@@ -18,14 +20,14 @@ Tomorrow, I make myself start coding, but I also make myself stop coding. On the
 ### *12th June, 2019*
 Day 12! Didn't do as much as I would have wanted today. Appointments outside and visiting family member kinda got in the way. On the other hand, what I did do (the entire Basic Data Structure section on FCC-JS) didn't tire me so much, with little breaks in between sessions of sitting down and solving problems. I might try to work breaks in my daily studying time, see if it doesn't make me faster on the whole...
 ***
-Coding session 12.00-13.30 & 15.30-16.30 & 18.00-23.00
+✔ Coding session 12.00-13.30 & 15.30-16.30 & 18.00-23.00
 
 And I ended up doing the following section on Basic Algorithm Scripting, just to feel the burn. I had a feeling those scary words designated something quite approachable. Maybe the 'Basic' gave it away. Tomorrow, Object Oriented Programming in JavaScript. I'm curious.
 ***
 ### *11th June, 2019*
 Day 11! Regular expressions kinda look like language at first, to lure you in, and then they cudgel you over the skull with their incomprehensible gobbledygook. I may very well always have to look up anything more complicated than 'find any instance of three-letter words that start with "a" and end with "s"'. But I did figure out stuff that I didn't get before, so yay! I also started getting involved with French MOOCs, since some of them are reputable, seem easy to follow and varied, and since I will be looking for a job in France when all this is said and done.
 ***
-Coding session 15.30-18.00
+✔ Coding session 15.30-18.00
 
 Since that only took an hour and a half, with little coding, I went through the Debugging section as well, which was full of useful tips, examples and exercises about what to do once you've done what you shouldn't. I recognized myself in all those examples, too.
 ***
@@ -33,7 +35,7 @@ Since that only took an hour and a half, with little coding, I went through the 
 ### *10th June, 2019*
 Day 10! Holy crap do I have mixed feelings about ES6 and the new features it offers. I mostly hated the way the content was presented in freeCodeCamp's section on the topic, actually. New variable declarations feel super useful and not too hard to handle, provided one is somewhat familiar with issues related to scope. Getters and setters are a welcome addition, although quite different from their Java relatives. I'm cool with template literals, fine with the rest and spread operators, and OK with destructuring assignment. Arrow functions are a bit confusing at first glance, but I bet I can get a handle on those if I go look for better presented explanations on other websites; which I should do soon, probably...
 ***
-Coding session 12.00-16.30
+✔ Coding session 12.00-16.30
 
 Had a close look at [w3schools](https://www.w3schools.com/js/js_es6.asp) and [developer.mozilla](https://exploringjs.com/es6/)'s sections on ES6 and arrow functions specifically. It all seems much clearer now.
 
@@ -43,7 +45,7 @@ Tomorrow, I will have a look at regular expressions in JavaScript. I suspect it'
 ### *9th June, 2019*
 Day 9! My whole day was spent going through JavaScript basics again. I feel my interest in it is somewhat renewed, while the little mastery I had is definitely coming back. I also have to say it feels good to stray away from visual design and delve into nerdier stuff. 
 ***
-Coding session 14.00-20.30
+✔ Coding session 14.00-20.30
 
 While most of what I did today was going through old stuff, tomorrow will be dedicated to ES6 and its particular features. I suspect I will type 'let' quite a lot.
 ***
@@ -54,7 +56,7 @@ Day 8! My niece is born today. All right, enough of that. I took care of RWD Pro
 
 On the other hand, I now possess a Responsive Web Design Developer Certification to my name!
 ***
-Coding session 12.00-14.30 & 20.00-23.30
+✔ Coding session 12.00-14.30 & 20.00-23.30
 
 So, I went back through all my previous projects and touched them up a bit. Pretty happy about that, feels just like when I've cleaned behind the heaters; it's not like I'm going to see any difference on a daily basis, but it's still a comfortable feeling. Plus, I designed a footer that I can insert in any new project I take on :) Tomorrow, JavaScript awaits.
 ***
@@ -62,14 +64,14 @@ So, I went back through all my previous projects and touched them up a bit. Pret
 ### *7th June, 2019*
 Day 7!I started and finished the third Responsive Web Design Project: the Product Landing Page. It went rather smoothly, except for a few brain farts that slowed me down a little.
 ***
-Coding session 14.00-18.30
+✔ Coding session 14.00-18.30
 
 I should take the time to design footers for those page projects I've done so far. Let's say, tomorrow.
 ***
 ### *6th June, 2019*
 Day 6! The second project on the list was the [Survey Form](https://codepen.io/Rib-bit/full/ZNZPmJ). I took a few hours to prototype it, mostly taking care of the HTML. When I get back to coding this evening, I'll play around with CSS Grid to make it look neat and formal. I really like the test suite FCC now provides; it helps to have smaller milestones during a project.
 ***
-Coding session 11.30-14.30 & 17.30-19.00
+✔ Coding session 11.30-14.30 & 17.30-19.00
 
 Took an extra hour and a half to polish my [Survey Form](https://codepen.io/Rib-bit/full/ZNZPmJ) page and make it decently responsive. I went with media queries and CSS Flexbox, although it appears I'm struggling with it. Maybe I'll try it on my portfolio next to see how it applies on a classic web page.
 ***
@@ -77,7 +79,7 @@ Took an extra hour and a half to polish my [Survey Form](https://codepen.io/Rib-
 ### *5th June, 2019*
 Day 5! Brushed up on Applied Accessibility again, took clean notes and printed them for support during the upcoming five Responsive Web Design Projects. I dedicated today to project #1, the [Tribute](https://codepen.io/Rib-bit/full/mpmWdV) page. This is one of the projects I finished during my first foray into web development, so I was glad to have an incentive to come back to it and fix the little things that didn't make sense, while readjusting the content and code to the revised user stories. 
 ***
-Coding session 11.30-15.00
+✔ Coding session 11.30-15.00
 
 Aaaand done! Here's hoping I'll be able to start and finish project #2 tomorrow.
 ***
@@ -85,7 +87,7 @@ Aaaand done! Here's hoping I'll be able to start and finish project #2 tomorrow.
 ### *4th June, 2019*
 Day 4! A lot more Flexbox Zombies, followed by some CSS Grid. Geddes made another educational game called Grid Critters specifically for CSS Grid, but that one is $150+ so I'm pretty sure I'll have to do without it for now.
 ***
-Coding session 13.00-15.30
+✔ Coding session 13.00-15.30
 
 Finished Flexbox Zombies today. Really good example of gamification done right, I hope we'll see more from D. Geddes in the near future. Can't wait to need those skills and feel the muscle memory kick in ^^
 ***
@@ -93,7 +95,7 @@ Finished Flexbox Zombies today. Really good example of gamification done right, 
 ### *3rd June, 2019*
 Day 3! CSS Flexbox & Some more [Flexbox Zombies](https://flexboxzombies.com/p/flexbox-zombies) on top ^^. I think I like David Geddes' approach on learning, repetition and entertainment combined.
 ***
-Coding session 10.30-13.00
+✔ Coding session 10.30-13.00
 
 CSS Flexbox seems rather easy to handle so far, and really useful for keeping a webpage's aspect consistent on different viewports.
 ***
@@ -103,7 +105,7 @@ Day 2! Mechanical keyboard day! I really like this new one I just got. Key press
 
 I ended up going through the few chapters on Responsive Web Design principles today as well. Handy, concise stuff, so far. I have a lot more of CSS to review before I'm comfortable making my future projects responsive though. Gave Flexbox Zombies a try in advance, seems pretty neat.
 ***
-Coding session 12.30-15.00 & 17.00-19.00
+✔ Coding session 12.30-15.00 & 17.00-19.00
 
 In a strange way, I'm glad for extra constraints. Gets the creative process started sometimes, somehow.
 ***
@@ -113,7 +115,7 @@ Day 1! Round 2 begins in the sweltering heat of the greater Paris in June. My fi
 
 Still taking a break from Java, I decided to go back to finish something first : freeCodeCamp's complete curriculum. After spending yesterday brushing up on HTML5 and CSS, I've just tackled their set of challenges on Applied Visual Design.
 ***
-Coding session 10.00-14.00
+✔ Coding session 10.00-14.00
 
 Fifty-two green check marks later, I have a new outlook on the possible applications of CSS.
 ***
