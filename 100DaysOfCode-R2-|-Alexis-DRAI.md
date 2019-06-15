@@ -7,6 +7,8 @@ Day 15! Nonstop coding again, seems I already forgot to make sure I stop at a re
 Not to mention I managed to get all the way through the Intermediate Algorithm Scripting exercises I had left, followed by the five final challenges, which means I now have a Javascript Algorithms and Data Structures Certification! ![Javascript Algorithms and Data Structures Certification](https://live.staticflickr.com/65535/48069056082_c3b5dc3f77_h.jpg)
 ***
 ✔ Coding session 15.00-19.30 & 20.00-22.30
+
+That was exhausting. Fortunately, I'll get an opportunity to change gears and slow down a little with the next section on Bootstrap, part of the Front End Libraries Certification.
 ***
 ***
 ### *14th June, 2019*
