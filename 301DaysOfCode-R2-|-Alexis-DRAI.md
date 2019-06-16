@@ -4,9 +4,11 @@
 ### *16th June, 2019*
 Day 16! Relaxed pace on this lazy Sunday, with a few JS exercises on [hackerRank](https://www.hackerrank.com/rybByt_), followed by a refresher course on Bootstrap as I start climbing the Front End Libraries Certification summit. For the first time in a while, I stop coding before sundown. Let's see if I can entertain myself sufficiently now.
 ***
-✔ Coding session 14.30-17.00
+✔ Coding session 14.30-17.00 & 21.30-23.00
 
-I expect tomorrow to be rather similar, as I've only planned a few more exercises and a refresher course on jQuery. Maybe I'll touch up a few of my old projects with what I learn during the day. With my planning the way it is, I should get this new certification by June 28th and be well on my way to owning all six of them by September, at which time I'll focus on Java for a long while, I think.
+The answer was no : I couldn't stay away from the keyboard. It is so very pleasant to type on, though... In the end, I went through a short refresher chapter on jQuery, and a section on Sass. Definitely keeping the larger on chapter on React.js for tomorrow, however.
+
+With my planning the way it is, I should get this new certification before July and be well on my way to owning all six of them by September, at which time I'll focus on Java for a long while, I think.
 ***
 ***
 ### *15th June, 2019*
