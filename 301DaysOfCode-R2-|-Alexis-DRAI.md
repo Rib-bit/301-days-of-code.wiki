@@ -1,6 +1,14 @@
 # 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
+### *16th June, 2019*
+Day 16! Relaxed pace on this lazy Sunday, with a few JS exercises on [hackerRank](https://www.hackerrank.com/rybByt_), followed by a refresher course on Bootstrap as I start climbing the Front End Libraries Certification summit. For the first time in a while, I stop coding before sundown. Let's see if I can entertain myself sufficiently now.
+***
+✔ Coding session 14.30-17.00
+
+I expect tomorrow to be rather similar, as I've only planned a few more exercises and a refresher course on jQuery. Maybe I'll touch up a few of my old projects with what I learn during the day. With my planning the way it is, I should get this new certification by June 28th and be well on my way to owning all six of them by September, at which time I'll focus on Java for a long while, I think.
+***
+***
 ### *15th June, 2019*
 Day 15! Nonstop coding again, seems I already forgot to make sure I stop at a reasonable time. Although I did force myself to take a short break to grab a snack and get my dinner started, so I really should give myself a pat on the back.
 
