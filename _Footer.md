@@ -4,4 +4,5 @@
         <button class="btn btn-footer"><a href="https://www.freecodecamp.org/rib-bit" target="_blank"><i class="fa fa-free-code-camp" style="color: #bcd" aria-hidden="true"></i></a></button>
         <button class="btn btn-footer"><a href="https://www.linkedin.com/in/alexisdrai/" target="_blank"><i class="fa fa-linkedin" style="color: #bcd" aria-hidden="true"></i></a></button>
         <button class="btn btn-footer"><a href="https://twitter.com/rybByt_" target="_blank"><i class="fa fa-twitter" style="color: #bcd" aria-hidden="true"></i></a></button>
-</footer>`
+</footer>
+<script src="https://use.fontawesome.com/a65e9d15c5.js"></script>`
