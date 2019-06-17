@@ -1,4 +1,4 @@
-# Day by Day
+# #301DaysOfCode - day by day
 _[1st June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#1st-june-2019)_
 
 _[2nd June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#2nd-june-2019)_
