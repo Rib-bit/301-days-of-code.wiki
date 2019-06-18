@@ -6,7 +6,7 @@ Day 18! Finished up yesterday's section on React, with very little caffeine inta
 ***
 ✔ Coding session 17.00-21.30
 
-As far as React is concerned, it's a pretty powerful framework that I can't wait to play with, when the time comes to make those freeCodeCamp final projects at the end of the week.
+As far as React is concerned, it's a pretty powerful framework that I can't wait to play with, when the time comes to make those freeCodeCamp final projects at the end of the week. Front End Libraries Certification, Ahoy!
 ***
 ***
 ### *17th June, 2019*
