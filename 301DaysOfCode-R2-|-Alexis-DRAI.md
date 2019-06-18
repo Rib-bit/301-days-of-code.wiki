@@ -1,6 +1,14 @@
 # 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
+### *17th June, 2019*
+Day 17! Pretty bad day as far as stamina is concerned, but I still worked my way through half the rather large section freeCodeCamp has on React. I think it put a sleep spell on me. I'll make sure I finish up on that tomorrow.
+***
+✔ Coding session 14.30-18.30
+
+So sleepy. More of the same tomorrow.
+***
+***
 ### *16th June, 2019*
 Day 16! Relaxed pace on this lazy Sunday, with a few JS exercises on [hackerRank](https://www.hackerrank.com/rybByt_), followed by a refresher course on Bootstrap as I start climbing the Front End Libraries Certification summit. For the first time in a while, I stop coding before sundown. Let's see if I can entertain myself sufficiently now.
 ***
