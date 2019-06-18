@@ -1,6 +1,14 @@
 # 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
+### *18th June, 2019*
+Day 18! Finished up yesterday's section on React, with very little caffeine intake (green tea and decaff coffee)! I've found that I need to learn to be productive without the dark steaming demon brew. Or, at least, I'd like to have to option. 
+
+As far as React is concerned, it's a pretty powerful framework that I can't wait to play with, when the time comes to make those freeCodeCamp final projects at the end of the week.
+***
+✔ Coding session 17.00-21.30
+***
+***
 ### *17th June, 2019*
 Day 17! Pretty bad day as far as stamina is concerned, but I still worked my way through half the rather large section freeCodeCamp has on React. I think it put a sleep spell on me. I'll make sure I finish up on that tomorrow.
 ***
