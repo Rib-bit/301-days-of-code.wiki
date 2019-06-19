@@ -1,6 +1,14 @@
 # 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
+### *19th June, 2019*
+Day 19! Some hours spent on Redux today; I don't feel I quite got a grip on it yet, but I'll be able to come back to those slides and exercises when doing my own React/Redux projects.
+***
+✔ Coding session 21.00-00.00
+
+Speaking of which, tomorrow will be about combining React and Redux, so that may be another opportunity to assimilate all that before project time comes along.
+***
+***
 ### *18th June, 2019*
 Day 18! Finished up yesterday's section on React, with very little caffeine intake (green tea and decaff coffee)! I've found that I need to learn to be productive without the dark steaming demon brew. Or, at least, I'd like to have to option. 
 ***
