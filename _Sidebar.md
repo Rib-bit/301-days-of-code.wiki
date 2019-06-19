@@ -31,3 +31,31 @@ _[15th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%
 
 _[16th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#16th-june-2019)_
 
+_[17th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#17th-june-2019)_
+
+_[18th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#18th-june-2019)_
+
+_[19th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#19th-june-2019)_
+
+_[20th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#20th-june-2019)_
+
+_[21st June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#21st-june-2019)_
+
+_[22nd June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#22nd-june-2019)_
+
+_[23rd June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#23rd-june-2019)_
+
+_[24th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#24th-june-2019)_
+
+_[25th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#25th-june-2019)_
+
+_[26th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#26th-june-2019)_
+
+_[27th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#27th-june-2019)_
+
+_[28th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#28th-june-2019)_
+
+_[29th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#29th-june-2019)_
+
+_[30th June](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#30th-june-2019)_
+
