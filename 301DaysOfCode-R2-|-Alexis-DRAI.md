@@ -5,6 +5,8 @@
 Day 21! Summer solstice, 3 hours of freestyle React and nothing to show for it. I will come back to it, but I may give up on the whole Front end Libraries thing before I do. I'm really thinking of getting back to Java now, and maybe finish the projects some day when I've actually studied the subject matter first. Plus, I may have a Java interview in the next few days. The stars have aligned, and thus I shall bugger off.
 ***
 ✔ Coding session 14.00-17.00
+
+Tried to end up on a high note today by starting a course on Git. Cool stuff, inevitable really.
 ***
 ***
 ### *20th June, 2019*
