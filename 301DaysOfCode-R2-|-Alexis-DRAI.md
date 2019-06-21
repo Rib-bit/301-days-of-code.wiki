@@ -1,6 +1,14 @@
 # 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
+### *20th June, 2019*
+Day 20! The intricacies of React and Redux still escape my grasp. I'm sad to say I still haven't developed reflexes or memorized useful shorthand methods. Just... flying by the seat of my pants, really. But that's nothing new, and as before, I expect that to be fixed by a few days of making personal projects from scratch using those frameworks.
+***
+✔ Coding session 23.00-02.00
+
+Took a few minutes to touch up my old Random Quote Generator from last year so it passes the new test suite. It was built using only JS, HTML, CSS and jQuery, with a few API calls for the quote repository and the Twitter functionality. Tomorrow, the real thing begins, with final project #2: Markdown Previewer.
+***
+***
 ### *19th June, 2019*
 Day 19! Some hours spent on Redux today; I don't feel I quite got a grip on it yet, but I'll be able to come back to those slides and exercises when doing my own React/Redux projects.
 ***
