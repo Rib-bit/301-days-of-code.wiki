@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
 ***
 ***
+### *21st June, 2019*
+Day 21! Summer solstice, 3 hours of freestyle React and nothing to show for it. I will come back to it, but I may give up on the whole Front end Libraries thing before I do. I'm really thinking of getting back to Java now, and maybe finish the projects some day when I've actually studied the subject matter first. Plus, I may have a Java interview in the next few days. The stars have aligned, and thus I shall bugger off.
+***
+✔ Coding session 14.00-17.00
+***
+***
 ### *20th June, 2019*
 Day 20! The intricacies of React and Redux still escape my grasp. I'm sad to say I still haven't developed reflexes or memorized useful shorthand methods. Just... flying by the seat of my pants, really. But that's nothing new, and as before, I expect that to be fixed by a few days of making personal projects from scratch using those frameworks.
 ***
