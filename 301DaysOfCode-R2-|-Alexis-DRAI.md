@@ -1,4 +1,4 @@
-# 301 Days of Code - _Following freeCodeCamp's Javascript Algorithms And Data Structures Certification_
+# 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
 ### *21st June, 2019*
