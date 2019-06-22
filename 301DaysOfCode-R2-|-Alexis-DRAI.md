@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *22nd June, 2019*
+Day 22! React is officially shelved for now, although I have the beginnings of a plan to learn more about it soon-ish. In the mean time, I keep discovering and learning about Git and GitHub's various uses, as well as about the Git bash terminal. Very interesting stuff so far, understandable and useful.
+***
+✔ Coding session 13.00-15.00
+***
+***
 ### *21st June, 2019*
 Day 21! Summer solstice, 3 hours of freestyle React and nothing to show for it. I will come back to it, but I may give up on the whole Front end Libraries thing before I do. I'm really thinking of getting back to Java now, and maybe finish the projects some day when I've actually studied the subject matter first. Plus, I may have a Java interview in the next few days. The stars have aligned, and thus I shall bugger off.
 ***
