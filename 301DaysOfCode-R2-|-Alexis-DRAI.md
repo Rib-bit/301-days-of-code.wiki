@@ -5,6 +5,8 @@
 Day 22! React is officially shelved for now, although I have the beginnings of a plan to learn more about it soon-ish. In the mean time, I keep discovering and learning about Git and GitHub's various uses, as well as about the Git bash terminal. Very interesting stuff so far, understandable and useful.
 ***
 ✔ Coding session 13.00-15.00
+
+Since I get graded more or less in real time, in that Git course, I actually have to stop at certain points and wait a day. This could be good; I have much trouble pacing myself sometimes, but it's essential for memorisation.
 ***
 ***
 ### *21st June, 2019*
