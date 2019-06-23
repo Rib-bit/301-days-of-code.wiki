@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *23rd June, 2019*
+Day 23! More Git, GitHub and Git Bash today. Not much to report, really. Getting ready to go out for the afternoon, but will get back to the course and probably finish it this evening.
+***
+✔ Coding session 13.00-15.00
+***
+***
 ### *22nd June, 2019*
 Day 22! React is officially shelved for now, although I have the beginnings of a plan to learn more about it soon-ish. In the mean time, I keep discovering and learning about Git and GitHub's various uses, as well as about the Git bash terminal. Very interesting stuff so far, understandable and useful.
 ***
