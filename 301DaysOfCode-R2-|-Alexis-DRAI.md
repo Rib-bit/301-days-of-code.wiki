@@ -5,6 +5,8 @@
 Day 23! More Git, GitHub and Git Bash today. Not much to report, really. Getting ready to go out for the afternoon, but will get back to the course and probably finish it this evening.
 ***
 ✔ Coding session 13.00-15.00
+
+Listening to a React tutorial in the background has been a mix of helpful and distracting, I'll have to see whether I keep that up.
 ***
 ***
 ### *22nd June, 2019*
