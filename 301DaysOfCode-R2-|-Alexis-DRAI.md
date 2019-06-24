@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *24th June, 2019*
+Day 24! Done with Git for now, but I took a simple test on LinkedIn and I am not half as knowledgeable on the topic as I'd like, so I'll be coming back to it sooner or later. Today I started brushing up on Java with _Java, a Guide for Beginners (8th edition)_ by H. Schildt, and then distracted myself with a short course on Algorithm scripting. It seemed interesting to me, because it was presented from a problem-solving point of view in  general, rather than as specifically related to a programming language.
+***
+✔ Coding session 13.00-16.00 & 
+***
+***
 ### *23rd June, 2019*
 Day 23! More Git, GitHub and Git Bash today. Not much to report, really. Getting ready to go out for the afternoon, but will get back to the course and probably finish it this evening.
 ***
