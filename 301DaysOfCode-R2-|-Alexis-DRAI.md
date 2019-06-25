@@ -1,10 +1,17 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *25th June, 2019*
+Day 25! Spent the whole day brushing up on Java, reviewing early concepts twice over and coding along. I really feel that I'm reinforcing the foundations here. Next on the menu was a long course on test driven development, and the use of test units in IDEs, which I found really interesting.
+***
+✔ Coding session 14.00-23.00
+
+***
+***
 ### *24th June, 2019*
 Day 24! Done with Git for now, but I took a simple test on LinkedIn and I am not half as knowledgeable on the topic as I'd like, so I'll be coming back to it sooner or later. Today I started brushing up on Java with _Java, a Guide for Beginners (8th edition)_ by H. Schildt, and then distracted myself with a short course on Algorithm scripting. It seemed interesting to me, because it was presented from a problem-solving point of view in  general, rather than as specifically related to a programming language.
 ***
-✔ Coding session 13.00-16.00 & 
+✔ Coding session 13.00-16.00 & 19.00-00.00
 ***
 ***
 ### *23rd June, 2019*
