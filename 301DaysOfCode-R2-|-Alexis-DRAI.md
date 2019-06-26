@@ -1,11 +1,16 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *26th June, 2019*
+Day 26!I am melting right now. That heatwave is no joke while the sun is up; which is a long time at the end of June. Anyway, I spent some time finishing yesterday's crash course on unit testing and JUnit, then I spent the evening working through a little more of the Java basics using test-driven development techniques.
+***
+✔ Coding session 14.00-16.00 & 18.00-22.00
+***
+***
 ### *25th June, 2019*
 Day 25! Spent the whole day brushing up on Java, reviewing early concepts twice over and coding along. I really feel that I'm reinforcing the foundations here. Next on the menu was a long course on test driven development, and the use of test units in IDEs, which I found really interesting.
 ***
 ✔ Coding session 14.00-23.00
-
 ***
 ***
 ### *24th June, 2019*
