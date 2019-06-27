@@ -5,6 +5,8 @@
 Day 27! Failed two quizzes in less than 24h 😒 I can come back to the one on Arrays and Java Basics this evening, and tomorrow I can retake the one on Object-Oriented Programming. Also, I've actually coded in the morning for the first time in forever.
 ***
 ✔ Coding session 10.00-15.00
+
+Went back to OpenClassrooms and validated the test I failed Yesterday. I now have my First Java certificate, albeit a beginner's one.
 ***
 ***
 ### *26th June, 2019*
