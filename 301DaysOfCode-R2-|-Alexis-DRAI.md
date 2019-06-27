@@ -2,7 +2,13 @@
 ***
 ***
 ### *26th June, 2019*
-Day 26!I am melting right now. That heatwave is no joke while the sun is up; which is a long time at the end of June. Anyway, I spent some time finishing yesterday's crash course on unit testing and JUnit, then I spent the evening working through a little more of the Java basics using test-driven development techniques.
+Day 27! Failed two quizzes in less than 24h 😒 I can come back to the one on Arrays and Java Basics this evening, and tomorrow I can retake the one on Object-Oriented Programming. Also, I've actually coded in the morning for the first time in forever.
+***
+✔ Coding session 10.00-15.00
+***
+***
+### *26th June, 2019*
+Day 26! I am melting right now. That heatwave is no joke while the sun is up; which is a long time at the end of June. Anyway, I spent some time finishing yesterday's crash course on unit testing and JUnit, then I spent the evening working through a little more of the Java basics using test-driven development techniques.
 ***
 ✔ Coding session 14.00-16.00 & 18.00-22.00
 ***
