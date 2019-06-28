@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *28th June, 2019*
+Day 28! Validated the OOP test I failed yesterday, and failed another OOP test by one question. Will retry it by Sunday. Making steady progress on the Java course. Baked oatmeal cookies.
+***
+✔ Coding session 18.00-21.30
+***
+***
 ### *27th June, 2019*
 Day 27! Failed two quizzes in less than 24h 😒 I can come back to the one on Arrays and Java Basics this evening, and tomorrow I can retake the one on Object-Oriented Programming. Also, I've actually coded in the morning for the first time in forever.
 ***
