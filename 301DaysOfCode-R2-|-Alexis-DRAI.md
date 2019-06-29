@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *29th June, 2019*
+Day 29! I'm getting on the road to visit my newly born niece and her parents. Will be back tomorrow to post at the usual time. Spent a few more hours reading my guide to Java and coding along here and there. I must say, I'll probably have to ramp up the coding in the weeks to come, lest I read all and do naught.
+***
+✔ Coding session 01.30-04.00
+***
+***
 ### *28th June, 2019*
 Day 28! Validated the OOP test I failed yesterday, and failed another OOP test by one question. Will retry it by Sunday. Making steady progress on the Java course. Baked oatmeal cookies.
 ***
