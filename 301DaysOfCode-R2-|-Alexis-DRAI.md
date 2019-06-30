@@ -5,6 +5,8 @@
 Day 30! Family trip was exhausting. Re-took the Java OOP test and passed it. Will keep reading before the day is over. 
 ***
 ✔ Coding session 16.30-18.00
+
+Failed to run Jetty on IntelliJ, I feel that if I can't understand a plug-in, I need rest and should come back to it later.
 ***
 ***
 ### *29th June, 2019*
