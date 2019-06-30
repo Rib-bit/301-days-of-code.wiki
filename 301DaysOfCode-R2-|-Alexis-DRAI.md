@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *30th June, 2019*
+Day 30! Family trip was exhausting. Re-took the Java OOP test and passed it. Will keep reading before the day is over. 
+***
+✔ Coding session 16.30-18.00
+***
+***
 ### *29th June, 2019*
 Day 29! I'm getting on the road to visit my newly born niece and her parents. Will be back tomorrow to post at the usual time. Spent a few more hours reading my guide to Java and coding along here and there. I must say, I'll probably have to ramp up the coding in the weeks to come, lest I read all and do naught.
 ***
