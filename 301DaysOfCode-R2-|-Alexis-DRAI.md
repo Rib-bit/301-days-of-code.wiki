@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *1st July, 2019*
+Finally got to start my first Java project this round, after learning how to use servlets. No way I can finish this today, but I've outlined a fair amount. Hoping to pass the certification tomorrow.
+***
+✔ Coding session 16.30-19.30
+***
+***
 ### *30th June, 2019*
 Day 30! Family trip was exhausting. Re-took the Java OOP test and passed it. Will keep reading before the day is over. 
 ***
