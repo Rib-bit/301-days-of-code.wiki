@@ -1,6 +1,14 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *2nd July, 2019*
+Worked on my Java console game project. Almost done after a few hours working on it today, I just need to implement tests and catch exceptions. I know I should have been able to start from the tests, and write the logic from there, but I'm still a little blurry on those.
+***
+✔ Coding session 15.00-19.00
+
+Will dedicate tomorrow to unit testing, mostly.
+***
+***
 ### *1st July, 2019*
 Finally got to start my first Java project this round, after learning how to use servlets. No way I can finish this today, but I've outlined a fair amount. Hoping to pass the certification tomorrow.
 ***
