@@ -4,7 +4,7 @@
 ### *3rd July, 2019*
 Ended up delivering my project without tests, having instead run personal tests. This sounds horrible, but I didn't start with the tests, and by the time I was done with the project, I had no idea how to implement unit testing. I recognise that starting with tests uses some time, but saves much time once one is working on a project. I shall endeavour to remember this lesson.
 ***
-✔ Coding session 15.00-19.00
+✔ Coding session 11.30-15.00
 
 Will finish certification tomorrow if my project has been corrected.
 ***
