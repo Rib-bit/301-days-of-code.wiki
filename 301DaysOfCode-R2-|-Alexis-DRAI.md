@@ -1,8 +1,16 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *4th July, 2019*
+Day 34! Spent most of the day reading and coding along my Beginner's Guide to Java's 5th chapter on more datatypes and operators, including arrays and strings as objects. I notice that I take more pleasure out of learning something that I understand naturally, whereas obnoxious writing, bad examples, or an especially obscure subject, often make for a rather frustrating study session. Really gets under my skin when I can't wrap my brain around something.
+***
+✔ Coding session 11.30-15.00 & 18.00-21.00
+
+Also started a new small certification on Git and GitHub, will probably manage to finish it tomorrow and add a notch to my belt.
+***
+***
 ### *3rd July, 2019*
-Ended up delivering my project without tests, having instead run personal tests. This sounds horrible, but I didn't start with the tests, and by the time I was done with the project, I had no idea how to implement unit testing. I recognise that starting with tests uses some time, but saves much time once one is working on a project. I shall endeavour to remember this lesson.
+Day 33! Ended up delivering my project without tests, having instead run personal tests. This sounds horrible, but I didn't start with the tests, and by the time I was done with the project, I had no idea how to implement unit testing. I recognise that starting with tests uses some time, but saves much time once one is working on a project. I shall endeavour to remember this lesson.
 ***
 ✔ Coding session 11.30-15.00
 
@@ -10,7 +18,7 @@ Will finish certification tomorrow if my project has been corrected.
 ***
 ***
 ### *2nd July, 2019*
-Worked on my Java console game project. Almost done after a few hours working on it today, I just need to implement tests and catch exceptions. I know I should have been able to start from the tests, and write the logic from there, but I'm still a little blurry on those.
+Day 32! Worked on my Java console game project. Almost done after a few hours working on it today, I just need to implement tests and catch exceptions. I know I should have been able to start from the tests, and write the logic from there, but I'm still a little blurry on those.
 ***
 ✔ Coding session 15.00-19.00
 
@@ -18,7 +26,7 @@ Will dedicate tomorrow to unit testing, mostly.
 ***
 ***
 ### *1st July, 2019*
-Finally got to start my first Java project this round, after learning how to use servlets. No way I can finish this today, but I've outlined a fair amount. Hoping to pass the certification tomorrow.
+Day 31! Finally got to start my first Java project this round, after learning how to use servlets. No way I can finish this today, but I've outlined a fair amount. Hoping to pass the certification tomorrow.
 ***
 ✔ Coding session 16.30-19.30
 ***
