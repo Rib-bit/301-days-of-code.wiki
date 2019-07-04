@@ -2,7 +2,7 @@
 ***
 ***
 ### *4th July, 2019*
-Day 34! Spent most of the day reading and coding along my Beginner's Guide to Java's 5th chapter on more datatypes and operators, including arrays and strings as objects. I notice that I take more pleasure out of learning something that I understand naturally, whereas obnoxious writing, bad examples, or an especially obscure subject, often make for a rather frustrating study session. Really gets under my skin when I can't wrap my brain around something.
+Day 34! Spent most of the day reading and coding along my Beginner's Guide to Java's 5th chapter on more datatypes and operators, including arrays and strings as objects. I notice that I take more pleasure out of learning something that I understand naturally, whereas obnoxious writing, bad examples, or an especially obscure subject, often make for a rather frustrating study session. Really gets under my skin when I see obstacles to wrapping my brain around something.
 ***
 ✔ Coding session 11.30-15.00 & 18.00-21.00
 
