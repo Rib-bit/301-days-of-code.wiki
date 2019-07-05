@@ -2,7 +2,7 @@
 ***
 ***
 ### *5th July, 2019*
-Day 35! Spent today reading and coding along as well. The first half was dedicated to Git and GitHub, while the second half was focused on Java itself. I had a look at Eclipse (I use IntelliJ), then reviewed some Java basics again. I'm hoping to get to new stuff tomorrow, although I don't mind repetition in principle.
+Day 35! Spent today reading and coding along as well. The first half was dedicated to Git and GitHub, while the second half was focused on Java itself. I had a look at Eclipse and its inner workings (I normally use IntelliJ), then reviewed some Java basics again. I'm hoping to get to new stuff tomorrow, although I don't mind repetition in principle.
 ***
 ✔ Coding session 16.30-20.00 & 22.30-01.30
 
