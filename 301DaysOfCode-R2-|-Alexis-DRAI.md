@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *5th July, 2019*
+Day 35! Spent today reading and coding along as well. The first half was dedicated to Git and GitHub, while the second half was focused on Java itself. I had a look at Eclipse (I use IntelliJ), then reviewed some Java basics again. I'm hoping to get to new stuff tomorrow, although I don't mind repetition in principle.
+***
+✔ Coding session 16.30-20.00
+***
+***
 ### *4th July, 2019*
 Day 34! Spent most of the day reading and coding along my Beginner's Guide to Java's 5th chapter on more datatypes and operators, including arrays and strings as objects. I notice that I take more pleasure out of learning something that I understand naturally, whereas obnoxious writing, bad examples, or an especially obscure subject, often make for a rather frustrating study session. Really gets under my skin when I see obstacles to wrapping my brain around something.
 ***
