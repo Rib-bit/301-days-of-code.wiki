@@ -6,7 +6,7 @@ Read a whole bunch about Java classes, inheritance, UML, packages, abstract clas
 ***
 ✔ Coding session 12.00-19.30 & 22.30-00.00
 
-Ended up reading on about object collections; Lists, Sets, Maps and Tables.
+Ended up reading on about generics and object collections; Lists, Sets, Maps and Tables.
 ***
 ***
 ### *5th July, 2019*
