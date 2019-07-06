@@ -4,7 +4,9 @@
 ### *6th July, 2019*
 Read a whole bunch about Java classes, inheritance, UML, packages, abstract classes and interfaces, and exceptions. At times, this refresher course gets into new stuff, or stuff I'm not very familiar with, and I'm starting to enjoy it better thanks to this. 
 ***
-✔ Coding session 12.00-19.30
+✔ Coding session 12.00-19.30 & 22.30-00.00
+
+Ended up reading on about object collections; Lists, Sets, Maps and Tables.
 ***
 ***
 ### *5th July, 2019*
