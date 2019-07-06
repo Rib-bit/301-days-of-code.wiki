@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *6th July, 2019*
+Read a whole bunch about Java classes, inheritance, UML, packages, abstract classes and interfaces, and exceptions. At times, this refresher course gets into new stuff, or stuff I'm not very familiar with, and I'm starting to enjoy it better thanks to this. 
+***
+✔ Coding session 12.00-19.30
+***
+***
 ### *5th July, 2019*
 Day 35! Spent today reading and coding along as well. The first half was dedicated to Git and GitHub, while the second half was focused on Java itself. I had a look at Eclipse and its inner workings (I normally use IntelliJ), then reviewed some Java basics again. I'm hoping to get to new stuff tomorrow, although I don't mind repetition in principle.
 ***
