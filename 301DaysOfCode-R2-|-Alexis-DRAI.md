@@ -2,7 +2,7 @@
 ***
 ***
 ### *7th July, 2019*
-Day 37! Studied inputs and outputs in Java... There's so much to learn about! Just reading through the section once took me hours. And I'm barely at a level where I can follow instructions with the help of Google.
+Day 37! Studied reflexiveness, and inputs and outputs in Java... There's so much to learn about! Just reading through the section once took me hours. And I'm barely at a level where I can follow instructions with the help of Google.
 ***
 ✔ Coding session 17.00-22.30
 
