@@ -2,9 +2,11 @@
 ***
 ***
 ### *7th July, 2019*
-Day 37! Studied inputs and outputs in Java... There's so much to learn about! Just reading through the section once took me hours. And I'm barely at a level where I can follow instructions, while doing some research on it.
+Day 37! Studied inputs and outputs in Java... There's so much to learn about! Just reading through the section once took me hours. And I'm barely at a level where I can follow instructions with the help of Google.
 ***
 ✔ Coding session 17.00-22.30
+
+I also got started on the project for this page, which implements a number of concepts, including java.nio
 ***
 ***
 ### *6th July, 2019*
