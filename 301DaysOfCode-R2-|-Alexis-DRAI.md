@@ -1,8 +1,14 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *7th July, 2019*
+Day 37! Studied inputs and outputs in Java... There's so much to learn about! Just reading through the section once took me hours. And I'm barely at a level where I can follow instructions, while doing some research on it.
+***
+✔ Coding session 17.00-22.30
+***
+***
 ### *6th July, 2019*
-Read a whole bunch about Java classes, inheritance, UML, packages, abstract classes and interfaces, and exceptions. At times, this refresher course gets into new stuff, or stuff I'm not very familiar with, and I'm starting to enjoy it better thanks to this. 
+Day 36! Read a whole bunch about Java classes, inheritance, UML, packages, abstract classes and interfaces, and exceptions. At times, this refresher course gets into new stuff, or stuff I'm not very familiar with, and I'm starting to enjoy it better thanks to this. 
 ***
 ✔ Coding session 12.00-19.30 & 22.30-00.00
 
