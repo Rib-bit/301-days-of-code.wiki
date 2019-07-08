@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *8th July, 2019*
+Day 38! Unsuccessfully tried to study lambdas, functional interfaces, method references, and streams. To be fair, this part of the course is full of spelling mistakes and obscure examples; very hard to follow if you don't already know the topics. Instead, I reworked the Java game project for which I neglected to include tests. I ended up implementing unit testing, and reverting from an interface to an abstract class, to take advantage of inheritance.
+***
+✔ Coding session 14.00-19.00 & 21.00-23.00
+***
+***
 ### *7th July, 2019*
 Day 37! Studied reflexiveness, and inputs and outputs in Java... There's so much to learn about! Just reading through the section once took me hours. And I'm barely at a level where I can follow instructions with the help of Google. I guess that is to be expected for any broad topic, though.
 ***
