@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *9th July, 2019*
+Day 39! I gave yesterday's lessons another read, and things started making more sense once I got past the spelling mistakes and badly designed examples. Went on to code along and read about streams, the date API, and modular JVM. 
+***
+✔ Coding session 17.00-00.00
+***
+***
 ### *8th July, 2019*
 Day 38! Unsuccessfully tried to study lambdas, functional interfaces, method references, and streams. To be fair, this part of the course is full of spelling mistakes and obscure examples; very hard to follow if you don't already know the topics. Instead, I reworked the Java game project for which I neglected to include tests. I ended up implementing unit testing, and reverting from an interface to an abstract class, to take advantage of inheritance.
 ***
