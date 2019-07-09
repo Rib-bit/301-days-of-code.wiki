@@ -5,6 +5,8 @@
 Day 39! I gave yesterday's lessons another read, and things started making more sense once I got past the spelling mistakes and badly designed examples. Went on to code along and read about streams, the date API, and modular JVM. 
 ***
 ✔ Coding session 17.00-00.00
+
+Tomorrow, the new project gets the industrious treatment.
 ***
 ***
 ### *8th July, 2019*
