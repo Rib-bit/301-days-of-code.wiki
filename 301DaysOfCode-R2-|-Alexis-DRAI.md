@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *10th July, 2019*
+Day 40! Went through the 'garage' project in a few hours, everything went OK. Surprisingly, I was able to handle FileOutputStream and FilerReader with only a little extra research.
+***
+✔ Coding session 15.00-19.00
+***
+***
 ### *9th July, 2019*
 Day 39! I gave yesterday's lessons another read, and things started making more sense once I got past the spelling mistakes and badly designed examples. Went on to code along and read about streams, the date API, and modular JVM. 
 ***
