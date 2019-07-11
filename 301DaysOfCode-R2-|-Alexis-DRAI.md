@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *11th July, 2019*
+Day 41! Kept studying Java GUIs with java.awt and javax.swing. Before that, spent a few hours redefining my profile as an applicant for developer jobs.
+***
+✔ Coding session 17.30-20.00
+***
+***
 ### *10th July, 2019*
 Day 40! Went through the 'garage' project in a few hours, everything went OK. Surprisingly, I was able to handle FileOutputStream and FilerReader with only a little extra research.
 ***
