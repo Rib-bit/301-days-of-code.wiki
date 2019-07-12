@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *12th July, 2019*
+Day 42! Learnt about the Observable interface and Observer abstract class, and interacting with buttons with action listeners in Java GUI.
+***
+:check: Coding session 14.00-19.00
+***
+***
 ### *11th July, 2019*
 Day 41! Kept studying Java GUIs with java.awt and javax.swing. Before that, spent a few hours redefining my profile as an applicant for developer jobs.
 ***
