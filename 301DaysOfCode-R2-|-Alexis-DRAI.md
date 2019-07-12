@@ -4,7 +4,7 @@
 ### *12th July, 2019*
 Day 42! Learnt about the Observable interface and Observer abstract class, and interacting with buttons with action listeners in Java GUI.
 ***
-:check: Coding session 14.00-19.00
+✔ Coding session 14.00-19.00
 ***
 ***
 ### *11th July, 2019*
