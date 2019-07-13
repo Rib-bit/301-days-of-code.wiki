@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *13th July, 2019*
+Day 43! Studied threads and fork/join patterns. It feels like I'm really getting into the bowels of Java now, really gratifying. I get the feeling I can't be operational before I understand these concepts well. Let's get to work!
+***
+✔ Coding session 14.00-19.00
+***
+***
 ### *12th July, 2019*
 Day 42! Learnt about the Observable interface and Observer abstract class, and interacting with buttons with action listeners in Java GUI.
 ***
