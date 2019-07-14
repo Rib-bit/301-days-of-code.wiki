@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *14th July, 2019*
+Day 44! Fuck day 44. Reading on how to control access to members, pass objects to a method, return objects from a method, overload methods, overload constructors, use recursion, apply static, use inner classes, and use varargs.
+***
+✔ Coding session 16.30-22.00
+***
+***
 ### *13th July, 2019*
 Day 43! Studied threads and fork/join patterns. It feels like I'm really getting into the bowels of Java now, really gratifying. I get the feeling I can't be operational before I understand these concepts well. Let's get to work!
 ***
