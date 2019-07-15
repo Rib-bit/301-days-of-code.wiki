@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *15th July, 2019*
+Day 45! Spent some time learning about how to implement text fields with javax.swing and java.awt. Things seem to make more sense the more I read about it and play around with the code, which is a relief.
+***
+✔ Coding session 20.00-23.00
+***
+***
 ### *14th July, 2019*
 Day 44! Fuck day 44. Reading on how to control access to members, pass objects to a method, return objects from a method, overload methods, overload constructors, use recursion, apply static, use inner classes, and use varargs.
 ***
