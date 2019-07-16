@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *16th July, 2019*
+Day 46! Learnt about option panes, menus and toolbars in javax.swing and java.awt. I have a short project to do tomorrow: a very modest version of Microsoft Paint. I'm a little nervous about it, since I've had to study a lot of information since the last project. Nothing I can't do with a little research and a cup of coffee though.
+***
+✔ Coding session 21.30-01.00
+***
+***
 ### *15th July, 2019*
 Day 45! Spent some time learning about how to implement text fields with javax.swing and java.awt. Things seem to make more sense the more I read about it and play around with the code, which is a relief.
 ***
