@@ -1,6 +1,14 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *17th July, 2019*
+Day 47! The cheap remake of Microsoft Paint is operational, kind of. Gotta revisit the code later and make sure it uses the dragging of the mouse instead of the clicking. I might do that tomorrow while it's still fresh. 
+
+I've started exercising again on the side, and it's taken it's toll on my coding a little. I'm convinced it's good for my body, but it may take some time for me to readjust.
+***
+✔ Coding session 21.30-00.00
+***
+***
 ### *16th July, 2019*
 Day 46! Learnt about option panes, menus and toolbars in javax.swing and java.awt. I have a short project to do tomorrow: a very modest version of Microsoft Paint. I'm a little nervous about it, since I've had to study a lot of information since the last project. Nothing I can't do with a little research and a cup of coffee though.
 ***
