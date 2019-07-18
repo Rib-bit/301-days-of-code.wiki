@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *18th July, 2019*
+Day 48! I haven't revisited yesterday's app yet. Spent the day studying javax.swing and java.awt further. Today was containers, sliders, and progress bars. Progress is slow but steady.
+***
+✔ Coding session 16.00-22.00
+***
+***
 ### *17th July, 2019*
 Day 47! The cheap remake of Microsoft Paint is operational, kind of. Gotta revisit the code later and make sure it uses the dragging of the mouse instead of the clicking. I might do that tomorrow while it's still fresh. 
 
