@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *19th July, 2019*
+Day 49! Simply read chapter 6 of Java: a Beginner's Guide - a Closer Look at Methods and Classes. Went over how to control access to members, pass objects from a method, return objects from a method, overload methods and constructors, use recursion, apply static, use inner classes, and use varargs.
+***
+✔ Coding session 16.00-22.00
+***
+***
 ### *18th July, 2019*
 Day 48! I haven't revisited yesterday's app yet. Spent the day studying javax.swing and java.awt further. Today was containers, sliders, and progress bars. Progress is slow but steady.
 ***
