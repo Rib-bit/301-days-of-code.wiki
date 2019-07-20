@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *20th July, 2019*
+Day 50! Created a simple quick web page for a mini project for OpenClassrooms. As expected, the editing is in HTML, styles are in CSS and Bootstrap, and the logic behind the quantities and the servings is in JavaScript. Getting back to Java for a while tomorrow.
+***
+✔ Coding session 16.00-22.30
+***
+***
 ### *19th July, 2019*
 Day 49! Simply read chapter 6 of Java: a Beginner's Guide - a Closer Look at Methods and Classes. Went over how to control access to members, pass objects from a method, return objects from a method, overload methods and constructors, use recursion, apply static, use inner classes, and use varargs.
 ***
