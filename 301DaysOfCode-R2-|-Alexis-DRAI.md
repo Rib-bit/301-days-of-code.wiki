@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *21st July, 2019*
+Day 51! I spent a few hours studying JTree, and playing around with the innate methods available. I think I sprained my elbow while lifting weights like a noob, but I'm pushing through it.
+***
+✔ Coding session 20.00-XX.XX
+***
+***
 ### *20th July, 2019*
 Day 50! Created a simple quick web page for a mini project for OpenClassrooms. As expected, the editing is in HTML, styles are in CSS and Bootstrap, and the logic behind the quantities and the servings is in JavaScript. Getting back to Java for a while tomorrow.
 ***
