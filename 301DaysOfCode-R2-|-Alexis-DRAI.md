@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *22nd July, 2019*
+Day 52! Studied the JTable object and everything it offers. Having trouble seeing why I would ever use it in a real-world situation, but then again I haven't had many real-world situations with Java...
+***
+✔ Coding session 20.30-01.00
+***
+***
 ### *21st July, 2019*
 Day 51! I spent a few hours studying JTree, and playing around with the innate methods available. I think I sprained my elbow while lifting weights like a noob, but I'm pushing through it.
 ***
