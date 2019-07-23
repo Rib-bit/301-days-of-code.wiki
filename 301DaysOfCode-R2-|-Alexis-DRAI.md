@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *23rd July, 2019*
+Day 53! Still working on Event-Driven Programming in Java, I studied the MVC pattern today. I paid extra attention, since it seems so important.
+***
+✔ Coding session 19.00-22.00
+***
+***
 ### *22nd July, 2019*
 Day 52! Studied the JTable object and everything it offers. Having trouble seeing why I would ever use it in a real-world situation, but then again I haven't had many real-world situations with Java...
 ***
