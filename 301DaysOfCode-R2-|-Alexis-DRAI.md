@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *24th July, 2019*
+Day 54! Just light reading today, the heat is killing my focus. Reviewed basics of inheritance in Java: super- and sub-, overriding methods, abstract classes, the 'final' keyword, and the Object class.
+***
+✔ Coding session 14.00-15.00
+***
+***
 ### *23rd July, 2019*
 Day 53! Still working on Event-Driven Programming in Java, I studied the MVC pattern today. I paid extra attention, since it seems so important.
 ***
