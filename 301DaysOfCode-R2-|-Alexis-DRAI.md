@@ -1,6 +1,11 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *25th July, 2019*
+Day 55! Last day of the heat wave, looks like I'm going to make it through. Today I studied drag & drop in event oriented programming in Java, and it was a ton of fun. It was a short session though.
+***
+Coding session 22.00-23.00
+***
 ### *24th July, 2019*
 Day 54! Just light reading today, the heat is killing my focus. Reviewed basics of inheritance in Java: super- and sub-, overriding methods, abstract classes, the 'final' keyword, and the Object class.
 ***
