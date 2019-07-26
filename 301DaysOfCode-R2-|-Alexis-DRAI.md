@@ -2,7 +2,7 @@
 ***
 ***
 ### *25th July, 2019*
-Day 56! Mostly reading, finished chapter 7 of _Java, a Beginner's Guide_. However, I also had my first Java dev interview this morning! I might get into a work / study training program befor the summer's end :)
+Day 56! Mostly reading, finished chapter 7 of _Java, a Beginner's Guide_. However, I also had my first Java dev interview this morning! I might get into a work / study training program before the summer's end :)
 ***
 ✔ Coding session 15.00-17.00
 ***
