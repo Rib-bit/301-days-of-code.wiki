@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *28th July, 2019*
+Day 57.5! I took my first day off from the challenge, and will resume coding tomorrow. Instead, I shall cook, eat healthy, exercise, drink water, and sleep early.
+***
+✔ Coding session N/A
+***
+***
 ### *27th July, 2019*
 Day 57! Finished chapter 7, and finished the session on drag and drop. Tying loos ends!
 ***
