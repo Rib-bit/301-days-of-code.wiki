@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *29th July, 2019*
+Day 58! All recharged from my short rest, I finished studying event oriented programming in Java for now, today's session being on the EDT. Will keep working on components tomorrow.
+***
+✔ Coding session 15.00-16.30
+***
+***
 ### *28th July, 2019*
 Day 57.5! I took my first day off from the challenge, and will resume coding tomorrow. Instead, I shall cook, eat healthy, exercise, drink water, and sleep early.
 ***
