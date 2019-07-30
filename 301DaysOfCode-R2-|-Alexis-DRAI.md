@@ -2,7 +2,7 @@
 ***
 ***
 ### *30th July, 2019*
-Day 59! Light reading about Java FX. Not much to report today. Will do more tomorrow.
+Day 59! Light reading about Java FX. Not much to report today. Had such a hard time setting up JavaFX and SceneBuilder correctly... Will do more tomorrow.
 ***
 ✔ Coding session 21.00-22.30
 ***
