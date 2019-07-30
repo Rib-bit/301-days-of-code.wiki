@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *30th July, 2019*
+Day 59! Light reading about Java FX. Not much to report today.
+***
+✔ Coding session 21.00-22.30
+***
+***
 ### *29th July, 2019*
 Day 58! All recharged from my short rest, I finished studying event oriented programming in Java for now, today's session being on the EDT. Will keep working on components tomorrow.
 ***
