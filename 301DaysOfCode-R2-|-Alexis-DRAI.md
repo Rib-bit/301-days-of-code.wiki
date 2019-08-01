@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *1st August, 2019*
+Day 61! Done with JavaFX for the moment. Maybe forever. I learned a little more about Event-Oriented Programming, and I feel like I could get into another course on the topic and have a better time following along now. My current course on Java is almost over, and I'm excited to rack up another certification and move on to another viewpoint on the topic.
+***
+✔ Coding session 19.00-00.00
+***
+***
 ### *31st July, 2019*
 Day 60! More work done on JavaFX. I get the feeling that that's not as useful as it once could have been; I've heard people usually go with Springboot these days. Anyway, time spent learning is time well spent.
 ***
@@ -8,7 +14,7 @@ Day 60! More work done on JavaFX. I get the feeling that that's not as useful as
 ***
 ***
 ### *30th July, 2019*
-Day 59! Light reading about Java FX. Not much to report today. Had such a hard time setting up JavaFX and SceneBuilder correctly... Will do more tomorrow.
+Day 59! Light reading about JavaFX. Not much to report today. Had such a hard time setting up JavaFX and SceneBuilder correctly... Will do more tomorrow.
 ***
 ✔ Coding session 21.00-22.30
 ***
