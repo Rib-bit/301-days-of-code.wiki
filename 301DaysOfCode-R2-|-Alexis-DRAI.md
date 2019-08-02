@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *2nd August, 2019*
+Day 62! Started learning about SQL and MySQL, in advance for the part on Java DataBase Connectivity. Also, I've decided to make sure I take a day off on months that have 31 days, to make sure the counter stays aligned with my OCD, to ensure I take a day off once in a while, and so that I don't take too many days off either.
+***
+✔ Coding session 22.00-02.00
+***
+***
 ### *1st August, 2019*
 Day 61! Done with JavaFX for the moment. Maybe forever. I learned a little more about Event-Oriented Programming, and I feel like I could get into another course on the topic and have a better time following along now. My current course on Java is almost over, and I'm excited to rack up another certification and move on to another viewpoint on the topic.
 ***
