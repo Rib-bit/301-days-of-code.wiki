@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *3rd August, 2019*
+Day 63! Ugh! I find myself unable to connect a java class to the postgreSQL driver I downloaded. No amount of research has helped yet, I even tried installing ant to remedy it but the software is so new and complicated. I'm getting tired of this, hardly coded at all because of all the time spent on this today.
+***
+✔ Coding session 15.00-16.30
+***
+***
 ### *2nd August, 2019*
 Day 62! Started learning about SQL and MySQL, in advance for the part on Java DataBase Connectivity. Also, I've decided to make sure I take a day off on months that have 31 days, to make sure the counter stays aligned with my OCD, to ensure I take a day off once in a while, and so that I don't take too many days off either.
 ***
