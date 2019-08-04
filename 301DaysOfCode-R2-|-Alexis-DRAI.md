@@ -5,6 +5,8 @@
 Day 63! Ugh! I find myself unable to connect a java class to the postgreSQL driver I downloaded. No amount of research has helped yet, I even tried installing ant to remedy it but the software is so new and complicated. I'm getting tired of this, hardly coded at all because of all the time spent on this today.
 ***
 ✔ Coding session 15.00-16.30
+
+Finally figured it out :) all better now. More to come tomorrow
 ***
 ***
 ### *2nd August, 2019*
