@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *4th August, 2019*
+Day 64! Read all about packages and interfaces, from _Java: a Beginner's Guide_. I feel like I have a better grasp on accessibility nown and what interfaces actually do.
+***
+✔ Coding session 17.00-21.00
+***
+***
 ### *3rd August, 2019*
 Day 63! Ugh! I find myself unable to connect a java class to the postgreSQL driver I downloaded. No amount of research has helped yet, I even tried installing ant to remedy it but the software is so new and complicated. I'm getting tired of this, hardly coded at all because of all the time spent on this today.
 ***
