@@ -6,7 +6,7 @@ Day 63! Ugh! I find myself unable to connect a java class to the postgreSQL driv
 ***
 ✔ Coding session 15.00-16.30
 
-Finally figured it out :) all better now. More to come tomorrow
+Finally figured it out :) all better now. More to come tomorrow.
 ***
 ***
 ### *2nd August, 2019*
