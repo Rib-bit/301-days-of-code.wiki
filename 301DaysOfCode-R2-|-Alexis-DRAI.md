@@ -54,7 +54,7 @@ Day 58! All recharged from my short rest, I finished studying event oriented pro
 ### *28th July, 2019*
 Day 57.5! I took my first day off from the challenge, and will resume coding tomorrow. Instead, I shall cook, eat healthy, exercise, drink water, and sleep early.
 ***
-✔ Coding session N/A
+❌ Coding session N/A
 ***
 ***
 ### *27th July, 2019*
