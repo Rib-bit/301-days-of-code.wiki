@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *5th August, 2019*
+Day 65! Read about exceptions from _Java: a Beginner's Guide_ (Ch. 9). It's a good thing I'm reading through all this again in a more professionally written format; the examples are well thought out, the syntax is perfect, and it is designed to make sense. I wish all lectures and articles were designed with as much rigour.
+***
+✔ Coding session 17.00-19.00
+***
+***
 ### *4th August, 2019*
 Day 64! Read all about packages and interfaces, from _Java: a Beginner's Guide_. I feel like I have a better grasp on accessibility nown and what interfaces actually do.
 ***
