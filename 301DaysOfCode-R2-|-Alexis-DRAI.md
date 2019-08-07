@@ -1,6 +1,18 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *7th August, 2019*
+Day 67! Finished chapter 10 of _Java: a Beginner's Guide_ on the java.io package. This counts as reviewing, since I'd already encountered streams before, but I think it was the first time I read clear explanations on what they do, and how.
+***
+✔ Coding session 15.00-17.00
+***
+***
+### *6th August, 2019*
+Day 66! Started reading chapter 10 of _Java: a Beginner's Guide_, on the java.io package. Still having trouble thinking about streams in terms of bytes, working on it.
+***
+✔ Coding session 01.00-02.30
+***
+***
 ### *5th August, 2019*
 Day 65! Read about exceptions from _Java: a Beginner's Guide_ (Ch. 9). It's a good thing I'm reading through all this again in a more professionally written format; the examples are well thought out, the syntax is perfect, and it is designed to make sense. I wish all lectures and articles were designed with as much rigour.
 ***
