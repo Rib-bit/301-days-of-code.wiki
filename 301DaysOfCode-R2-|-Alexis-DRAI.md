@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *8th August, 2019*
+Day 68! Went back to my online course and studied Java DataBase Connectivity. The code seems straightforward enough, but the SQL queries still seem alien to me. I think I might spend a few weeks on SQL after this course is done.
+***
+✔ Coding session 02.00-03.30
+***
+***
 ### *7th August, 2019*
 Day 67! Finished chapter 10 of _Java: a Beginner's Guide_ on the java.io package. This counts as reviewing, since I'd already encountered streams before, but I think it was the first time I read clear explanations on what they do, and how.
 ***
