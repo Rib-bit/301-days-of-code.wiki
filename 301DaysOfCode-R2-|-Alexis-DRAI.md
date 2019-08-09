@@ -4,6 +4,8 @@
 ### *9th August, 2019*
 Day 69! Studied Java DataBase Connectivity further. Getting used to the SQL queries, and learning to use the Statement and ResultSet objects.
 ***
+✔ Coding session 22.00-01.00
+***
 ***
 ### *8th August, 2019*
 Day 68! Went back to my online course and studied Java DataBase Connectivity. The code seems straightforward enough, but the SQL queries still seem alien to me. I think I might spend a few weeks on SQL after this course is done.
