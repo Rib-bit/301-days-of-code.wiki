@@ -1,6 +1,10 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *9th August, 2019*
+Day 69! Studied Java DataBase Connectivity further. Getting used to the SQL queries, and learning to use the Statement and ResultSet objects.
+***
+***
 ### *8th August, 2019*
 Day 68! Went back to my online course and studied Java DataBase Connectivity. The code seems straightforward enough, but the SQL queries still seem alien to me. I think I might spend a few weeks on SQL after this course is done.
 ***
