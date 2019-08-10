@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *10th August, 2019*
+Day 70! Still working on JDBC, with an addition of Event-Oriented Programming too. Created a quick HMI for a user to interact with a database.
+***
+✔ Coding session 12.00-14.00
+***
+***
 ### *9th August, 2019*
 Day 69! Studied Java DataBase Connectivity further. Getting used to the SQL queries, and learning to use the Statement and ResultSet objects.
 ***
