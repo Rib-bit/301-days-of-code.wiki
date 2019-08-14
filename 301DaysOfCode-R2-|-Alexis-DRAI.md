@@ -1,6 +1,18 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *13th August, 2019*
+Day 72! Completed the final project for my Java course : Event Oriented Programming coupled with Java DataBase Connectivity. Let's just say I spent more time on Google than on my IDE.
+***
+✔ Coding session 17.00-21.00
+***
+***
+### *12th August, 2019*
+Day 71.5! Visiting my in-laws until late, no coding today.
+***
+❌ Coding session N/A
+***
+***
 ### *11th August, 2019*
 Day 71! Working on JDBC yet again; today was more specifically about Data Access Object.
 ***
