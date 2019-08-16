@@ -1,6 +1,12 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *16th August, 2019*
+Day 75! Moved on to XML today. I don't think I've come far enough to really understand what it does yet. Seems like real nerdy stuff so far.
+***
+✔ Coding session 21.00-23.00
+***
+***
 ### *15th August, 2019*
 Day 74! Rather boring day honestly, spent studying Javadoc conventions. It's all useful though, so I'll take it.
 ***
