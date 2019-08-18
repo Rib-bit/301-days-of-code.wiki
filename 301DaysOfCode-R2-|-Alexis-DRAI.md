@@ -1,6 +1,18 @@
 # 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
 ***
 ***
+### *18th August, 2019*
+Day 76! Only managed to slot in one hour today. I coded a little in XML, also using DTD and XSD files. No idea what I'm doing so far. I have a feeling I'll understand better tomorrow.
+***
+✔ Coding session 22.30-23.30
+***
+***
+### *17th August, 2019*
+Day 75.5! Started working as a waiter in order to subsist while searching for a dev job. Tiring day, and I didn't get to code at all.
+***
+❌ Coding session N/A
+***
+***
 ### *16th August, 2019*
 Day 75! Moved on to XML today. I don't think I've come far enough to really understand what it does yet. Seems like real nerdy stuff so far.
 ***
