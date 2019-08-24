@@ -1,4 +1,10 @@
-# 301 Days of Code - _Following OpenClassrooms' Java Developer Course_
+# 301 Days of Code - _Finding a Java Developer job_
+***
+***
+### *23rd August, 2019*
+I've decided to put an end to this round of 100 Days of Code, since I am having trouble combining it with a full-time restaurant job for now. The job is temporary though, and I am well on track to getting a full stack developer job in the coming weeks. At that point, I'll quit my current job, and probably get started on round 3, albeit on a stricter one or two-hour/day basis. 
+
+Farewell, for now.
 ***
 ***
 ### *18th August, 2019*
