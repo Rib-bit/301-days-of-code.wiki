@@ -157,6 +157,4 @@ _[17th August](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2
 
 _[18th August](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#18th-august-2019)_
 
-_[19th August](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#19th-august-2019)_
-
 _[23rd August](https://github.com/Rib-bit/301-days-of-code/wiki/301DaysOfCode-R2-%7C-Alexis-DRAI/#23rd-august-2019)_
